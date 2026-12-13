@@ -12,7 +12,7 @@
 | MVP baseline | Version 1.0 — Frozen |
 | Previous sprint | Sprint 9 — Testing and Quality Assurance |
 | Previous sprint status | Complete and pushed to GitHub; delivered baseline verified at `b932da7122416bb62a8d4ef0094ef34874ac4f12` (E10-007) |
-| Sprint 10 status | In Progress — Phase 1 complete and delivered; Phase 2 in progress (P2.01–P2.04 complete; P2.04 tracker update prepared) |
+| Sprint 10 status | In Progress — Phase 1 complete and delivered; Phase 2 in progress (P2.01–P2.05 complete; P2.04 delivered, P2.05 tracker update prepared) |
 | Tracking document initialized | 9 December 2026 |
 | Completion date | Pending |
 | Next sprint | Sprint 11 — Final Demo and Viva Preparation |
@@ -191,13 +191,13 @@ Work on one pending action at a time. Inspect evidence, carry out the action, ve
 
 ### Phase 2 — System Architecture and Technical Diagrams
 
-**Status:** In progress — P2.01–P2.04 complete; 4/7 actions (13 December 2026).
+**Status:** In progress — P2.01–P2.05 complete; 5/7 actions (13 December 2026).
 
 - [x] **P2.01** Inspect the actual Flask entry point, configuration, routes, templates, static assets, services and database models. Source baseline `57fcd65`; module, data, deployment and diagram-boundary inventory recorded in Section 8.4 (E10-027).
 - [x] **P2.02** Prepare the system architecture diagram, including browser clients, host PC/Waitress, Flask application, processing and database boundaries. Editable architecture source and SVG/PNG exports prepared; Canva working alternatives created and content reviewed (E10-028–030; Section 8.5). Final selection, visual proof and private archival confirmation remain P2.07.
 - [x] **P2.03** Prepare the use-case diagram for Administrator and Educator with verified role permissions. Final team-edited Canva Page 4 reviewed against the source baseline; both actors, nine use cases and all 17 undirected associations verified (E10-031–032; Section 8.6). Final rendered-image review and private export/archive confirmation remain P2.07.
 - [x] **P2.04** Prepare context and appropriate detailed data-flow diagrams for upload, validation, import, analytics and export. Team-created Canva Pages 5–7 prepared, reviewed against actual source and accepted for this action (E10-034–036; Section 8.7). Context accepted as a high-level summary; focused detailed DFDs cover academic data processing. Final cross-diagram proof and updated exports remain P2.07.
-- [ ] **P2.05** Prepare ER diagram and database dictionary from actual models, keys, relationships and constraints; distinguish proposed entities from implemented tables.
+- [x] **P2.05** Prepare ER diagram and database dictionary from actual models, keys, relationships and constraints; distinguish proposed entities from implemented tables. Verified six implemented tables, 51 columns, six primary keys, four declared foreign keys and the unique email constraint against `app/models.py`; team-created editable Canva Page 8 and complete Markdown dictionary prepared and reviewed (E10-038–040; Section 8.8). Final rendered export and private archival confirmation remain P2.07.
 - [ ] **P2.06** Prepare the application workflow diagram with relevant validation/error branches.
 - [ ] **P2.07** Review all diagrams against the baseline, save editable sources and export readable figures; publish only approved non-sensitive assets.
 
@@ -290,11 +290,11 @@ Record each results claim with dataset identifier/source, conversion method, sca
 
 | ID | Deliverable | Location / format | Status |
 | --- | --- | --- | --- |
-| D10-01 | Sprint 10 tracking document | Repository / Markdown | P2.01–P2.03 delivered at `a480c2a` (E10-033); P2.04 update prepared locally, commit/push pending |
+| D10-01 | Sprint 10 tracking document | Repository / Markdown | P2.01–P2.03 delivered at `a480c2a` (E10-033); P2.04 delivered at `14de961` (E10-037); P2.05 update prepared, commit/push pending |
 | D10-02 | Architecture diagram | Private / editable Draw.io or Canva source + SVG or PNG | Team selected and accepted Canva Page 1; initial PNG supplied (E10-035–036). Known architecture representation limitations retained in Section 8.7; final accuracy proof/archive P2.07 |
 | D10-03 | Use-case diagram | Private / editable Canva Page 4 + PNG or SVG | Prepared and finalized for P2.03 (E10-031–032); supplied PNG checked (E10-035); final collective review/archive P2.07 |
 | D10-04 | Data-flow diagrams | Private / editable Canva Pages 5–7 + PNG or SVG | Three DFDs prepared and accepted for P2.04 (E10-034–036); initial PNGs supplied, latest revised exports and final proof/archive P2.07 |
-| D10-05 | ER diagram and database dictionary | Private / editable source + figure/table | Pending |
+| D10-05 | ER diagram and database dictionary | Private / editable Canva Page 8 + PNG or SVG; Markdown dictionary | Prepared and source-reviewed (E10-038–040); `08_ER_Diagram.png` export and `09_Database_Dictionary.md` private archival confirmation remain P2.07 |
 | D10-06 | Application workflow diagram | Private / editable source + SVG or PNG | Pending |
 | D10-07 | Application screenshots | Private / PNG | Two import and eight analytics screenshots supplied; private storage confirmation and remaining workflow/role/filter captures pending |
 | D10-08 | Dataset, results and testing evidence | Reviewed public UCI CSV/README in `data/`; private QA evidence and screenshots | Both UCI conversions, unfiltered results and committed raw/processed CSV mappings verified; README published at `e352e8f`; remaining QA pending |
@@ -355,6 +355,11 @@ Technical assets D10-02–08 may be selectively published only after verificatio
 | E10-034 | P2.04 (source verification and DFD plan) | 2026-12-13 | Reopened committed tracker, dataset, analytics, authentication and administrator routes, models and analytics services at `a480c2a`; confirmed role permissions, institution scope, metadata/template, transient session and preview state, transaction commit/rollback, preparation/filtering and independent dashboard/export branches. Prepared context plus two focused detailed DFDs; team chose to create its own editable Canva figures using supplied prompts rather than the uncommitted assistant drafts. Authentication/account management appear at context level; detailed figures intentionally cover the requested academic data paths rather than a complete balanced Level 1 decomposition. |
 | E10-035 | P2.04 (team figures and initial export review) | 2026-12-13 | Team supplied seven PNG figures, numbered 01–07, and saved Canva design. Initial images reviewed and all seven PNGs independently opened/verified for format and 1920 × 1080 dimensions in this tracker update. Saved Canva Pages 5–7 contained context, dataset import and analytics/export DFDs; eight total design pages were reported, seven figures supplied. Source-based review identified context and import flow direction/label issues, architecture CDN/ORM/path issues and analytics rendering/wording issues. These exports predate later revisions; latest edited PNGs have not been supplied. |
 | E10-036 | P2.04 (correction verification and representative acceptance) | 2026-12-13 | Read-only Canva review verified context arrows in both directions, I1/I2/I3 process identifiers, I2/D1 configured-metadata read and preview-token write, new D1-to-I1 Saved Configuration read, I3 reads of metadata/preview and write of accepted records, and corrected A1 institution-scope wording. Page 7 arrow geometry is based on supplied image review, not native line objects. Page 2 typos, recheck arrow and commit decision fixed; Page 3 server Jinja2 and browser Plotly rendering separated, remaining `Ploty.js` typo noted. Representative explicitly accepted Pages 1 and 5 without requiring all remaining proposed corrections. Record those as accepted working figures, not as fully corrected technical proof. P2.04 complete for preparation; final collective accuracy, updated export and archive review P2.07. No new application/test changes or Git writes. |
+
+| E10-037 | P2.04 (Git delivery) | 2026-12-13 | Independently verified GitHub `main` at `14de9618eaf9f9c93085cdb3743232b63767ad42`, parent `a480c2a4be2e867fe97bbe657dc1d68a631f32dc`, commit message Complete Sprint 10 context and detailed data-flow diagrams, changed-file list containing only `docs/Sprint_10_VTU_Report_and_Presentation.md`. Committed tracker had 15/54 checked actions; uploaded tracker for this update hashes to the same Git blob `fadca760b200f335e1266192556dd257d21d976d`. No new local PowerShell verification was supplied for this commit; local HEAD and working-tree status not inferred. |
+| E10-038 | P2.05 (schema source inspection) | 2026-12-13 | Reopened `app/models.py` at `14de961` (blob `26275e77f2b839ea11a0125795c632fd196cd833`, unchanged from implementation baseline), `app/extensions.py`, `app/datasets/routes.py` and `app/developer/audit.py`. Verified six models, 51 column declarations, six single-column primary keys, four declared foreign keys, nullable upload-error association, unique email, ORM-side defaults and standalone audit table. SQLite FK enforcement configured on connection; no explicit CHECK constraints or FK cascade-delete rules declared. Source/model verification only; live SQLite not queried. |
+| E10-039 | P2.05 (database dictionary and ER preparation) | 2026-12-13 | Prepared `09_Database_Dictionary.md` with declared types, nullability, key/constraint, ORM default/update and purpose for every column, relationships and implementation notes. Reopened actual Markdown artifact and counted 51 column entries across all six tables; six PK entries confirmed. Supplied a single Canva ER prompt matching team design style. Dictionary distinguishes model declarations from SQLite enforcement and application validation, preserves accepted R10 limitations and excludes transient preview/session/analytics state and backup-only metadata from the live application schema. Recommended private storage with ER figure; actual team-local copy not independently confirmed. |
+| E10-040 | P2.05 (team-created ER diagram verification) | 2026-12-13 | Read-only inspection of saved editable Canva Page 8 at 1920 × 1080: 155 elements (132 text, 23 shapes). Verified all six table cards, 51 field names and declared type labels, six PK markers, four FK markers, unique email and nullable upload_errors.dataset_id. Four relationship shape paths and cardinality labels checked against schema; audit_events unconnected, actor_userid not marked FK. No native line objects; relationship paths are shape geometry. Approved for preparation; latest rendered image, exported PNG bytes and local archive remain unverified. No Canva edits, code/migration changes, new tests or formal academic sign-off. |
 
 For subsequent entries record action ID, actual date, evidence location or non-sensitive reference, outcome, reviewer and any follow-up. Keep confidential evidence in the private workspace.
 
@@ -628,7 +633,7 @@ This register includes open evidence dependencies and accepted source/contract m
 
 **Working export convention:** Retain the editable Canva design privately and export separate figures as `01_System_Architecture.png`, `02_Dataset_Import_Pipeline.png`, `03_Academic_Analytics_Pipeline.png` under the existing private `EduAnalytics_Academic/diagrams/` directory. SVG equivalents are preferred when available and compatible; retain original Draw.io source and optional PPTX backup if useful. Do not publish private Canva links, unreviewed assets or academic files in Git. These are proposed file names/locations, not independently confirmed local files. Include the chosen architecture figure in Chapter 4 and reuse the selected figures for the presentation; suggested caption: *System Architecture of EduAnalytics*.
 
-**Closure boundary:** P2.02 is complete for architecture preparation (E10-028), not final approval of the redesigned Canva version. The supporting import and analytics pipelines are useful inputs to P2.04/P2.06; they do not replace context/detailed DFDs or the complete application workflow. At P2.02 closure, P2.03 was next; it has since been completed (Section 8.6). P2.04 has since been completed for preparation (Section 8.7); P2.05–P2.07 remain unchecked. No application changes, fresh regression or formal academic approval are claimed.
+**Closure boundary:** P2.02 is complete for architecture preparation (E10-028), not final approval of the redesigned Canva version. The supporting import and analytics pipelines are useful inputs to P2.04/P2.06; they do not replace context/detailed DFDs or the complete application workflow. At P2.02 closure, P2.03 was next; it has since been completed (Section 8.6). P2.04 and P2.05 have since been completed for preparation (Sections 8.7–8.8); P2.06 and P2.07 remain unchecked. No application changes, fresh regression or formal academic approval are claimed.
 
 ### 8.6 Administrator and Educator use-case diagram (P2.03)
 
@@ -694,7 +699,46 @@ Repeated store identifiers represent the same logical store. The team retained t
 
 **Private evidence and export plan:** The seven supplied PNGs were verified as valid 1920 × 1080 images; they are the earlier exported versions, not proof of final revised exports. Retain the editable Canva master privately; re-export modified figures with the existing filenames under `EduAnalytics_Academic/diagrams/`. Actual local archive placement and latest PNG bytes remain unconfirmed. Inspect final rendered figures together under P2.07, and retain unresolved source/diagram discrepancies for P6.01 rather than treating representative acceptance as technical correction or academic approval. No private Canva URLs or academic images are included in this public tracker.
 
-**Closure:** P2.04 complete for preparation and representative acceptance. Phase 2 is 4/7; overall 15/54. Next P2.05 — ER diagram and database dictionary. P2.06 and P2.07 remain pending. No new regression executed; historical local result of 181 passed remains E10-024. This Markdown revision has not yet been committed or pushed.
+**Closure (historical):** P2.04 complete for preparation and representative acceptance. Phase 2 was 4/7; overall 15/54 at closure. P2.05 was next and has since been completed (Section 8.8). P2.06 and P2.07 remain pending. No new regression executed; historical local result of 181 passed remains E10-024. P2.04 tracker delivery subsequently verified at `14de961` (E10-037).
+
+### 8.8 ER diagram and database dictionary (P2.05)
+
+**Date:** 13 December 2026. **Source revision:** [`14de9618eaf9f9c93085cdb3743232b63767ad42`](https://github.com/Sadeeya-Fathima/EduAnalytics/tree/14de9618eaf9f9c93085cdb3743232b63767ad42), documentation-only delivery of P2.04 over `a480c2a` (E10-037). **Implementation baseline:** `57fcd65`; `app/models.py` blob `26275e77f2b839ea11a0125795c632fd196cd833`. **Status:** Complete for ER preparation and schema/dictionary verification (E10-038–040). The team created one editable physical ER diagram using the supplied Canva prompt; the database dictionary is a separate supporting Markdown document, not another diagram.
+
+| Implemented model / table | Columns | Primary key | Foreign key / constraint |
+| --- | ---: | --- | --- |
+| Institution / `institution` | 3 | `id` Integer | — |
+| User / `users` | 11 | `userid` String(80) | `institution_id` -> `institution.id` (required); `email` unique |
+| Dataset / `datasets` | 15 | `id` Integer | `uploaded_by` -> `users.userid` (required) |
+| StudentRecord / `student_records` | 8 | `student` Integer | `dataset_id` -> `datasets.id` (required) |
+| UploadError / `upload_errors` | 6 | `id` Integer | `dataset_id` -> `datasets.id` (nullable) |
+| AuditEvent / `audit_events` | 8 | `id` Integer | No declared FK; nullable `actor_userid` is a text reference |
+| **Total** | **51** | **6 single-column PKs** | **4 declared FKs; 1 explicit non-PK unique constraint** |
+
+| Parent table | Child table | Parent per child | Children per parent |
+| --- | --- | --- | --- |
+| `institution` | `users` | 1 | 0..* |
+| `users` | `datasets` | 1 | 0..* |
+| `datasets` | `student_records` | 1 | 0..* |
+| `datasets` | `upload_errors` | 0..1 | 0..* |
+
+**Schema interpretation and constraints:** These are declared SQLAlchemy models, not a fresh introspection of the local live SQLite file. `app/extensions.py` enables `PRAGMA foreign_keys=ON` for SQLite connections. Declared string lengths do not establish SQLite length enforcement. `utc_now()` defaults and `updated_at` on-update are ORM-side, not database server defaults; `DateTime(timezone=True)` does not establish native SQLite timezone preservation. No explicit CHECK constraints, database enums or FK cascade-delete rules are declared. `users.password` stores a hash during ordinary account creation; no private credential values are reproduced. `student_records.student` identifies an imported record, not a separate student master entity; normal import assigns IDs starting at max(existing student)+1. `g1`, `g2`, `studytime` and `absences` are nullable in storage, whereas `g3` is required. Configured G1/G2 columns require numeric values during import (R10-04). Positive grade scale, grade ranges, finite/nonnegative study time and nonnegative integer absences are application validation rules, not database CHECK constraints. Retain R10-01/R10-02 study-time and absence-unit caveats.
+
+**Implemented versus proposed:** `audit_events` is standalone in the physical ERD even though the optional Developer audit helper records actor text. `upload_errors` is implemented, but normal validation feedback resides in `_PREVIEW_STORE` and normal confirmation persists only datasets and student records; do not claim automatic persistence of preview errors. Dataset institution scope is derived through the uploader's membership, not a direct dataset institution foreign key. No separate student, attendance, subject, assessment, analytics-result or filter entity is implemented. Session state, in-memory preview, pandas records and generated CSVs are not database tables; backup-artifact metadata is not part of this live model inventory. No proposed entities added.
+
+**ER figure review:** Saved Canva Page 8 uses six table cards with all 51 field names and declared SQL type labels, PK/FK/UNIQUE markers, nullable upload-error FK, the four relationship paths and correct explicit cardinalities (1 : 0..*, 1 : 0..*, 1 : 0..*, 0..1 : 0..*). `audit_events` remains unconnected. Read-only structured-element inspection verified 155 editable-page elements (132 text, 23 shapes), 1920 × 1080, with four connector paths implemented as shapes rather than native line objects. All required labels and relationship paths were checked; no further technical changes were requested. This is content/geometry verification, not independent inspection of final rendered PNG/print legibility or formal Guide/HOD approval. No private design URL is recorded.
+
+**Database dictionary review:** `09_Database_Dictionary.md` records one row per declared column, with type, nullable flag, key/constraint, ORM default/on-update and purpose. The artifact was reopened during this tracker update: counts of 3, 11, 15, 8, 6 and 8 entries match all 51 model columns, with six PK entries. The dictionary distinguishes model constraints, application validation and actual SQLite enforcement, and is the supporting source for Chapter 4 database design tables and viva preparation. The dictionary's original preparation note predates the team's subsequent ER review; E10-040 records the later completion. No live database query, migration or new regression was performed.
+
+| Private deliverable | Format and recommended location | Status |
+| --- | --- | --- |
+| `08_ER_Diagram.png` | Export Page 8 only; PNG, preferably 2× (3840 × 2160) if supported; `EduAnalytics_Academic/diagrams/` | Editable master verified; actual latest PNG not supplied, final legibility and archive pending P2.07 |
+| `09_Database_Dictionary.md` | Markdown in `EduAnalytics_Academic/diagrams/`; integrate tables into Chapter 4 later | Prepared and reopened; team-local placement not independently confirmed |
+| Editable ER master | Private Canva design, Page 8 | Saved editable content verified; retain privately |
+
+The numbering is a working file convention: eight technical figures have now been prepared (01–08), the dictionary is supporting documentation (09), and P2.06 is expected to add the application workflow figure (`10_Application_Workflow.png`). Final collective review, revised exports and private archive confirmation remain P2.07. Previously accepted architecture/context limitations and the Page 3 spelling issue remain visible in Section 8.7.
+
+**Closure:** P2.05 complete for diagram and dictionary preparation/source verification; Phase 2 5/7, overall 16/54. Next P2.06 — application workflow diagram with validation/error branches. No application source or database changes, new test execution, remote write or formal academic approval is claimed. Historical local regression remains 181 passed in 47.71s (E10-024). This P2.05 tracker revision is prepared for local review and subsequent authorized commit/push.
 
 ## 9. Definition of Done
 
@@ -713,7 +757,7 @@ Repeated store identifiers represent the same logical store. The team retained t
 | Phase | Status | Completed actions | Completion date |
 | --- | --- | ---: | --- |
 | 1 — Documentation planning and evidence collection | Complete | 11/11 | 2026-12-13 |
-| 2 — System architecture and technical diagrams | In Progress | 4/7 | Pending |
+| 2 — System architecture and technical diagrams | In Progress | 5/7 | Pending |
 | 3 — Application screenshots and dataset evidence | Pending | 0/8 | Pending |
 | 4 — Project report preparation | Pending | 0/10 | Pending |
 | 5 — Presentation preparation | Pending | 0/5 | Pending |
@@ -721,10 +765,10 @@ Repeated store identifiers represent the same logical store. The team retained t
 | 7 — Final approval and Sprint 11 handover | Pending | 0/5 | Pending |
 
 **Phase completion:** 1/7 (14.3%).  
-**Action completion:** 15/54 (27.8%). Phase 1 action completion: 11/11 (100%). Phase 2 action completion: 4/7 (57.1%). This is an unweighted count of checklist actions, not an effort estimate.  
-**Current action:** P2.05 — prepare ER diagram and database dictionary from actual models, keys, relationships and constraints. P2.01–P2.04 complete; final diagram accuracy review/export remains P2.07.  
+**Action completion:** 16/54 (29.6%). Phase 1 action completion: 11/11 (100%). Phase 2 action completion: 5/7 (71.4%). This is an unweighted count of checklist actions, not an effort estimate.  
+**Current action:** P2.06 — prepare the application workflow diagram with relevant validation/error branches. P2.01–P2.05 complete; final diagram accuracy review/export remains P2.07.  
 **Sprint approval:** Pending.  
-**Sprint 10 commit/push reference:** `a480c2a4be2e867fe97bbe657dc1d68a631f32dc` — Complete Sprint 10 system architecture and use-case diagrams (13 December 2026; E10-033). Phase 1 delivery `57fcd65` (E10-026); previous dataset delivery `e352e8f` (E10-015). Local/remote synchronization and clean working tree confirmed at prior delivery. P2.04 tracker update prepared; commit/push pending.  
+**Sprint 10 commit/push reference:** `14de9618eaf9f9c93085cdb3743232b63767ad42` — Complete Sprint 10 context and detailed data-flow diagrams (13 December 2026; E10-037). Previous P2.01–P2.03 delivery `a480c2a` (E10-033), Phase 1 delivery `57fcd65` (E10-026), dataset delivery `e352e8f` (E10-015). P2.04 remote delivery independently verified; latest local HEAD/status not supplied. P2.05 tracker update prepared; new commit/push pending.  
 **Sprint 11 handover:** Pending.
 
 ### 10.1 Change log
@@ -761,6 +805,9 @@ Repeated store identifiers represent the same logical store. The team retained t
 | 2026-12-13 | Verified delivery and local synchronization at `a480c2a`; tracker only, redundant stash safely removed | E10-033 |
 | 2026-12-13 | Completed P2.04: source-verified context and focused import/analytics DFDs; seven initial PNGs verified, representative accepted Pages 1 and 5, latest Page 3/6 corrections reviewed. Retained known representation issues and final export/accuracy review under P2.07. Phase 2 4/7; overall 15/54; next P2.05 | E10-034–036 |
 
+| 2026-12-13 | Verified P2.04 Git delivery at `14de961`; tracker only; uploaded base matches committed blob | E10-037 |
+| 2026-12-13 | Completed P2.05: verified six models, 51 columns, six PKs, four FKs and unique email; prepared and reopened database dictionary; reviewed team-created editable ER Page 8. Final PNG/archival pending P2.07. Phase 2 5/7; overall 16/54; next P2.06 | E10-038–040 |
+
 ---
 
-**Current status: IN PROGRESS — PHASE 1 DELIVERED (11/11); PHASE 2 IN PROGRESS (4/7); 181 HISTORICAL LOCAL TESTS PASSED; NEXT P2.05.**
+**Current status: IN PROGRESS — PHASE 1 DELIVERED (11/11); PHASE 2 IN PROGRESS (5/7); 181 HISTORICAL LOCAL TESTS PASSED; NEXT P2.06.**
