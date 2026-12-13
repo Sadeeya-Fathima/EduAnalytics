@@ -12,7 +12,7 @@
 | MVP baseline | Version 1.0 — Frozen |
 | Previous sprint | Sprint 9 — Testing and Quality Assurance |
 | Previous sprint status | Complete and pushed to GitHub; delivered baseline verified at `b932da7122416bb62a8d4ef0094ef34874ac4f12` (E10-007) |
-| Sprint 10 status | In Progress — Phase 1 complete; Phase 2 next; Phase 1 delivery pending |
+| Sprint 10 status | In Progress — Phase 1 complete and delivered; Phase 2 in progress (P2.01–P2.03 complete) |
 | Tracking document initialized | 9 December 2026 |
 | Completion date | Pending |
 | Next sprint | Sprint 11 — Final Demo and Viva Preparation |
@@ -30,7 +30,7 @@ Prepare an accurate, college-format mini-project report and a coherent presentat
 | `38csedssch.pdf`, pp. 5–6 | VTU 2022 scheme: BCD586 course and evaluation | Available; relevant provisions identified |
 | [MVP Scope and Requirements](MVP_Scope_and_Requirements.md) | Frozen requirements, CSV contract and acceptance criteria | Available; frozen baseline |
 | [README](../README.md) | Implemented features, setup, tests and limitations | Reviewed against repository baseline (E10-010) |
-| [Sprint 9 QA record](Sprint_9_Testing_and_Quality_Assurance.md) | End-to-end, security, LAN, regression, retest and closure evidence | Delivered baseline verified; closure content reviewed, stale status fields to reconcile (E10-010; P1.10) |
+| [Sprint 9 QA record](Sprint_9_Testing_and_Quality_Assurance.md) | End-to-end, security, LAN, regression, retest and closure evidence | Delivered baseline verified; closure status corrected and committed at `57fcd65` (E10-026) |
 | Sprint 3–8 records and Developer Administration documentation | Supporting implementation and verification evidence | Repository versions reviewed for evidence collection (E10-010) |
 | Current source code, models, sample data and running application | Implementation-level verification, diagrams and results | Source reviewed; both UCI datasets, unfiltered dashboard evidence and committed CSV mappings verified (E10-010–015); acceptance reconciliation recorded (E10-016) |
 
@@ -52,11 +52,11 @@ New major application features, machine-learning prediction, advanced reporting 
 
 ### 2.4 Recorded implementation baseline
 
-- Single Flask application, SQLite/Flask-SQLAlchemy, Pandas and NumPy, Bootstrap 5 and Plotly.js; authentication with Flask-Login and Werkzeug password hashing; managed Windows startup with Waitress.
+- Single Flask application, SQLite/Flask-SQLAlchemy, Pandas (NumPy also declared as a dependency), HTML/CSS/JavaScript, Jinja2 and Plotly.js 2.35.2; authentication with Flask-Login and Werkzeug password hashing; managed Windows startup with Waitress.
 - Administrator and Educator roles, guided CSV preview/validation/import, dataset management, analytics dashboard, interactive filters and filtered CSV export.
 - Manual database backup and recovery; optional local-only Developer Administration is not a core MVP user role.
-- Same-LAN Windows and Android client sessions reported verified in Sprint 9. Cross-network and production deployment, independent Windows-user setup and exhaustive backup-folder access restrictions remain unverified in the supplied README. Automated backup scheduling is not implemented.
-- Historical full regression results: Sprint 5 — 86; Sprint 6 — 136; Sprint 7 — 157; Sprint 8 — 170; Sprint 9 — 171 passed (8 November 2026). These are recorded runs, not cumulative counts or a fresh Sprint 10 run. Confirm against the corresponding QA evidence.
+- Same-LAN Windows and Android client sessions reported verified in Sprint 9. Independent installation was team-confirmed (E10-020); cross-network and production deployment and exhaustive backup-folder access restrictions remain unverified. The accepted development-only security limitations remain in force (E10-021). Automated backup scheduling is not implemented.
+- Historical full regression results: Sprint 5 — 86; Sprint 6 — 136; Sprint 7 — 157; Sprint 8 — 170; Sprint 9 — 171 passed (8 November 2026). These are recorded runs, not cumulative counts. Sprint 10 final local regression: 181 passed in 47.71s (E10-024); corrected validator and tests committed at `57fcd65` (E10-026).
 
 ## 3. College Template Analysis and Report Structure
 
@@ -171,7 +171,7 @@ Work on one pending action at a time. Inspect evidence, carry out the action, ve
 
 ### Phase 1 — Documentation Planning and Evidence Collection
 
-**Status:** Complete — 13 December 2026. All nine issues dispositioned for planning; corrected validator and expanded local regression passed (E10-020–024). Working plan confirmed under prior representative direction (E10-017, E10-025). Git delivery of closure changes pending.
+**Status:** Complete — 13 December 2026. All nine issues dispositioned for planning; corrected validator and expanded local regression passed (E10-020–024). Working plan confirmed under prior representative direction (E10-017, E10-025). Git delivery verified at `57fcd65` (E10-026).
 
 - [x] **P1.01** Identify the VTU mini-project evaluation criteria from the supplied scheme (pp. 5–6).
 - [x] **P1.02** Establish the frozen Version 1.0 specification as the scope baseline.
@@ -187,15 +187,15 @@ Work on one pending action at a time. Inspect evidence, carry out the action, ve
 
 **Exit criteria:** Template and formatting decisions recorded, evidence baseline identified and traceable, dataset and implementation facts established, and documentation plan approved. No invented institutional details or unresolved required-input ambiguities treated as verified.
 
-**Exit decision (13 December 2026):** Phase 1 complete for planning after fresh baseline, nine issue dispositions and final local regression. P1.10 and P1.11 closed under the representative’s earlier request to complete Phase 1 after verification. Commit and verify the four local changes before proceeding with P2.01. No final MVP, production-security or academic sign-off is claimed.
+**Exit decision (13 December 2026):** Phase 1 complete for planning after fresh baseline, nine issue dispositions and final local regression. P1.10 and P1.11 closed under the representative’s earlier request to complete Phase 1 after verification. The four closure changes were committed and delivery verified at `57fcd65` (E10-026). No final MVP, production-security or academic sign-off is claimed.
 
 ### Phase 2 — System Architecture and Technical Diagrams
 
-**Status:** Pending
+**Status:** In progress — P2.01–P2.03 complete; 3/7 actions (13 December 2026).
 
-- [ ] **P2.01** Inspect the actual Flask entry point, configuration, routes, templates, static assets, services and database models.
-- [ ] **P2.02** Prepare the system architecture diagram, including browser clients, host PC/Waitress, Flask application, processing and database boundaries.
-- [ ] **P2.03** Prepare the use-case diagram for Administrator and Educator with verified role permissions.
+- [x] **P2.01** Inspect the actual Flask entry point, configuration, routes, templates, static assets, services and database models. Source baseline `57fcd65`; module, data, deployment and diagram-boundary inventory recorded in Section 8.4 (E10-027).
+- [x] **P2.02** Prepare the system architecture diagram, including browser clients, host PC/Waitress, Flask application, processing and database boundaries. Editable architecture source and SVG/PNG exports prepared; Canva working alternatives created and content reviewed (E10-028–030; Section 8.5). Final selection, visual proof and private archival confirmation remain P2.07.
+- [x] **P2.03** Prepare the use-case diagram for Administrator and Educator with verified role permissions. Final team-edited Canva Page 4 reviewed against the source baseline; both actors, nine use cases and all 17 undirected associations verified (E10-031–032; Section 8.6). Final rendered-image review and private export/archive confirmation remain P2.07.
 - [ ] **P2.04** Prepare context and appropriate detailed data-flow diagrams for upload, validation, import, analytics and export.
 - [ ] **P2.05** Prepare ER diagram and database dictionary from actual models, keys, relationships and constraints; distinguish proposed entities from implemented tables.
 - [ ] **P2.06** Prepare the application workflow diagram with relevant validation/error branches.
@@ -290,10 +290,10 @@ Record each results claim with dataset identifier/source, conversion method, sca
 
 | ID | Deliverable | Location / format | Status |
 | --- | --- | --- | --- |
-| D10-01 | Sprint 10 tracking document | Repository / Markdown | Published baseline `e352e8f`; Phase 1 closure revision prepared; local replacement, commit and push verification pending |
-| D10-02 | Architecture diagram | Private / editable source + SVG or PNG | Pending |
-| D10-03 | Use-case diagram | Private / editable source + SVG or PNG | Pending |
-| D10-04 | Data-flow diagrams | Private / editable source + SVG or PNG | Pending |
+| D10-01 | Sprint 10 tracking document | Repository / Markdown | Phase 1 closure published at `57fcd65` (E10-026); P2.01–P2.03 documentation revision prepared for approved Git delivery; verify new commit after push |
+| D10-02 | Architecture diagram | Private / editable Draw.io or Canva source + SVG or PNG | Prepared (E10-028–030); final Canva version selection, visual review and archive confirmation pending P2.07 |
+| D10-03 | Use-case diagram | Private / editable Canva Page 4 + PNG or SVG | Prepared and finalized for P2.03 (E10-031–032); private export `04_Use_Case_Diagram.png`, actual file and rendered review pending P2.07 |
+| D10-04 | Data-flow diagrams | Private / editable source + SVG or PNG | Two supporting pipeline diagrams drafted; formal context and detailed DFDs remain pending P2.04 |
 | D10-05 | ER diagram and database dictionary | Private / editable source + figure/table | Pending |
 | D10-06 | Application workflow diagram | Private / editable source + SVG or PNG | Pending |
 | D10-07 | Application screenshots | Private / PNG | Two import and eight analytics screenshots supplied; private storage confirmation and remaining workflow/role/filter captures pending |
@@ -341,6 +341,16 @@ Technical assets D10-02–08 may be selectively published only after verificatio
 | E10-024 | P1.10 (final expanded local regression and working tree) | 2026-12-13 | Team supplied activated `.venv` PowerShell output: `python -m pytest -q` completed with **181 passed in 47.71s**, no failures reported. Ten new parameterized direct-validator cases added to prior 171 tests. `git status` reports `main` up to date with `origin/main`, three unstaged modified files (`app/datasets/routes.py`, `docs/Sprint_9_Testing_and_Quality_Assurance.md`, `docs/Sprint_10_VTU_Report_and_Presentation.md`) and untracked `tests/test_studytime_validation.py`. No new SHA or remote verification; exact local diff not independently reviewed. |
 | E10-025 | P1.10/P1.11 (Phase 1 closure) | 2026-12-13 | Nine issue dispositions recorded and expanded regression passed. Prior representative request to complete Phase 1 after verification is the basis for closing P1.10/P1.11; existing working plan retained, accepted development limitations and later formal approvals preserved. Phase 1 11/11; overall 11/54; next P2.01 after local commit/push review and verification. No claim of formal academic approval or full MVP compliance. |
 
+| E10-026 | Phase 1 Git delivery | 2026-12-13 | Team supplied clean `main` and matching local/remote HEAD `57fcd65c8c7b1996fdf4d13e616c10bb458b5a9e`. Independent GitHub commit and file inspection confirmed exactly four changed files: dataset routes finite guard, new ten-case validator tests, corrected Sprint 9 and Phase 1-complete Sprint 10 tracker. Commit message: Complete Sprint 10 Phase 1 and strengthen study-time validation. Local 181-test result retained; no independent fresh test execution. |
+| E10-027 | P2.01 (architecture source inspection) | 2026-12-13 | Read-only inspection of complete non-truncated GitHub tree at `57fcd65c8c7b1996fdf4d13e616c10bb458b5a9e`, application factory/extensions/models, authentication/setup/admin/dataset/analytics/developer routes, processing services, representative base/upload/dashboard templates, analytics JS, dependency manifest, lifecycle and backup/restore source. Recorded actual component boundaries, data flow, access controls, six models and diagram cautions in Section 8.4. P2.01 complete for source inspection; no diagrams yet approved or exported; no code or remote writes. |
+
+| E10-028 | P2.02 (architecture deliverable) | 2026-12-13 | Report-oriented system architecture diagram prepared against `57fcd65`, with editable Draw.io, SVG and 3600 × 3240 PNG. Files produced in prior session; this update independently parsed both XML files and verified PNG dimensions/integrity. P2.02 preparation complete; final collective review, chosen export and private archive confirmation remain P2.07. |
+| E10-029 | P2.02 (Canva working diagrams) | 2026-12-13 | Read the team's original single-page Canva whiteboard; direct editing unavailable because the connected tool marks its whiteboard page non-editable. Created a separate three-page Canva presentation through import; content and 109 separate elements across three editable pages verified. Corrections include external Plotly CDN, transaction commit/rollback, and CSV export branching after filters. The team requested a more contemporary appearance. Original whiteboard and first editable presentation preserved; no final visual sign-off. |
+| E10-030 | P2.02 (Canva redesign and export plan) | 2026-12-13 | Canva-native redesign generation completed; saved three-page 1920 × 1080 presentation confirmed through connector metadata/content read. Content includes architecture and both pipelines. Text extraction exposes potential label/typography defects (database filename capitalization and stray text in import flow); verify branch connectors and correct any errors at P2.07. Team expressed preference for a modern design; recommendation is private editable Canva master plus separate SVG/PNG exports, optional PPTX backup. New design's full rendered visual quality, individual-element editability and local export/storage not independently confirmed. No private design URLs published in tracker. |
+
+| E10-031 | P2.03 (source and diagram preparation) | 2026-12-13 | Read-only inspection of authentication, role decorators, administrator, dataset and analytics routes and protected home at `57fcd65`. Verified both core actors share authentication, home, dataset browsing/selection/import, analytics, filtering and CSV export; only Administrator lists, creates and activates/deactivates educator accounts. Initial diagram drafts and Canva alternatives prepared; team clarified that P2.03 must contain Administrator and Educator only, excluding the Developer role and abstract Academic user. No application changes or new tests. |
+| E10-032 | P2.03 (final Canva verification) | 2026-12-13 | Team revised Page 4 of the private editable Canva diagrams presentation and corrected subtitle, system name, actor placement, connector destinations, all arrowheads and singular active-dataset label. Latest read-only structured-element review verified two actors, one administrator-only and eight shared use-case shapes, 17 associations (Administrator nine, Educator eight), both endpoint markers NONE on every line, and editable page at 1920 × 1080. Three administrator-side endpoints are positioned on the intended use cases but not snapped to shapes; this does not change the represented permissions. Team requested export naming: `04_Use_Case_Diagram.png`. Final rendered appearance, local export file and archival not independently verified; retain under P2.07. No private Canva link included. |
+
 For subsequent entries record action ID, actual date, evidence location or non-sensitive reference, outcome, reviewer and any follow-up. Keep confidential evidence in the private workspace.
 
 ### 8.2 Phase 1 evidence-collection packet (prepared 9 December 2026)
@@ -353,7 +363,7 @@ The team has adopted the HOD-provided report template, the submitted synopsis es
 | P1.07 | Verified 9 December 2026: `main`, commit `b932da7122416bb62a8d4ef0094ef34874ac4f12`, matching local `HEAD`, `origin/main`, and remote `HEAD`; untracked Sprint 10 tracker only | Git delivery/revision verified; inspect contents of Sprint 9 closure under P1.08/P1.10 |
 | P1.08 | Repository source and historical records inspected (E10-010; Section 8.2.1) | Completed for evidence collection; dispositions recorded under P1.10 |
 | P1.09 | Both source/processed sheets verified, actual imports and unfiltered dashboard metrics checked, README and committed files verified; optional script skipped (E10-011–015; Section 8.2.2) | Complete; accepted limitations recorded in P1.10; full Phase 3 checks remain pending |
-| P1.10 | Historical QA and current source/contract reviewed; baseline 171 passed; nine dispositions; corrected validator and final expanded regression 181 passed (E10-016, E10-018–024) | Complete for planning; preserve accepted discrepancies for final acceptance; Git delivery pending |
+| P1.10 | Historical QA and current source/contract reviewed; baseline 171 passed; nine dispositions; corrected validator and final expanded regression 181 passed (E10-016, E10-018–024) | Complete for planning; delivery verified (E10-026); preserve accepted discrepancies for final acceptance |
 | P1.11 | Working report/presentation plan, deliverables, privacy policy and shared responsibility adopted (E10-017, E10-025; Section 8.2.4) | Complete for planning; formal academic approval remains a later gate |
 
 **Read-only PowerShell evidence collection from the local project root:**
@@ -521,12 +531,12 @@ The earlier proposal tables above are historical, superseded by the following te
 | R10-03 | Retain current 2026–27 demonstration academic year, not UCI source year. | Resolved |
 | R10-04 | G1/G2 assessments are selected optionally in import configuration; configured grade columns require values. This is the interpretation of the team's clarification; frozen wording on blanks remains discrepant until controlled reconciliation. | Clarified; document limitation |
 | R10-05 | Retain existing filtered CSV export. Source reuses active filters; filename identifies dataset, but explicit filter criteria metadata is absent. | Accepted limitation |
-| R10-06 | Corrected Sprint 9 header, Phase 7 checklist, summary and progress; historical November results retained. Updated document supplied; user reports local Sprint 9 document modified, not pushed. | Corrected; commit pending |
+| R10-06 | Corrected Sprint 9 header, Phase 7 checklist, summary and progress; historical November results retained. Updated document committed and independently verified at `57fcd65` (E10-026). | Corrected and delivered |
 | R10-07 | Team representative confirmed another member used README to install on their device. No separate log or machine details provided. | Team-confirmed |
 | R10-08 | Team supplied firewall/profile/rule and backup ACL outputs. Firewall ON for all profiles, default BlockInbound/AllowOutbound; active Public Wi-Fi and Python 3.15 inbound TCP/UDP allowances on Any port/remote address. Backup folder outside Git, ten files inspected, no tracked database extensions found; inherited Codex sandbox group read/execute access alongside owner, SYSTEM and Administrators. Two local sandbox accounts identified. Team explicitly elected to retain configuration. No current client connectivity/shutdown retest or exhaustive effective-access proof; no public-exposure claim. Restrict use to authorized demonstration environment; do not use real institutional data before security review. | Accepted development limitation |
-| R10-09 | Uploaded corrected `routes.py` contains `math.isfinite()` guard. Prior isolated validator checks passed 10/10. The supplied parameterized pytest tests the actual `_validate_csv` function for blank, zero, decimal, negative, NaN, both infinities, inf, overflow and text. User-reported local existing post-correction runs: 24 passed in 20.67s and 171 passed in 46.26s; expanded `python -m pytest -q`: **181 passed in 47.71s** (E10-024). Direct-validator coverage, not separate browser/end-to-end testing of every non-finite case. | Fixed and locally tested; commit pending |
+| R10-09 | Uploaded corrected `routes.py` contains `math.isfinite()` guard. Prior isolated validator checks passed 10/10. The supplied parameterized pytest tests the actual `_validate_csv` function for blank, zero, decimal, negative, NaN, both infinities, inf, overflow and text. User-reported local existing post-correction runs: 24 passed in 20.67s and 171 passed in 46.26s; expanded `python -m pytest -q`: **181 passed in 47.71s** (E10-024). Direct-validator coverage, not separate browser/end-to-end testing of every non-finite case. Correction and tests committed at `57fcd65` (E10-026). | Fixed, locally tested and delivered |
 
-**Closure status:** All nine issues dispositioned for planning. R10-09 corrected and expanded local regression passed; R10-06 corrected document supplied and reported modified locally. P1.10 and P1.11 closed. Frozen requirements and main/dataset README have not been amended; accepted discrepancies must remain explicit in report/acceptance documentation. Formal MVP/academic acceptance is not implied.
+**Closure status:** All nine issues dispositioned for planning. R10-09 corrected and expanded local regression passed; R10-06 corrected document and R10-09 correction/tests delivered at `57fcd65` (E10-026). P1.10 and P1.11 closed. Frozen requirements and main/dataset README have not been amended; accepted discrepancies must remain explicit in report/acceptance documentation. Formal MVP/academic acceptance is not implied.
 
 ### 8.2.4 Working documentation plan and ownership (P1.11)
 
@@ -550,15 +560,94 @@ The team representative's instruction on 13 December 2026 to complete Phase 1 is
 | ID | Issue | Disposition |
 | --- | --- | --- |
 | O10-01 | HOD template adopted for drafting and synopsis establishes project wording and academic baseline; final certificate text, programme labels, signatories, styling refinements, deadlines and submission rules may still require changes | Working draft to be reviewed in P4.01/P4.09 and P6.06–08; record deadline as unannounced under P1.06; obtain formal submission details via P5.01/P7.02; formal approval in P7.01. Keep identifiers private |
-| O10-02 | Sprint 9 closure narrative conflicts with stale header/checklists/progress fields | Historical closure supported; corrected document prepared (E10-023); commit pending |
+| O10-02 | Sprint 9 closure narrative conflicts with stale header/checklists/progress fields | Historical closure supported; corrected document committed at `57fcd65` (E10-026) |
 | O10-03 | Both UCI conversions, imports, unfiltered dashboard metrics, committed CSV mapping and README publication verified | Dataset evidence closed (P1.09); verify filtered export, missing-data behavior and screenshot archive in Phase 3 |
 | O10-04 | Independent Windows-user setup unverified; frozen acceptance requires a new team member to follow setup independently | R10-07: installation team-confirmed (E10-020); no independent logs |
 | O10-05 | Effective backup-folder access permissions and host firewall boundary need evidence review | R10-08: configuration inspected and accepted for development; no real institutional data until reviewed (E10-021) |
-| O10-06 | UCI study-time contract, absence units, configured G1/G2 blanks and export filter context are observed discrepancies | R10-01/02/04/05: team dispositions recorded; report discrepancies accurately, formal acceptance later. R10-09 finite guard and expanded local suite passed (E10-024); commit pending |
+| O10-06 | UCI study-time contract, absence units, configured G1/G2 blanks and export filter context are observed discrepancies | R10-01/02/04/05: team dispositions recorded; report discrepancies accurately, formal acceptance later. R10-09 finite guard and expanded local suite passed (E10-024); delivered at `57fcd65` (E10-026) |
 | O10-07 | Private report/presentation not yet produced or reviewed | Phases 4–7 |
 | O10-08 | Demo imports use academic year 2026–27; actual UCI collection year is not verified; source covers two schools | Document demonstration context, not historical source year; avoid single-class claims. Review metadata before final screenshots (P3.02/P6.02) |
 
-This register includes open evidence dependencies and accepted source/contract mismatches. Current dispositions in Section 8.2.3 supersede earlier proposals; formal acceptance remains separate. Phase 1 complete for planning; Git delivery pending.
+This register includes open evidence dependencies and accepted source/contract mismatches. Current dispositions in Section 8.2.3 supersede earlier proposals; formal acceptance remains separate. Phase 1 complete for planning and delivered (E10-026).
+
+### 8.4 Architecture source inspection (P2.01)
+
+**Baseline:** [57fcd65c8c7b1996fdf4d13e616c10bb458b5a9e](https://github.com/Sadeeya-Fathima/EduAnalytics/tree/57fcd65c8c7b1996fdf4d13e616c10bb458b5a9e), 13 December 2026. Classification for diagram purposes: modular monolithic web application with logical presentation, application/business-logic and persistence layers on one host, not separate microservices or physically separate tiers.
+
+| Source / component | Implemented responsibility and diagram evidence |
+| --- | --- |
+| `setup.ps1`, `requirements.txt` | Create/reuse `.venv`, install dependencies, preserve/generate Windows user SECRET_KEY, initialize tables using factory. Manifest declares Flask, Flask-Login, Flask-SQLAlchemy, Flask-WTF, pandas, numpy, pytest and waitress; no exact Python package versions inferred. |
+| `start.ps1`, `stop.ps1` | Managed Waitress startup with `--listen=0.0.0.0:5000 --call app:create_app`, readiness/URL reporting and managed process shutdown. HTTP on host loopback or authorized LAN; not HTTPS or public hosting. |
+| `app/__init__.py`, `app/extensions.py` | Factory `create_app(test_config=None)`, SQLite URI `sqlite:///eduanalytics.db`, 5 MiB request limit, SECRET_KEY required, Flask-Login active-user loader, CSRFProtect, SQLAlchemy, six blueprints, table creation, protected home and error handlers. SQLite foreign keys enabled on connections. Default production environment, developer tools disabled and local-only by default. |
+| `app/setup.py` | Loopback-only first-run institution and initial administrator creation; process lock, input checks, password hashing, commit/rollback; refuses repeat setup once a user exists. |
+| `app/auth/routes.py`, `app/auth/decorators.py` | Login with hashed-password verification and active status, logout clears dataset session state, server-side allowed-role checks. Developer access additionally requires development configuration, explicit enablement and loopback by default. |
+| `app/admin/routes.py` | Admin-only educator listing, account creation, active/inactive status; password hashing and transaction handling. Listing and institution selection are not filtered by the current institution in these routes; do not claim multi-tenant admin isolation. MVP assumes one institution per installation. |
+| `app/datasets/routes.py` | Admin/Educator dataset listing and details, active selection, metadata-driven generated CSV template, validation, preview, exclusion, confirmation and transactional insertion. Institution scope via Dataset uploader's User.institution_id. UTF-8 comma-separated CSV, 10,000 records / 255 characters per field limits, finite nonnegative study-time validation, configured grade validation and optional absence counts. Session metadata and active dataset ID; token-keyed in-process `_PREVIEW_STORE`, not a staging database. Normal upload errors are preview feedback; normal confirm writes Dataset/StudentRecord, not UploadError rows. |
+| `app/analytics/routes.py`, `app/analytics/services.py` | Authorized selected dataset -> SQLAlchemy retrieval -> temporary pandas DataFrame -> numeric coercion and full-dataset quality -> filters -> descriptive statistics, distribution, assessment summary/scatter, study/absence grouping, exploratory correlations and rule-based findings. UCI categorical logic remains as accepted R10-01 limitation. CSV export reuses server-side filter logic, six canonical columns, formula-like student names escaped, blank missing values, dataset/time filename; no explicit filter metadata. |
+| `app/templates/base.html`, `app/templates/datasets/upload.html`, `app/templates/analytics/dashboard.html`, `app/static/analytics.js`, static tree | Jinja templates, local CSS/JS and branding, upload forms and preview, GET filter form, server-generated JSON (`window.analyticsData`) and Plotly rendering in browser. Dashboard loads Plotly 2.35.2 from `cdn.plot.ly`; external chart library dependency means offline chart rendering cannot be guaranteed. No need to depict CDN receiving student records: chart data comes from Flask, not the CDN. |
+| `app/models.py` | Six implemented tables (see model inventory below). No separate student identity, assessment, course, attendance or filter table. |
+| `app/developer/routes.py`, `services.py`, `audit.py` | Optional development-only database inspection, allowlisted record editing, diagnostics, backup creation and audit logging. Not core Administrator/Educator use cases; diagram as optional maintenance boundary. |
+| `scripts/backup_database.py`, `scripts/restore_database.py`, script inventory | Live DB `instance/eduanalytics.db`; manual verified SQLite backups to sibling `EduAnalytics_Backups`; interactive restore and separate initialization/reset/developer-account utilities. Backup metadata table belongs to backup artifact, not live application ER schema. |
+
+**Model inventory for P2.05 (not yet the full data dictionary):**
+
+| Model / table | Primary key | Foreign key and relationship |
+| --- | --- | --- |
+| Institution / `institution` | `id` integer | One institution to zero or more users |
+| User / `users` | `userid` string | Required `institution_id` -> institution.id; one user to zero or more uploaded datasets; email unique |
+| Dataset / `datasets` | `id` integer | Required `uploaded_by` -> users.userid; one dataset to zero or more student records and upload errors |
+| StudentRecord / `student_records` | `student` integer | Required `dataset_id` -> datasets.id; g3 required, g1/g2/studytime/absences nullable in storage |
+| UploadError / `upload_errors` | `id` integer | Nullable `dataset_id` -> datasets.id; error_message required |
+| AuditEvent / `audit_events` | `id` integer | Nullable `actor_userid` string is not a declared FK; standalone optional developer audit table |
+
+**Diagram rules:** Show browser clients, host firewall boundary (accepted development limitation, not a verified restriction), Waitress, logical Flask modules, ORM, SQLite and external backup location. Show Plotly CDN as a chart-library dependency, not remote database processing. Core actors are Administrator and Educator; distinguish first-run host operator and optional Developer from core actors. Use confirmed upload/preview/exclusion/rollback, filtered analytics/export and denied-access branches. Do not depict machine learning, REST microservices, student/parent accounts, automated report delivery or direct browser-to-database access. Preserve R10 dispositions, including UCI categorical interpretation, absence-unit adaptation, configured G1/G2 requirements and filter-context gap. Formal diagrams and exhaustive model dictionary remain P2.02–P2.07. No code changes or new test execution undertaken for P2.01.
+
+### 8.5 System architecture and supporting pipeline diagrams (P2.02)
+
+**Date:** 13 December 2026. **Implementation baseline:** `57fcd65c8c7b1996fdf4d13e616c10bb458b5a9e`. **Status:** Architecture preparation complete; final visual review and export/archive confirmation deferred to P2.07. Three versions are retained as working alternatives, not three separate official architectures.
+
+| Artifact / version | Purpose and evidence | Status |
+| --- | --- | --- |
+| `EduAnalytics_System_Architecture.drawio` / `.svg` / `.png` | Original report-oriented architecture diagram; editable Draw.io source, vector export and 3600 × 3240 PNG. XML parsing and PNG integrity/dimensions verified in this update. | Prepared; local team archive not confirmed |
+| Team's original Canva whiteboard | Architecture and both pipelines; content read successfully. Connector does not permit direct whiteboard editing. | Preserved unchanged |
+| `EduAnalytics — Technical Diagrams` (Canva presentation) | Three fixed pages: architecture, import and analytics pipelines; 109 individual elements and page editability verified. Import source PPTX is optional backup, not the final project presentation. | Editable working alternative; team requested refreshed visual styling |
+| `EduAnalytics Architecture` (Canva presentation) | Contemporary redesign, generated natively in Canva, three saved pages at 1920 × 1080; page count and extracted text verified. | Latest design candidate; visual proof, connector-level editability and exact arrow directions pending |
+
+**Required technical content:**
+
+- Architecture: Administrator/Educator browsers on host or authorized LAN; HTTP TCP 5000 to Waitress on a single Windows host; Flask factory and authentication, administration, dataset, analytics, first-run setup and optional Developer modules; CSV validation and pandas processing, Jinja2 templates, SQLAlchemy ORM and SQLite `instance/eduanalytics.db`; manual backup/restore outside Git. Browser requests Plotly.js chart library via HTTPS from an external CDN; no database or student-record flow to CDN is implied. Do not claim verified firewall restriction or complete offline chart rendering.
+- Dataset import: configure metadata, generate CSV template, upload, validate and preview, correct or exclude invalid rows and recheck remaining rows, confirm valid selection, transactional persistence with commit/success and rollback/error outcomes. Normal preview feedback is not a separate staging database or a persisted UploadError log.
+- Academic analytics: authorize/select dataset, retrieve records, pandas preprocessing and quality checks, apply filters. Dashboard branch calculates descriptive statistics/relationships then renders Jinja2 output and browser Plotly charts; CSV branch generates filtered records directly without depending on statistical calculations. Preserve missing values and CSV formula-injection safeguards. No ML prediction is implemented.
+
+**Version review:** The latest Canva design contains the three requested topics and required major component labels. Its extracted text includes inconsistent capitalization of the SQLite filename (`eduanalYTics.db`), possible stray glyphs (`İ?iŁ`) and repeated/ambiguous commit decision text in the import diagram. These are review items, not proven runtime defects. Correct labels to `instance/eduanalytics.db`, remove accidental text if present, check transaction decision and branch labels, and inspect the actual layout, readability and connector directions before final export. The first editable Canva version and original architecture source remain available as fallbacks. A content read does not substitute for rendered inspection. Team has not yet confirmed the final visual version or actual local archive.
+
+**Working export convention:** Retain the editable Canva design privately and export separate figures as `01_System_Architecture.png`, `02_Dataset_Import_Pipeline.png`, `03_Academic_Analytics_Pipeline.png` under the existing private `EduAnalytics_Academic/diagrams/` directory. SVG equivalents are preferred when available and compatible; retain original Draw.io source and optional PPTX backup if useful. Do not publish private Canva links, unreviewed assets or academic files in Git. These are proposed file names/locations, not independently confirmed local files. Include the chosen architecture figure in Chapter 4 and reuse the selected figures for the presentation; suggested caption: *System Architecture of EduAnalytics*.
+
+**Closure boundary:** P2.02 is complete for architecture preparation (E10-028), not final approval of the redesigned Canva version. The supporting import and analytics pipelines are useful inputs to P2.04/P2.06; they do not replace context/detailed DFDs or the complete application workflow. At P2.02 closure, P2.03 was next; it has since been completed (Section 8.6). P2.04–P2.07 remain unchecked. No application changes, fresh regression or formal academic approval are claimed.
+
+### 8.6 Administrator and Educator use-case diagram (P2.03)
+
+**Date:** 13 December 2026. **Source baseline:** `57fcd65c8c7b1996fdf4d13e616c10bb458b5a9e`. **Status:** Complete for diagram preparation and role/association verification (E10-031–032). The final team-edited Page 4 supersedes the earlier drafts, including versions with an abstract Academic user and optional Developer actor. P2.03 is limited to the two core MVP actors; first-run setup and optional Developer Administration remain distinct technical responsibilities, not additional actors in this figure.
+
+| Use case (final figure) | Administrator | Educator | Verified implementation |
+| --- | --- | --- | --- |
+| Manage Educator Accounts (list, create, activate/deactivate) | Yes | No | `app/admin/routes.py`: educator list, create and status routes; `role_required("admin")` |
+| Sign in / sign out | Yes | Yes | `app/auth/routes.py`: login with password and active-status checks; logout clears relevant session state |
+| View Home | Yes | Yes | `app/__init__.py`: protected home route |
+| Browse Datasets & Details | Yes | Yes | `app/datasets/routes.py`: management and detail routes |
+| Select Active Dataset | Yes | Yes | `app/datasets/routes.py`: select route and authorized active dataset lookup |
+| Configure and Import CSV | Yes | Yes | `app/datasets/routes.py`: metadata, template, upload, validation/preview, exclusion and confirmation |
+| View Analytics Dashboard | Yes | Yes | `app/analytics/routes.py`: active/selected dataset dashboard routes |
+| Apply Analytics Filters | Yes | Yes | `app/analytics/routes.py` and `services.py`: server-side request filters |
+| Export Filtered CSV | Yes | Yes | `app/analytics/routes.py`: authorized CSV export reusing filters |
+
+Both core roles use institution-scoped dataset access through the uploader's institution; administrator account-management permissions do not imply multi-tenant isolation. The figure represents user goals and permissions, not a sequential workflow or data flow. No student/parent actor, self-registration, account deletion/password reset or dataset editing/deletion is implied. Grouping sign-in/sign-out and educator-account operations is a deliberate diagram simplification, not a change to the routes or permissions.
+
+**Final design verification:** Team-edited Canva Page 4, 1920 × 1080, contains Administrator on the left, Educator on the right and the nine use-case shapes within the central EduAnalytics System boundary. The final read-only inspection confirmed the subtitle `Role-based interactions for Administrator and Educator`, `Select Active Dataset` (singular), one Administrator-only use case, eight shared use cases and 17 solid undirected associations (nine from Administrator, eight from Educator). All 17 start/end markers are NONE. Three administrator-side connector ends are not snapped to the shapes but their coordinates align with the intended targets; check visually at P2.07. Editable page structure and label contents were verified; the actual rendered figure was not independently inspected. The representative's revisions supersede prior Canva drafts; no separate Guide/HOD approval is implied.
+
+**Private deliverable:** Retain the editable Canva source privately. Export Page 4 only as `EduAnalytics_Academic/diagrams/04_Use_Case_Diagram.png`, preferably 2× (3840 × 2160) where available, with background retained and compression disabled; SVG is optional. Suggested report caption: *Use-Case Diagram of EduAnalytics*. The user requested the export filename; actual downloaded bytes, local storage and final print readability have not been independently confirmed. No design link or academic image is included in the public repository update. Review all figures together under P2.07.
+
+**Closure:** P2.03 complete; Phase 2 3/7, overall 14/54. Next P2.04 — formal context and detailed data-flow diagrams; the existing supporting pipeline figures do not replace them. No application code or test files changed and no fresh regression performed. The historical 181-test result remains E10-024.
 
 ## 9. Definition of Done
 
@@ -577,7 +666,7 @@ This register includes open evidence dependencies and accepted source/contract m
 | Phase | Status | Completed actions | Completion date |
 | --- | --- | ---: | --- |
 | 1 — Documentation planning and evidence collection | Complete | 11/11 | 2026-12-13 |
-| 2 — System architecture and technical diagrams | Pending | 0/7 | Pending |
+| 2 — System architecture and technical diagrams | In Progress | 3/7 | Pending |
 | 3 — Application screenshots and dataset evidence | Pending | 0/8 | Pending |
 | 4 — Project report preparation | Pending | 0/10 | Pending |
 | 5 — Presentation preparation | Pending | 0/5 | Pending |
@@ -585,10 +674,10 @@ This register includes open evidence dependencies and accepted source/contract m
 | 7 — Final approval and Sprint 11 handover | Pending | 0/5 | Pending |
 
 **Phase completion:** 1/7 (14.3%).  
-**Action completion:** 11/54 (20.4%). Phase 1 action completion: 11/11 (100%). This is an unweighted count of checklist actions, not an effort estimate.  
-**Current action:** Review, stage, commit and push Phase 1 closure changes, then verify matching local/remote HEAD. Next checklist action P2.01 — inspect actual architecture and source code. Phase 2 not started.  
+**Action completion:** 14/54 (25.9%). Phase 1 action completion: 11/11 (100%). Phase 2 action completion: 3/7 (42.9%). This is an unweighted count of checklist actions, not an effort estimate.  
+**Current action:** P2.04 — prepare context and appropriate detailed data-flow diagrams for upload, validation, import, analytics and export. P2.01–P2.03 complete; final diagram review/export remains P2.07.  
 **Sprint approval:** Pending.  
-**Sprint 10 commit/push reference:** `e352e8f3bdc958cdd71990ae96c00fe5ef7030a5` — Add UCI datasets and update Sprint 10 documentation (13 December 2026; E10-015). User reports unstaged `app/datasets/routes.py`, Sprint 9 and Sprint 10 documents, plus untracked `tests/test_studytime_validation.py` (E10-024). Phase 1 closure changes not yet committed or pushed; no remote writes by assistant.  
+**Sprint 10 commit/push reference:** `57fcd65c8c7b1996fdf4d13e616c10bb458b5a9e` — Complete Sprint 10 Phase 1 and strengthen study-time validation (13 December 2026; E10-026). Previous dataset delivery `e352e8f` (E10-015). P2.01–P2.03 tracker revision authorized for Git delivery; new commit SHA and delivery verification must be recorded after the commit exists.  
 **Sprint 11 handover:** Pending.
 
 ### 10.1 Change log
@@ -615,6 +704,13 @@ This register includes open evidence dependencies and accepted source/contract m
 | 2026-12-13 | Recorded team issue decisions, firewall/ACL inspection and accepted limitations, post-correction 24/171 passing tests, corrected Sprint 9 document and isolated validator ten cases passed. Local targeted test and final expanded regression pending; progress 9/54 | E10-020–023 |
 | 2026-12-13 | Recorded local expanded regression: 181 passed in 47.71s; all nine issues dispositioned. Closed P1.10/P1.11 and Phase 1 under earlier representative direction; progress 11/54. Four local changes await staging, commit/push and delivery verification. Next P2.01 | E10-024–025 |
 
+| 2026-12-13 | Verified Phase 1 delivery at `57fcd65`, four expected files and corrected documents/tests | E10-026 |
+| 2026-12-13 | Inspected actual application architecture at `57fcd65`; completed P2.01 and recorded diagram source inventory. Phase 2 1/7; overall 12/54; next P2.02 | E10-027 |
+
+| 2026-12-13 | Completed P2.02 architecture preparation; recorded original Draw.io/SVG/PNG deliverables, Canva alternatives, modern redesign and pending visual/export checks. Phase 2 2/7; overall 13/54; next P2.03 | E10-028–030 |
+
+| 2026-12-13 | Completed P2.03 after final team-edited Canva Page 4 verification: two core actors, nine use cases, 17 undirected associations and corrected labels. Private export naming recorded; rendered proof/archive remain P2.07. Phase 2 3/7; overall 14/54; next P2.04 | E10-031–032 |
+
 ---
 
-**Current status: IN PROGRESS — PHASE 1 COMPLETE (11/11); 181 TESTS PASSED; CLOSURE COMMIT/PUSH PENDING; NEXT P2.01.**
+**Current status: IN PROGRESS — PHASE 1 DELIVERED (11/11); PHASE 2 IN PROGRESS (3/7); 181 HISTORICAL LOCAL TESTS PASSED; NEXT P2.04.**
