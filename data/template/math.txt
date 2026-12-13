@@ -1,0 +1,9 @@
+Dataset Name	UCI Student Performance - Mathematics
+Subject	Mathematics
+Department	Leave blank
+Academic Year	Leave blank
+Class / Section	Leave blank
+Maximum Grade	20
+G1 Label	First Period Grade
+G2 Label	Second Period Grade
+G3 Label	Final Grade
