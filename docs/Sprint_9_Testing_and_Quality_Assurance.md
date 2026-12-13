@@ -4,8 +4,8 @@
 Platform\
 **Course:** VTU BCD586 Mini Project\
 **Sprint:** 9\
-**Version:** 1.0 --- Planning Draft\
-**Status:** In progress — Phases 1–6 complete; Phase 7 pending\
+**Version:** 1.1 --- Completion-status reconciliation (13 December 2026)\
+**Status:** Complete — Phases 1–7 complete on 8 November 2026\
 **Predecessor:** Sprint 8 --- Filtered Analytics Export & Integration
 Testing\
 **Primary deliverable:** A verified, stable EduAnalytics MVP with
@@ -100,7 +100,7 @@ independently tested during Sprint 9.
 
 ### 2.1 Outstanding Verification Identified Before Sprint 9
 
-The current MVP specification still leaves these acceptance items
+At the start of Sprint 9, the MVP specification left these acceptance items
 unchecked:
 
 -   Verify the application runs on one designated host PC and stores its
@@ -179,8 +179,7 @@ evidence; add new dated evidence.
 
 ## 4. Test Environment and Safety Preparation
 
-Record the actual values before testing. Do not invent machine, network,
-account, or software details.
+Historical preparation template. Pending entries below are not new open sprint actions; recorded environment evidence is in Phase 1. Fields not captured in the historical evidence are not reconstructed.
 
   -----------------------------------------------------------------------
   Item                                Value to record
@@ -670,9 +669,9 @@ is ready to proceed to report preparation and demonstration work.
 -   [x] Confirm no database, backup, secret, credential, or real student
     data is included.
 -   [x] Confirm the latest full test result is recorded accurately.
--   [ ] Obtain team review.
--   [ ] Obtain explicit approval before commit or push.
--   [ ] Record the Sprint 9 completion decision and next action.
+-   [x] Obtain team review.
+-   [x] Obtain explicit approval before commit or push.
+-   [x] Record the Sprint 9 completion decision and next action.
 
 **Exit evidence:** Completed Sprint 9 QA record, reviewed changes,
 recorded test result, and release-readiness decision.
@@ -690,8 +689,7 @@ delivery phases, with documented limitations retained.
 ## 6. Test Case Register
 
 Use unique IDs and record actual outcomes. The following register
-defines planned tests; statuses below reflect the evidence recorded through
-Phase 4.
+defines planned tests; statuses below reflect the recorded Sprint 9 outcomes, including later phase evidence.
 
   -------------------------------------------------------------------------------
   Test ID        Area             Test            Expected result  Status
@@ -911,7 +909,7 @@ approved the risk.
 Complete this section only after the sprint work and evidence have been
 reviewed.
 
--   **Final status:** Pending team approval
+-   **Final status:** Complete — 8 November 2026
 -   **Test environment:** Windows host, Python 3.12.2, project virtual environment, trusted private home LAN
 -   **End-to-end workflow:** Passed; Administrator/Educator login, dataset import, analytics, filters, export, and logout verified
 -   **LAN and multi-user verification:** Passed across two Windows laptops and two Android sessions
@@ -920,11 +918,10 @@ reviewed.
 -   **Defects found:** QA-001 and QA-002; both fixed and retested
 -   **Critical/high defects remaining:** None
 -   **Documentation review:** Completed through Phase 7 review
--   **Git review:** Completed; no sensitive files detected; no commit or push performed
--   **Team approval:** Pending explicit approval
--   **Commit / push reference:** Pending; do not invent or fill until
-    performed and approved.
--   **Release-readiness decision:** Pending
+-   **Git review:** Completed; no sensitive files detected in the recorded review. Delivery subsequently confirmed by the team.
+-   **Team approval:** Final user review and explicit commit/push approval recorded in Phase 7 and Section 8.F.
+-   **Commit / push reference:** Sprint 9 delivery confirmed by the team; the document is present in the subsequently verified repository revision `e352e8f3bdc958cdd71990ae96c00fe5ef7030a5`. The exact original Sprint 9 closure commit is not independently established here.
+-   **Release-readiness decision:** Ready for Sprint 10 and Sprint 11 preparation, subject to documented limitations.
 
 ### Known Limitations to Carry Forward
 
@@ -968,15 +965,14 @@ exit evidence exists.
   Phase 6 --- Defect      Complete                 
   Fixing and Retesting                            
 
-  Phase 7 ---             In progress              
+  Phase 7 ---             Complete                 
   Documentation, Final QA                         
   Review, and Release                             
   Readiness                                       
   -----------------------------------------------------------------------
 
-**Current Sprint Status:** Phases 1–6 complete; Phase 7 in progress.\
-**Next Action:** Complete the final documentation and Git review, obtain team
-approval, and record the release-readiness decision.
+**Current Sprint Status:** Phases 1–7 complete.\
+**Next Action:** Proceed with Sprint 10 report and presentation preparation, subject to its own acceptance review.
 
 ------------------------------------------------------------------------
 
@@ -995,6 +991,14 @@ the academic report or final demonstration work.
 Do not claim the whole MVP is complete solely because Sprint 9 passes.
 The final MVP declaration must also satisfy the frozen acceptance
 criteria and the academic delivery requirements.
+
+------------------------------------------------------------------------
+
+## 12. Completion-status reconciliation — 13 December 2026
+
+This documentation-only revision reconciles the obsolete header, Phase 7 checklist, completion summary and progress record with the existing dated closure evidence. Sprint 9 regression history remains **171 passed in 31.50 seconds on 8 November 2026**; later tests belong to Sprint 10 and do not replace it.
+
+The team representative reconfirmed Sprint 9 completion and reported that another team member successfully installed the application using the README on their device. Sprint 10 additionally inspected firewall policy and backup ACLs; the current development configuration was accepted with limitations, not certified for production or real institutional data. Refer to Sprint 10 R10-07/R10-08 for the dated follow-up evidence. The historical environment template and limitations are preserved rather than retrospectively inventing missing details.
 
 ------------------------------------------------------------------------
 

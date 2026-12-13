@@ -1,5 +1,6 @@
 from io import BytesIO
 
+import math
 import csv
 import uuid
 from io import BytesIO, StringIO
@@ -190,7 +191,7 @@ def _validate_csv(file_storage, metadata):
                 if value:
                     try:
                         studytime = float(value)
-                        if studytime < 0:
+                        if not math.isfinite(studytime) or studytime < 0:
                             raise ValueError
                         record[internal] = studytime
                     except ValueError:

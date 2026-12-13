@@ -12,7 +12,7 @@
 | MVP baseline | Version 1.0 — Frozen |
 | Previous sprint | Sprint 9 — Testing and Quality Assurance |
 | Previous sprint status | Complete and pushed to GitHub; delivered baseline verified at `b932da7122416bb62a8d4ef0094ef34874ac4f12` (E10-007) |
-| Sprint 10 status | In Progress — Phase 1 |
+| Sprint 10 status | In Progress — Phase 1 complete; Phase 2 next; Phase 1 delivery pending |
 | Tracking document initialized | 9 December 2026 |
 | Completion date | Pending |
 | Next sprint | Sprint 11 — Final Demo and Viva Preparation |
@@ -32,7 +32,7 @@ Prepare an accurate, college-format mini-project report and a coherent presentat
 | [README](../README.md) | Implemented features, setup, tests and limitations | Reviewed against repository baseline (E10-010) |
 | [Sprint 9 QA record](Sprint_9_Testing_and_Quality_Assurance.md) | End-to-end, security, LAN, regression, retest and closure evidence | Delivered baseline verified; closure content reviewed, stale status fields to reconcile (E10-010; P1.10) |
 | Sprint 3–8 records and Developer Administration documentation | Supporting implementation and verification evidence | Repository versions reviewed for evidence collection (E10-010) |
-| Current source code, models, sample data and running application | Implementation-level verification, diagrams and results | Source reviewed; both UCI datasets and unfiltered dashboard evidence verified; local CSV/commit verification pending (E10-010–014) |
+| Current source code, models, sample data and running application | Implementation-level verification, diagrams and results | Source reviewed; both UCI datasets, unfiltered dashboard evidence and committed CSV mappings verified (E10-010–015); acceptance reconciliation recorded (E10-016) |
 
 The supplied VTU scheme identifies BCD586 as a two-credit mini-project course with 100 CIE marks and no SEE component. The CIE allocation is report 50, presentation skill 25 and question-and-answer session 25. Sprint 10 addresses the report and presentation; Sprint 11 addresses final rehearsal and viva readiness. These are evaluation categories, not guaranteed marks.
 
@@ -171,7 +171,7 @@ Work on one pending action at a time. Inspect evidence, carry out the action, ve
 
 ### Phase 1 — Documentation Planning and Evidence Collection
 
-**Status:** In Progress
+**Status:** Complete — 13 December 2026. All nine issues dispositioned for planning; corrected validator and expanded local regression passed (E10-020–024). Working plan confirmed under prior representative direction (E10-017, E10-025). Git delivery of closure changes pending.
 
 - [x] **P1.01** Identify the VTU mini-project evaluation criteria from the supplied scheme (pp. 5–6).
 - [x] **P1.02** Establish the frozen Version 1.0 specification as the scope baseline.
@@ -181,11 +181,13 @@ Work on one pending action at a time. Inspect evidence, carry out the action, ve
 - [x] **P1.06** Confirm private academic workspace and shared team responsibilities. Team representative confirmed workspace created outside Git, DOCX/PDF/PPTX as working formats, and that no submission deadline has been announced. Formal submission specifications remain pending announcement and will be checked before delivery (E10-008).
 - [x] **P1.07** Record current Git branch, commit ID, remote tracking state and working-tree status; verify the delivered GitHub revision. Sprint 9 closure document content is to be inspected under P1.08/P1.10.
 - [x] **P1.08** Collect current README, Sprint 3–9 records, optional Developer Administration record, source tree, database models and relevant tests (E10-010; collection complete, not exhaustive QA).
-- [ ] **P1.09** Confirm both selected UCI source files (Mathematics and Portuguese), conversion method, provenance, grade scale, absence units, handling of optional fields and demonstration datasets. Sheet values, imports and unfiltered dashboard evidence verified; README prepared; local file review and commit/push verification pending (E10-011–014).
-- [ ] **P1.10** Compile acceptance evidence, regression results and unresolved limitations; reconcile any discrepancies with actual implementation and frozen requirements.
-- [ ] **P1.11** Approve report outline, presentation structure, deliverables, privacy rules and ownership with the team/guide as appropriate.
+- [x] **P1.09** Confirm both selected UCI source files (Mathematics and Portuguese), conversion method, provenance, grade scale, absence units, handling of optional fields and demonstration datasets. Both sheet conversions, imports, unfiltered dashboard evidence, committed CSV mappings and Git delivery verified (E10-011–015). Accepted source-unit and study-time limitations recorded under P1.10; closure is for dataset evidence, not requirements compliance.
+- [x] **P1.10** Compile acceptance evidence, run a fresh baseline regression, and resolve or explicitly approve evidence-backed dispositions for R10-01–09; retest applicable changes and record final regression. All nine dispositions recorded; finite study-time validation corrected and ten new direct-validator cases included in the local full-suite result of 181 passed in 47.71s (E10-020–024; Section 8.2.3). Accepted discrepancies remain visible for final acceptance.
+- [x] **P1.11** Adopt working report outline, presentation structure, deliverables, privacy rules and shared ownership for continued drafting. Existing representative direction and working-format/shared-responsibility decisions retained; reopened verification gate satisfied (E10-017, E10-024–025; Section 8.2.4). Individual allocations and formal whole-team/Guide/HOD approvals remain later gates.
 
 **Exit criteria:** Template and formatting decisions recorded, evidence baseline identified and traceable, dataset and implementation facts established, and documentation plan approved. No invented institutional details or unresolved required-input ambiguities treated as verified.
+
+**Exit decision (13 December 2026):** Phase 1 complete for planning after fresh baseline, nine issue dispositions and final local regression. P1.10 and P1.11 closed under the representative’s earlier request to complete Phase 1 after verification. Commit and verify the four local changes before proceeding with P2.01. No final MVP, production-security or academic sign-off is claimed.
 
 ### Phase 2 — System Architecture and Technical Diagrams
 
@@ -288,14 +290,14 @@ Record each results claim with dataset identifier/source, conversion method, sca
 
 | ID | Deliverable | Location / format | Status |
 | --- | --- | --- | --- |
-| D10-01 | Sprint 10 tracking document | Repository / Markdown | Updated through dataset verification; untracked locally per E10-014 |
+| D10-01 | Sprint 10 tracking document | Repository / Markdown | Published baseline `e352e8f`; Phase 1 closure revision prepared; local replacement, commit and push verification pending |
 | D10-02 | Architecture diagram | Private / editable source + SVG or PNG | Pending |
 | D10-03 | Use-case diagram | Private / editable source + SVG or PNG | Pending |
 | D10-04 | Data-flow diagrams | Private / editable source + SVG or PNG | Pending |
 | D10-05 | ER diagram and database dictionary | Private / editable source + figure/table | Pending |
 | D10-06 | Application workflow diagram | Private / editable source + SVG or PNG | Pending |
 | D10-07 | Application screenshots | Private / PNG | Two import and eight analytics screenshots supplied; private storage confirmation and remaining workflow/role/filter captures pending |
-| D10-08 | Dataset, results and testing evidence | Reviewed public UCI CSV/README in `data/`; private QA evidence and screenshots | Both UCI conversions and unfiltered results verified; README prepared; local publication review and remaining QA pending |
+| D10-08 | Dataset, results and testing evidence | Reviewed public UCI CSV/README in `data/`; private QA evidence and screenshots | Both UCI conversions, unfiltered results and committed raw/processed CSV mappings verified; README published at `e352e8f`; remaining QA pending |
 | D10-09 | Mini-project report | Private / DOCX and PDF | Pending |
 | D10-10 | Project presentation | Private / PPTX; PDF if useful/required | Pending |
 | D10-11 | Closure and Sprint 11 handover | Repository / tracker record; private materials separately | Pending |
@@ -325,6 +327,19 @@ Technical assets D10-02–08 may be selectively published only after verificatio
 | E10-012 | P1.09 (application evidence) | 2026-12-13 | Team supplied two import-completion screenshots and four unfiltered dashboard screenshots per subject. Imports complete, 395 and 649 records, scale 20; independently computed summary metrics match displayed values. Charts visually consistent; UCI categorical study-time handling observed. Absence labels use days and application academic-year metadata 2026–27 is demonstration context, not UCI collection year. Filtered export, individual chart points and full regression not verified by these screenshots. |
 | E10-013 | P1.09 (dataset documentation) | 2026-12-13 | `data/README.md` prepared with source attribution/license, manual Google Sheets mapping, exact headers, verified statistics and limitations. Team questioned need for a conversion script; decision recorded to skip optional script and retain documented manual reproduction steps. Private screenshot directory/naming proposed; actual local storage not independently confirmed. |
 | E10-014 | P1.09 (working-tree check) | 2026-12-13 | Team-provided `git status`: branch `main`, reported up to date with `origin/main`, only untracked `data/` and `docs/Sprint_10_VTU_Report_and_Presentation.md`, nothing staged. This does not establish the individual files present under `data/`, current SHA, live remote HEAD, commit or push. Review exact six dataset files and tracker before staging; verify delivery after commit. |
+| E10-015 | P1.09 (Git delivery and dataset closure) | 2026-12-13 | Team-provided PowerShell shows clean `main`, matching local and remote HEAD `e352e8f3bdc958cdd71990ae96c00fe5ef7030a5`. Independent GitHub tree and commit inspection confirms ten added files, including six expected dataset files, tracker and three optional `data/template/` form-copy helper files. Read both committed raw and processed CSV pairs: 395 Mathematics and 649 Portuguese rows, exact six generated headers, correct pseudonymous labels and all 5,220 retained source values matching in source row order. Read committed README and helper files; no private academic material evident in those additions. Helper execution not tested. Source files compared as committed, not byte-for-byte against an independently downloaded UCI archive. P1.09 complete for dataset evidence; P1.10 semantic/acceptance reconciliation remains open. |
+
+| E10-016 | P1.10 (acceptance reconciliation) | 2026-12-13 | Read-only review at `e352e8f3bdc958cdd71990ae96c00fe5ef7030a5`: frozen MVP Sections 3, 4 and 11; Sprint 9 QA record; README; upload validation and analytics/export implementation. Historical 171 passed in 31.50 seconds (8 November 2026), both historical High defects closed, stale Sprint 9 status fields superseded by completion narrative and verified Git delivery. New UCI dashboard evidence retained separately. Contract deviations and unverified acceptance items classified with required fixes/checks, targets and gates in Section 8.2.3. No fresh test run, code changes, frozen-scope amendment or acceptance waiver performed. |
+| E10-017 | P1.11 (working plan closure) | 2026-12-13 | Team representative requested completion of P1.10, P1.11 and Phase 1. Treat this as authorization to proceed with the existing working documentation plan, in conjunction with earlier HOD-template, private workspace, shared team responsibility and file-format decisions (E10-006, E10-008). Working report outline, presentation sequence, deliverables, shared work packages and review gates recorded in Section 8.2.4. No separate all-member vote, individual assignment, guide approval or formal academic sign-off evidenced. Phase 1 closed for planning only; blockers explicitly carried forward. |
+
+| E10-018 | P1.10/P1.11 (reopening) | 2026-12-13 | Team representative requested fresh regression and answers to R10-01–09 before Phase 1 completion. Earlier planning-only closure superseded; P1.10 and P1.11 reopened pending verification and final plan confirmation. No new test result or correction claimed at reopening. See Section 8.2.3. |
+| E10-019 | P1.10 (fresh baseline regression) | 2026-12-13 | Team-provided local Windows PowerShell output from activated `.venv`: branch `main`, reported up to date with `origin/main`, only unstaged modification `docs/Sprint_10_VTU_Report_and_Presentation.md`; HEAD `e352e8f3bdc958cdd71990ae96c00fe5ef7030a5`; reported Python 3.15.0 and pytest 9.1.1. `python -m pytest -q` completed with **171 passed in 48.40s**, no failures reported. Baseline established before corrections; no independent rerun or new remote check performed. R10-01–09 and post-correction regression remain pending. |
+| E10-020 | P1.10 (team dispositions) | 2026-12-13 | Team representative clarified R10-01–07; retain existing behavior, demonstration year and export; independent README installation team-confirmed; correct Sprint 9 status fields. See current disposition table. |
+| E10-021 | P1.10 (security inspection) | 2026-12-13 | Team supplied actual Windows firewall, listener/start/stop, backup folder and ten file ACLs and sandbox group membership; accepted existing configuration with development-only limitations. No permissions or rules changed; effective access/public exposure not exhaustively tested. |
+| E10-022 | P1.10 (post-correction regression) | 2026-12-13 | User supplied `python -m pytest tests/test_dataset_upload.py -q`: 24 passed in 20.67s; `python -m pytest -q`: 171 passed in 46.26s. Corrected uploaded routes contains finite guard. Historical baseline preserved; no current Git revision independently established for local change. |
+| E10-023 | P1.10 (document and targeted validator) | 2026-12-13 | Corrected uploaded Sprint 9 document status; directly executed exact extracted validator from uploaded corrected routes, ten input cases passed. Prepared persistent parameterized test file for local project. Local expanded suite not yet executed; no remote writes. |
+| E10-024 | P1.10 (final expanded local regression and working tree) | 2026-12-13 | Team supplied activated `.venv` PowerShell output: `python -m pytest -q` completed with **181 passed in 47.71s**, no failures reported. Ten new parameterized direct-validator cases added to prior 171 tests. `git status` reports `main` up to date with `origin/main`, three unstaged modified files (`app/datasets/routes.py`, `docs/Sprint_9_Testing_and_Quality_Assurance.md`, `docs/Sprint_10_VTU_Report_and_Presentation.md`) and untracked `tests/test_studytime_validation.py`. No new SHA or remote verification; exact local diff not independently reviewed. |
+| E10-025 | P1.10/P1.11 (Phase 1 closure) | 2026-12-13 | Nine issue dispositions recorded and expanded regression passed. Prior representative request to complete Phase 1 after verification is the basis for closing P1.10/P1.11; existing working plan retained, accepted development limitations and later formal approvals preserved. Phase 1 11/11; overall 11/54; next P2.01 after local commit/push review and verification. No claim of formal academic approval or full MVP compliance. |
 
 For subsequent entries record action ID, actual date, evidence location or non-sensitive reference, outcome, reviewer and any follow-up. Keep confidential evidence in the private workspace.
 
@@ -336,10 +351,10 @@ The team has adopted the HOD-provided report template, the submitted synopsis es
 | --- | --- | --- |
 | P1.06 | Team confirms private academic workspace created/verified outside Git, shared team collaboration, DOCX/PDF/PPTX working formats; submission deadline not announced (E10-008) | Completed for planning; confirm official submission/binding requirements when announced (P5.01/P7.02) |
 | P1.07 | Verified 9 December 2026: `main`, commit `b932da7122416bb62a8d4ef0094ef34874ac4f12`, matching local `HEAD`, `origin/main`, and remote `HEAD`; untracked Sprint 10 tracker only | Git delivery/revision verified; inspect contents of Sprint 9 closure under P1.08/P1.10 |
-| P1.08 | Repository source and historical records inspected (E10-010; Section 8.2.1) | Completed for evidence collection; acceptance reconciliation remains P1.10 |
-| P1.09 | Both source/processed sheets verified, actual imports and unfiltered dashboard metrics checked, README prepared, optional script skipped (E10-011–014; Section 8.2.2) | Review local dataset file list and staged contents; commit/push reviewed files and verify delivery. Reconcile study-time contract and absence-unit labels in P1.10; full Phase 3 checks remain pending |
-| P1.10 | Historical Sprint 9 result of 171 tests passed and source/QA review findings recorded; both live UCI dashboards supplied | Reconcile stale Sprint 9 status, independent setup, backup/firewall evidence, dynamic optional grades, export context, categorical study-time contract and absence labels; record dispositions and retest as needed. No fresh test run assumed |
-| P1.11 | Seven-phase sprint plan, working seven-chapter outline, proposed deliverables and privacy rules | Explicit team approval of plan/owners; guide review of report draft later; unresolved institutional submission rules tracked without invented dates |
+| P1.08 | Repository source and historical records inspected (E10-010; Section 8.2.1) | Completed for evidence collection; dispositions recorded under P1.10 |
+| P1.09 | Both source/processed sheets verified, actual imports and unfiltered dashboard metrics checked, README and committed files verified; optional script skipped (E10-011–015; Section 8.2.2) | Complete; accepted limitations recorded in P1.10; full Phase 3 checks remain pending |
+| P1.10 | Historical QA and current source/contract reviewed; baseline 171 passed; nine dispositions; corrected validator and final expanded regression 181 passed (E10-016, E10-018–024) | Complete for planning; preserve accepted discrepancies for final acceptance; Git delivery pending |
+| P1.11 | Working report/presentation plan, deliverables, privacy policy and shared responsibility adopted (E10-017, E10-025; Section 8.2.4) | Complete for planning; formal academic approval remains a later gate |
 
 **Read-only PowerShell evidence collection from the local project root:**
 
@@ -385,7 +400,7 @@ Student Name *,First Period Grade *,Second Period Grade *,Final Grade *,Study Ti
 | `raw/student-mat.csv` → `processed/uci_mathematics.csv` | 395 | 0–20 | 0 |
 | `raw/student-por.csv` → `processed/uci_portuguese.csv` | 649 | 0–20 | 0 |
 
-Both files represent subject-specific records, not necessarily 1,044 unique individuals or a verified single class. The five retained source values match row by row in the Google Sheets. The application accepts both files, with source-filename recognition and original study-time categories 1–4 (under 2, 2–5, 5–10, over 10 hours/week). These codes are not exact hours. Absences preserve original counts, not verified days. No conversion script is required; the team chose documented manual preprocessing. The source sheets were not edited.
+Both files represent subject-specific records, not necessarily 1,044 unique individuals or a verified single class. The five retained source values match row by row in the Google Sheets and independently in the committed raw/processed CSV pairs at `e352e8f` (E10-015). The application accepts both files, with source-filename recognition and original study-time categories 1–4 (under 2, 2–5, 5–10, over 10 hours/week). These codes are not exact hours. Absences preserve original counts, not verified days. No conversion script is required; the team chose documented manual preprocessing. The source sheets were not edited.
 
 | Unfiltered reference statistic | Mathematics | Portuguese |
 | --- | ---: | ---: |
@@ -412,26 +427,138 @@ Summary statistics independently calculated from processed sheets and compared w
 | Both live imports verified | Complete |
 | Mathematics unfiltered dashboard verified | Complete |
 | Portuguese unfiltered dashboard verified | Complete |
-| Dataset README prepared | Complete; local copy/staged review pending |
+| Dataset README prepared | Complete; committed copy reviewed |
 | Conversion script | Not required; skipped by team decision (not counted) |
-| Local file review and Git delivery verification | Pending |
+| Local file review and Git delivery verification | Complete; clean local tree reported, remote commit and committed file contents independently verified |
 
-**P1.09 subtask progress: 7/8 (87.5%)**, excluding optional script. Keep P1.09 open until review and Git delivery evidence are recorded. The Phase 3 workflow, privacy and filter/export checks are not closed by this early evidence.
+**P1.09 subtask progress: 8/8 (100%)**, excluding optional script. Closed for dataset evidence on 13 December 2026 (E10-015). The Phase 3 workflow, privacy and filter/export checks and P1.10 contract reconciliation are not closed by this evidence.
+
+### 8.2.3 Acceptance reconciliation and follow-up gates (P1.10)
+
+**Review date:** 13 December 2026. **Source revision:** [`e352e8f3bdc958cdd71990ae96c00fe5ef7030a5`](https://github.com/Sadeeya-Fathima/EduAnalytics/tree/e352e8f3bdc958cdd71990ae96c00fe5ef7030a5). The dataset/documentation commit adds ten files without changing existing application files. Historical Sprint 9 evidence refers to the earlier application baseline. A fresh team-executed Sprint 10 baseline at the recorded revision is now available (E10-019). Source inspection is not runtime execution. The current screenshot runtime revision was not independently captured. The frozen MVP remains Version 1.0; no code or requirements changes are authorized or implemented by this tracker update.
+
+| Acceptance area (MVP Section 11) | Evidence and reconciliation | Status for final acceptance |
+| --- | --- | --- |
+| A — Authentication | Historical Sprint 9 login/logout, protected routes, role restrictions and authorization checks; QA-002 closed after protected-route browser retest | Historical pass; retain and recheck if baseline changes |
+| B — Foundation | Source and model inspection (E10-010); historical tests and running application evidence | Historical/source-supported; Phase 2 diagram verification pending |
+| C — Upload/validation | Both UCI imports and 1,044 committed row mappings verified (E10-011–015); QA-001 invalid-row exclusion fixed, 24 focused tests and browser retest reported. Configured G1/G2 blanks rejected despite frozen nullable contract | Partial; contract gap R10-04 remains |
+| D — Dataset management | Both imports and unfiltered selected-dataset dashboards supplied; historical institution-scoped management and access checks | Historical and representative current evidence; full role/workflow capture P3.03–04 |
+| E — Analytics | Independently checked unfiltered metrics for 395 Mathematics and 649 Portuguese records; categorical rendering observed; charts visually consistent; historical filters and empty-result tests | Partial; R10-01/R10-02, filtered/empty-data verification P3.05/P3.07 |
+| F — Export | Sprint 9 reports matching filtered CSV; source reuses server-side filter logic and writes six canonical headers. Filename identifies dataset but active filters not recorded in the file or accompanying metadata in the reviewed route | Partial; R10-05 and live export reconciliation P3.06 |
+| G — LAN/multi-user | Historical same-LAN Windows/Android sessions, role enforcement and host shutdown verified; Sprint 9 checks firewall/private scope, but no new independent rule/profile evidence in Sprint 10 | Historical pass with boundary verification outstanding (R10-08); no cross-network/public deployment claim |
+| H — Quality/delivery | Historical full regression 171 passed in 31.50 s on 8 November 2026; QA-001/002 closed with retest evidence. Section 11.H independent README setup and final report remain unchecked. Fresh baseline: 171 passed in 48.40 s on 13 December 2026 (E10-019) | Open R10-07 and report delivery phases; final regression required after fixes |
+
+**Historical QA reconciliation:** Sprint 9 Phase 7 completion evidence and final document status state complete/release-ready on 8 November 2026, with explicit commit approval; the header, Phase 7 boxes, Sections 9–10 summary/progress retain obsolete pending wording. Use the dated closure narrative plus actual delivered `b932da7` baseline and team confirmation, not the stale header. Preserve historical run count and limitations. Correct stale summary fields in a reviewed documentation-only change; do not overwrite history or invent a fresh test pass.
+
+#### Disposition register
+
+| ID | Finding and evidence | Required disposition / verification gate | Status |
+| --- | --- | --- | --- |
+| R10-01 | Frozen MVP §§3.2–3.4 and submitted synopsis require blank UCI `studytime`; committed UCI CSVs retain codes 1–4. `app/analytics/routes.py` lines 81–94 infers categorical mode from filename and filtered values; `services.py` lines 371–388 maps the ranges and suppresses hour average. Both dashboards display categories. The import validator still describes hours. | Retain verified demonstration data and report the deviation. Propose controlled contract alignment allowing documented categorical values distinct from actual hours, with source/type validation and stable classification independent of active filters; alternatively use strict blank-field conversion if change not approved. Team review of any contract amendment, update affected docs/synopsis wording with guide as appropriate, targeted categorical/invalid-code/filtered/empty-data tests. P3.02/P3.05/P6.02–04. | Open — contract/acceptance blocker; no amendment approved by this update |
+| R10-02 | Frozen §§3.2–3.4 require verified absence units; `services.py` lines 391–404 labels groups as days even for UCI counts. Both screenshots confirm label issue. | Preserve original counts; use neutral count-based labels for unknown units, only use days when verified. Review chart labels, filters, findings, import instructions and exports; test group boundaries and refresh report screenshots. P3.05/P6.02–04. | Open — accuracy/acceptance blocker |
+| R10-03 | Demonstration imports display academic year 2026–27; this is not established as UCI collection year. Source spans two schools; a single class is not established. `data/README.md` documents demo context. | Keep historical screenshots as evidence; do not claim historical year or one class. Use blank/unknown metadata in final demo where supported, or clearly identify demo context. Confirm before P3.02/P3.08/P6.02. | Documented; final metadata/screenshot check pending |
+| R10-04 | Frozen §3.2 permits blank G1/G2; `app/datasets/routes.py` lines 177–188 attempts `float(value)` for configured G1/G2, rejecting blanks. Omitting a whole assessment column is supported when its label is blank, not equivalent to per-record missing grades. | Correct optional configured grade validation/storage or seek explicit controlled requirements disposition; regression cases for blank G1/G2 with valid G3, blank G3 rejection, out-of-range and omitted labels; check downstream missing-data handling and export. P3.02/P3.07/P6.03–04. | Open — contract/acceptance blocker |
+| R10-05 | Frozen Module 6 item 4 requires dataset/filter context. `app/analytics/routes.py` lines 44–65 uses dataset name/id/timestamp filename; `services.py` lines 24–54 writes only canonical fields, no filter-context metadata. Historical matching-row tests do not prove context delivery. | Provide explicit filter context in a CSV-compatible filename or accompanying metadata without changing core record schema unnecessarily; verify authorized scoped export, exact filtered rows, context, empty results and formula-injection safeguards. P3.06/P6.03–04. | Open — contract/acceptance blocker |
+| R10-06 | Sprint 9 header/checklists/summary stale; Phase 7 narrative and final document status state complete and release-ready. | Use reconciled history above. Update stale fields in a reviewed documentation-only revision; retain historical evidence. P6.03/P7.03. | Reconciled for planning; document cleanup pending |
+| R10-07 | Frozen §11.H independent new-member README setup unchecked; separate Windows-user/machine setup explicitly unverified in README and Sprint 9. | Have another team member follow README on a separate Windows account/machine without undocumented assistance; record prerequisites, commands, issues and successful login/import/export or failure. P6.04; use demo data only. | Open — required acceptance evidence |
+| R10-08 | Sprint 9 records trusted LAN/firewall checks; detailed effective host firewall scope and backup-folder ACLs not independently verified here; README explicitly notes backup permission limitation. | Inspect actual Windows firewall profile/rules and intended scope, backup directory effective ACLs and authorized access; preserve private evidence; keep firewall enabled and do not use real institutional records until controls reviewed. P6.04. | Open — security evidence / real-data restriction |
+| R10-09 | Upload `studytime` validation checks `float(value) < 0` rather than finiteness (`routes.py` lines 189–200); potential non-finite values deserve a targeted negative test. No runtime exploit or failed test established by inspection. | Test NaN/infinity and malformed study-time values; reject non-finite input if accepted; record results and regression under P6.03. | Open — test candidate, not confirmed runtime failure |
+
+**Planning disposition (superseded by E10-018):** Source review and initial reconciliation are complete, but P1.10 is reopened for fresh regression and issue resolution before Phase 1 closure. This does not close R10-01/02/04/05/07 or any outstanding security checks. Correctness/acceptance blockers must be resolved and retested or formally dispositioned by authorized team/guide before final acceptance. Do not change frozen scope silently. Keep major features excluded; prefer narrow corrections. Run focused tests for each approved change and then the full regression suite; record the actual command, environment, revision, date and output. Keep Phase 3 evidence checks distinct from prior unfiltered screenshot checks.
+
+#### Phase 1 reopening and regression gate (E10-018)
+
+Team representative requested a fresh regression run and answers to all R10-01–09 before marking Phase 1 complete. The earlier planning-only closure is superseded; retain its historical evidence and working plan. No code, requirements amendment, issue fix or test outcome is claimed by this update.
+
+**Baseline run (local Windows project, activated virtual environment):**
+
+```powershell
+git status
+git rev-parse HEAD
+python --version
+python -m pytest --version
+python -m pytest -q
+```
+
+**Baseline result — PASS (E10-019, 13 December 2026 IST):**
+
+| Parameter | Recorded evidence |
+| --- | --- |
+| Environment | Local Windows PowerShell, activated `.venv` |
+| Branch / revision | `main` / `e352e8f3bdc958cdd71990ae96c00fe5ef7030a5` |
+| Working tree | Only Sprint 10 tracker modified (unstaged); no application changes reported |
+| Python / pytest | `3.15.0` / `9.1.1` (as reported by terminal) |
+| Command | `python -m pytest -q` |
+| Result | 171 passed in 48.40s |
+| Evidence type | Team-provided terminal output, not an assistant-executed run |
+
+The baseline matches the historical Sprint 9 test count of 171; elapsed time is not a controlled performance comparison. A passing baseline does not prove the nine issues are resolved. After each approved correction, run focused tests, then one final full regression. Keep evidence privately and avoid committing local databases, secrets or identifying screenshots.
+
+**Next issue:** R10-01 — controlled study-time contract decision. Proposed, not yet approved: retain UCI codes 1–4 and distinguish categorical ranges from finite non-negative measured hours; retain six CSV fields, require unambiguous dataset-level interpretation, reject invalid codes, preserve optional blanks and keep classification stable across filters. Update frozen requirements through a recorded amendment only after explicit approval. No code or contract edited in E10-019.
+
+| Issue | Proposed decision/check before closure | Evidence needed |
+| --- | --- | --- |
+| R10-01 | Seek explicit controlled approval to retain UCI category codes 1–4 and distinguish them from measured hours; otherwise use blank UCI study time per frozen contract. | Approved contract wording, stable categorical handling including filters/empty results, tests and aligned documentation |
+| R10-02 | Preserve raw absence counts; use neutral count-based labels where units are unknown. | Reviewed labels, group tests and corrected application screenshot |
+| R10-03 | Preserve old screenshots as demo evidence; leave unknown source year/class blank where supported, otherwise clearly identify demo context. | Verified final metadata or explicit documented demo-only disposition |
+| R10-04 | Allow blank configured G1/G2 as NULL while retaining required G3 and range validation. | Upload, persistence, analysis/export and regression tests |
+| R10-05 | Preserve canonical CSV columns; provide explicit dataset and applied-filter context in a compatible filename or accompanying metadata. | Filtered export comparison and context evidence |
+| R10-06 | Correct stale Sprint 9 status fields without rewriting historical test results. | Reviewed documentation diff |
+| R10-07 | Independent team member follows README on separate Windows account/machine. | Actual setup and workflow result |
+| R10-08 | Inspect actual firewall scope and backup ACLs; retain real-data restriction until security evidence reviewed. | Private host verification evidence |
+| R10-09 | Test NaN, positive/negative infinity, malformed and valid finite study-time inputs; fix acceptance of non-finite input if confirmed. | Focused validation tests and full regression |
+
+**Closure gate:** baseline run, issue-by-issue evidence-backed resolutions or explicit authorized dispositions, final regression after corrections, then reconfirm P1.11 working plan. Do not advance Phase 2 or mark an issue resolved simply because existing tests pass.
+
+#### Current dispositions and post-correction evidence (13 December 2026; E10-020–025)
+
+The earlier proposal tables above are historical, superseded by the following team decisions. No raw or processed CSV filenames or values, application analytics, firewall settings or backup ACLs are to be changed for these dispositions.
+
+| ID | Current decision and evidence | Status |
+| --- | --- | --- |
+| R10-01 | Retain existing UCI-specific categorical analytics and frozen institutional-hours definition; user explicitly accepted the discrepancy. Do not describe UCI categories as measured hours. | Accepted limitation |
+| R10-02 | Retain application definition of absence days; reused UCI counts are demonstration inputs, not independently verified days. | Accepted limitation |
+| R10-03 | Retain current 2026–27 demonstration academic year, not UCI source year. | Resolved |
+| R10-04 | G1/G2 assessments are selected optionally in import configuration; configured grade columns require values. This is the interpretation of the team's clarification; frozen wording on blanks remains discrepant until controlled reconciliation. | Clarified; document limitation |
+| R10-05 | Retain existing filtered CSV export. Source reuses active filters; filename identifies dataset, but explicit filter criteria metadata is absent. | Accepted limitation |
+| R10-06 | Corrected Sprint 9 header, Phase 7 checklist, summary and progress; historical November results retained. Updated document supplied; user reports local Sprint 9 document modified, not pushed. | Corrected; commit pending |
+| R10-07 | Team representative confirmed another member used README to install on their device. No separate log or machine details provided. | Team-confirmed |
+| R10-08 | Team supplied firewall/profile/rule and backup ACL outputs. Firewall ON for all profiles, default BlockInbound/AllowOutbound; active Public Wi-Fi and Python 3.15 inbound TCP/UDP allowances on Any port/remote address. Backup folder outside Git, ten files inspected, no tracked database extensions found; inherited Codex sandbox group read/execute access alongside owner, SYSTEM and Administrators. Two local sandbox accounts identified. Team explicitly elected to retain configuration. No current client connectivity/shutdown retest or exhaustive effective-access proof; no public-exposure claim. Restrict use to authorized demonstration environment; do not use real institutional data before security review. | Accepted development limitation |
+| R10-09 | Uploaded corrected `routes.py` contains `math.isfinite()` guard. Prior isolated validator checks passed 10/10. The supplied parameterized pytest tests the actual `_validate_csv` function for blank, zero, decimal, negative, NaN, both infinities, inf, overflow and text. User-reported local existing post-correction runs: 24 passed in 20.67s and 171 passed in 46.26s; expanded `python -m pytest -q`: **181 passed in 47.71s** (E10-024). Direct-validator coverage, not separate browser/end-to-end testing of every non-finite case. | Fixed and locally tested; commit pending |
+
+**Closure status:** All nine issues dispositioned for planning. R10-09 corrected and expanded local regression passed; R10-06 corrected document supplied and reported modified locally. P1.10 and P1.11 closed. Frozen requirements and main/dataset README have not been amended; accepted discrepancies must remain explicit in report/acceptance documentation. Formal MVP/academic acceptance is not implied.
+
+### 8.2.4 Working documentation plan and ownership (P1.11)
+
+The team representative's instruction on 13 December 2026 to complete Phase 1 is interpreted as authorization to continue with the working plan below, together with the previously confirmed template/format/privacy/shared-responsibility decisions. This is not evidence of a separate vote by every member, individual task acceptance, guide approval or official academic formatting approval. The team shares responsibility; individual assignments and speaking allocation will be agreed within the team, not invented here.
+
+| Planning item | Working decision |
+| --- | --- |
+| Report | Use HOD-provided template and the seven-chapter outline in Section 3.3; include preliminary pages, conclusion/future enhancement and references. Private editable DOCX and review/final PDF. Keep certificate/declaration unsigned until authorized; adapt to official review. |
+| Presentation | Working narrative: title and problem; objectives/scope; related work and project gap; proposed architecture/technology; dataset and preprocessing; key application workflow; actual analytics results; QA and limitations; conclusion/future work; references and live-demo handoff. PPTX, optional/required PDF. No fixed slide count or duration assumed. |
+| Diagrams | Architecture, use cases, context/detailed DFD, ER/database dictionary and workflow; editable sources plus readable exports, verified against actual implementation. |
+| Evidence | Preserve original import/dashboard screenshots privately, verified UCI CSVs and `data/README.md` in Git, traceable test evidence and corrected screenshots; no real institutional data. |
+| Work packages and ownership | Shared three-member team responsibility: technical diagrams/source evidence (Phase 2); dataset/screenshots/QA evidence (Phase 3/6); report drafting/layout and reference checks (Phase 4); presentation narrative/design and rehearsal allocation (Phase 5/11); joint review and approval (Phase 6/7). Individual leads and deadlines remain to be agreed by team; no personal identifiers in public tracker. |
+| Review and publication | Draft technical claims against committed baseline and reconciled evidence; all-member review and applicable guide/HOD feedback before final handover. Commit only reviewed tracker/technical assets; private academic workspace outside Git. No formal approval/signature claimed. |
+| Scheduling | Deadline, duration, copies/binding, submission method and institution-specific academic integrity/AI disclosure rules not yet confirmed. Verify with department at P5.01/P6.05/P7.02. |
+| Phase order | Complete Phase 1 regression and issue dispositions first; Phase 2 diagrams next, then remaining Phase 3 evidence, report, presentation, QA and handover. Schedule narrow acceptance corrections and retests before final evidence capture/acceptance, with controlled review. |
+
+**Planning status:** Working plan confirmed under prior representative direction after P1.10 verification (E10-017, E10-024–025). Final whole-team/guide approval and academic submission readiness remain pending at P6.08/P7.01–02. No report, slide deck, diagram or individual assignment is claimed complete by this decision.
 
 ### 8.3 Open issues and dependencies
 
 | ID | Issue | Disposition |
 | --- | --- | --- |
 | O10-01 | HOD template adopted for drafting and synopsis establishes project wording and academic baseline; final certificate text, programme labels, signatories, styling refinements, deadlines and submission rules may still require changes | Working draft to be reviewed in P4.01/P4.09 and P6.06–08; record deadline as unannounced under P1.06; obtain formal submission details via P5.01/P7.02; formal approval in P7.01. Keep identifiers private |
-| O10-02 | Repository baseline verified at `b932da7`; source and Sprint 9 reviewed. Sprint 9 closure narrative conflicts with stale header/checklists/progress fields | Reconcile in P1.10; do not infer release failure from stale fields |
-| O10-03 | Both UCI sheet conversions, imports and unfiltered dashboard metrics verified; README prepared; local files and publication not yet verified | Complete local file/staged review and Git delivery in P1.09; verify filtered export, missing-data behavior and screenshot archive in Phase 3 |
-| O10-04 | README describes independent Windows-user setup as unverified; frozen acceptance requires a new team member to follow setup independently | Review evidence P1.10/P6.04; coordinate verification with team, track any remaining blocker |
-| O10-05 | Effective backup-folder access permissions and host firewall boundary need evidence review | Retain documented limitations; no real institutional data until reviewed; P6.04 |
-| O10-06 | Frozen Section 3.3 and submitted synopsis require blank UCI study time, but demonstration CSVs retain categories supported by implementation; absence groups incorrectly label unverified counts as days; configured G1/G2 optional-value behavior and export filter context also need reconciliation | P1.10 controlled disposition and relevant retests; P3.06–07, P6.02–04. Do not silently amend frozen scope or claim unit verification |
+| O10-02 | Sprint 9 closure narrative conflicts with stale header/checklists/progress fields | Historical closure supported; corrected document prepared (E10-023); commit pending |
+| O10-03 | Both UCI conversions, imports, unfiltered dashboard metrics, committed CSV mapping and README publication verified | Dataset evidence closed (P1.09); verify filtered export, missing-data behavior and screenshot archive in Phase 3 |
+| O10-04 | Independent Windows-user setup unverified; frozen acceptance requires a new team member to follow setup independently | R10-07: installation team-confirmed (E10-020); no independent logs |
+| O10-05 | Effective backup-folder access permissions and host firewall boundary need evidence review | R10-08: configuration inspected and accepted for development; no real institutional data until reviewed (E10-021) |
+| O10-06 | UCI study-time contract, absence units, configured G1/G2 blanks and export filter context are observed discrepancies | R10-01/02/04/05: team dispositions recorded; report discrepancies accurately, formal acceptance later. R10-09 finite guard and expanded local suite passed (E10-024); commit pending |
 | O10-07 | Private report/presentation not yet produced or reviewed | Phases 4–7 |
 | O10-08 | Demo imports use academic year 2026–27; actual UCI collection year is not verified; source covers two schools | Document demonstration context, not historical source year; avoid single-class claims. Review metadata before final screenshots (P3.02/P6.02) |
 
-These are open verification items or documentation dependencies, not findings that the application is defective. Record actual defects separately if discovered, including severity, expected/actual behavior, fix decision and retest evidence.
+This register includes open evidence dependencies and accepted source/contract mismatches. Current dispositions in Section 8.2.3 supersede earlier proposals; formal acceptance remains separate. Phase 1 complete for planning; Git delivery pending.
 
 ## 9. Definition of Done
 
@@ -449,7 +576,7 @@ These are open verification items or documentation dependencies, not findings th
 
 | Phase | Status | Completed actions | Completion date |
 | --- | --- | ---: | --- |
-| 1 — Documentation planning and evidence collection | In Progress | 8/11 | Pending |
+| 1 — Documentation planning and evidence collection | Complete | 11/11 | 2026-12-13 |
 | 2 — System architecture and technical diagrams | Pending | 0/7 | Pending |
 | 3 — Application screenshots and dataset evidence | Pending | 0/8 | Pending |
 | 4 — Project report preparation | Pending | 0/10 | Pending |
@@ -457,11 +584,11 @@ These are open verification items or documentation dependencies, not findings th
 | 6 — Technical review and quality assurance | Pending | 0/8 | Pending |
 | 7 — Final approval and Sprint 11 handover | Pending | 0/5 | Pending |
 
-**Phase completion:** 0/7 (0%).  
-**Action completion:** 8/54 (14.8%). Phase 1 action completion: 8/11 (72.7%). This is an unweighted count of checklist actions, not an effort estimate.  
-**Current action:** P1.09 — dataset verification and publication review. Both UCI conversions, live imports and unfiltered dashboard metrics verified; `data/README.md` prepared; optional script skipped. Review local file inventory and staged changes, commit/push approved dataset files and tracker, and record matching local/remote SHA before closing P1.09. P1.10 acceptance reconciliation and P1.11 planning approval remain open.  
+**Phase completion:** 1/7 (14.3%).  
+**Action completion:** 11/54 (20.4%). Phase 1 action completion: 11/11 (100%). This is an unweighted count of checklist actions, not an effort estimate.  
+**Current action:** Review, stage, commit and push Phase 1 closure changes, then verify matching local/remote HEAD. Next checklist action P2.01 — inspect actual architecture and source code. Phase 2 not started.  
 **Sprint approval:** Pending.  
-**Sprint 10 commit/push reference:** Pending; 13 December `git status` reports untracked `data/` and tracker, nothing staged (E10-014). No repository writes performed by the assistant.  
+**Sprint 10 commit/push reference:** `e352e8f3bdc958cdd71990ae96c00fe5ef7030a5` — Add UCI datasets and update Sprint 10 documentation (13 December 2026; E10-015). User reports unstaged `app/datasets/routes.py`, Sprint 9 and Sprint 10 documents, plus untracked `tests/test_studytime_validation.py` (E10-024). Phase 1 closure changes not yet committed or pushed; no remote writes by assistant.  
 **Sprint 11 handover:** Pending.
 
 ### 10.1 Change log
@@ -478,7 +605,16 @@ These are open verification items or documentation dependencies, not findings th
 | 2026-12-09 | Completed P1.08 source/evidence collection; recorded model/QA/contract findings and retained reconciliation under P1.10; progress 8/54 | E10-010 |
 | 2026-12-09–13 | Verified both UCI sheet conversions and actual imports, independently calculated dashboard reference statistics and reviewed screenshots; prepared dataset README, skipped optional script | E10-011–013 |
 | 2026-12-13 | Reviewed team-provided Git status; dataset directory and tracker untracked, local file inventory and commit/push verification pending. P1.09 remains open (7/8 subtasks); overall progress 8/54 | E10-014 |
+| 2026-12-13 | Verified Git delivery at `e352e8f`, all committed raw/processed mappings and README, and reviewed additional form templates. Closed P1.09 for dataset evidence; progress 9/54; next P1.10 | E10-015 |
+
+| 2026-12-13 | Reconciled acceptance evidence and historical Sprint 9 closure; recorded concrete contract gaps, required acceptance checks and follow-up gates. Closed P1.10 for review, not correction; progress 10/54 | E10-016 |
+| 2026-12-13 | Adopted working documentation plan for progression under representative direction; retained shared ownership, private deliverables and later formal approvals. Closed P1.11 for planning and Phase 1 (11/11); overall 11/54; next P2.01 | E10-017 |
+
+| 2026-12-13 | Reopened Phase 1 by team representative direction; retained planning evidence, reset P1.10/P1.11 pending fresh regression and issue dispositions; 9/54 actions | E10-018 |
+| 2026-12-13 | Recorded fresh baseline regression at `e352e8f`: 171 passed in 48.40s; no application changes reported. Begin R10-01 contract decision; final regression and Phase 1 closure pending; progress remains 9/54 | E10-019 |
+| 2026-12-13 | Recorded team issue decisions, firewall/ACL inspection and accepted limitations, post-correction 24/171 passing tests, corrected Sprint 9 document and isolated validator ten cases passed. Local targeted test and final expanded regression pending; progress 9/54 | E10-020–023 |
+| 2026-12-13 | Recorded local expanded regression: 181 passed in 47.71s; all nine issues dispositioned. Closed P1.10/P1.11 and Phase 1 under earlier representative direction; progress 11/54. Four local changes await staging, commit/push and delivery verification. Next P2.01 | E10-024–025 |
 
 ---
 
-**Current status: IN PROGRESS — PHASE 1.**
+**Current status: IN PROGRESS — PHASE 1 COMPLETE (11/11); 181 TESTS PASSED; CLOSURE COMMIT/PUSH PENDING; NEXT P2.01.**
