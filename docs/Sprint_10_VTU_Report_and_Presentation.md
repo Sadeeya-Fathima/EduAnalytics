@@ -12,7 +12,7 @@
 | MVP baseline | Version 1.0 — Frozen |
 | Previous sprint | Sprint 9 — Testing and Quality Assurance |
 | Previous sprint status | Complete and pushed to GitHub; delivered baseline verified at `b932da7122416bb62a8d4ef0094ef34874ac4f12` (E10-007) |
-| Sprint 10 status | In Progress — Phase 1 complete and delivered; Phase 2 in progress (P2.01–P2.03 complete) |
+| Sprint 10 status | In Progress — Phase 1 complete and delivered; Phase 2 in progress (P2.01–P2.04 complete; P2.04 tracker update prepared) |
 | Tracking document initialized | 9 December 2026 |
 | Completion date | Pending |
 | Next sprint | Sprint 11 — Final Demo and Viva Preparation |
@@ -191,12 +191,12 @@ Work on one pending action at a time. Inspect evidence, carry out the action, ve
 
 ### Phase 2 — System Architecture and Technical Diagrams
 
-**Status:** In progress — P2.01–P2.03 complete; 3/7 actions (13 December 2026).
+**Status:** In progress — P2.01–P2.04 complete; 4/7 actions (13 December 2026).
 
 - [x] **P2.01** Inspect the actual Flask entry point, configuration, routes, templates, static assets, services and database models. Source baseline `57fcd65`; module, data, deployment and diagram-boundary inventory recorded in Section 8.4 (E10-027).
 - [x] **P2.02** Prepare the system architecture diagram, including browser clients, host PC/Waitress, Flask application, processing and database boundaries. Editable architecture source and SVG/PNG exports prepared; Canva working alternatives created and content reviewed (E10-028–030; Section 8.5). Final selection, visual proof and private archival confirmation remain P2.07.
 - [x] **P2.03** Prepare the use-case diagram for Administrator and Educator with verified role permissions. Final team-edited Canva Page 4 reviewed against the source baseline; both actors, nine use cases and all 17 undirected associations verified (E10-031–032; Section 8.6). Final rendered-image review and private export/archive confirmation remain P2.07.
-- [ ] **P2.04** Prepare context and appropriate detailed data-flow diagrams for upload, validation, import, analytics and export.
+- [x] **P2.04** Prepare context and appropriate detailed data-flow diagrams for upload, validation, import, analytics and export. Team-created Canva Pages 5–7 prepared, reviewed against actual source and accepted for this action (E10-034–036; Section 8.7). Context accepted as a high-level summary; focused detailed DFDs cover academic data processing. Final cross-diagram proof and updated exports remain P2.07.
 - [ ] **P2.05** Prepare ER diagram and database dictionary from actual models, keys, relationships and constraints; distinguish proposed entities from implemented tables.
 - [ ] **P2.06** Prepare the application workflow diagram with relevant validation/error branches.
 - [ ] **P2.07** Review all diagrams against the baseline, save editable sources and export readable figures; publish only approved non-sensitive assets.
@@ -290,10 +290,10 @@ Record each results claim with dataset identifier/source, conversion method, sca
 
 | ID | Deliverable | Location / format | Status |
 | --- | --- | --- | --- |
-| D10-01 | Sprint 10 tracking document | Repository / Markdown | Phase 1 closure published at `57fcd65` (E10-026); P2.01–P2.03 documentation revision prepared for approved Git delivery; verify new commit after push |
-| D10-02 | Architecture diagram | Private / editable Draw.io or Canva source + SVG or PNG | Prepared (E10-028–030); final Canva version selection, visual review and archive confirmation pending P2.07 |
-| D10-03 | Use-case diagram | Private / editable Canva Page 4 + PNG or SVG | Prepared and finalized for P2.03 (E10-031–032); private export `04_Use_Case_Diagram.png`, actual file and rendered review pending P2.07 |
-| D10-04 | Data-flow diagrams | Private / editable source + SVG or PNG | Two supporting pipeline diagrams drafted; formal context and detailed DFDs remain pending P2.04 |
+| D10-01 | Sprint 10 tracking document | Repository / Markdown | P2.01–P2.03 delivered at `a480c2a` (E10-033); P2.04 update prepared locally, commit/push pending |
+| D10-02 | Architecture diagram | Private / editable Draw.io or Canva source + SVG or PNG | Team selected and accepted Canva Page 1; initial PNG supplied (E10-035–036). Known architecture representation limitations retained in Section 8.7; final accuracy proof/archive P2.07 |
+| D10-03 | Use-case diagram | Private / editable Canva Page 4 + PNG or SVG | Prepared and finalized for P2.03 (E10-031–032); supplied PNG checked (E10-035); final collective review/archive P2.07 |
+| D10-04 | Data-flow diagrams | Private / editable Canva Pages 5–7 + PNG or SVG | Three DFDs prepared and accepted for P2.04 (E10-034–036); initial PNGs supplied, latest revised exports and final proof/archive P2.07 |
 | D10-05 | ER diagram and database dictionary | Private / editable source + figure/table | Pending |
 | D10-06 | Application workflow diagram | Private / editable source + SVG or PNG | Pending |
 | D10-07 | Application screenshots | Private / PNG | Two import and eight analytics screenshots supplied; private storage confirmation and remaining workflow/role/filter captures pending |
@@ -350,6 +350,11 @@ Technical assets D10-02–08 may be selectively published only after verificatio
 
 | E10-031 | P2.03 (source and diagram preparation) | 2026-12-13 | Read-only inspection of authentication, role decorators, administrator, dataset and analytics routes and protected home at `57fcd65`. Verified both core actors share authentication, home, dataset browsing/selection/import, analytics, filtering and CSV export; only Administrator lists, creates and activates/deactivates educator accounts. Initial diagram drafts and Canva alternatives prepared; team clarified that P2.03 must contain Administrator and Educator only, excluding the Developer role and abstract Academic user. No application changes or new tests. |
 | E10-032 | P2.03 (final Canva verification) | 2026-12-13 | Team revised Page 4 of the private editable Canva diagrams presentation and corrected subtitle, system name, actor placement, connector destinations, all arrowheads and singular active-dataset label. Latest read-only structured-element review verified two actors, one administrator-only and eight shared use-case shapes, 17 associations (Administrator nine, Educator eight), both endpoint markers NONE on every line, and editable page at 1920 × 1080. Three administrator-side endpoints are positioned on the intended use cases but not snapped to shapes; this does not change the represented permissions. Team requested export naming: `04_Use_Case_Diagram.png`. Final rendered appearance, local export file and archival not independently verified; retain under P2.07. No private Canva link included. |
+
+| E10-033 | P2.01–P2.03 (Git delivery and synchronization) | 2026-12-13 | Independently verified GitHub `main` at `a480c2a4be2e867fe97bbe657dc1d68a631f32dc` and commit changed-file list containing only `docs/Sprint_10_VTU_Report_and_Presentation.md`. Team-provided terminal output confirmed commit message Complete Sprint 10 system architecture and use-case diagrams, local fast-forward from `57fcd65`, matching HEAD/origin/main, empty tracker diff against the temporary stash, stash removal and clean working tree. The current uploaded tracker, normalized to LF, hashes to the verified remote blob `6db22161a22411a6221319d7c98a4a9d0a267a9f`. Private academic assets not included in that commit. |
+| E10-034 | P2.04 (source verification and DFD plan) | 2026-12-13 | Reopened committed tracker, dataset, analytics, authentication and administrator routes, models and analytics services at `a480c2a`; confirmed role permissions, institution scope, metadata/template, transient session and preview state, transaction commit/rollback, preparation/filtering and independent dashboard/export branches. Prepared context plus two focused detailed DFDs; team chose to create its own editable Canva figures using supplied prompts rather than the uncommitted assistant drafts. Authentication/account management appear at context level; detailed figures intentionally cover the requested academic data paths rather than a complete balanced Level 1 decomposition. |
+| E10-035 | P2.04 (team figures and initial export review) | 2026-12-13 | Team supplied seven PNG figures, numbered 01–07, and saved Canva design. Initial images reviewed and all seven PNGs independently opened/verified for format and 1920 × 1080 dimensions in this tracker update. Saved Canva Pages 5–7 contained context, dataset import and analytics/export DFDs; eight total design pages were reported, seven figures supplied. Source-based review identified context and import flow direction/label issues, architecture CDN/ORM/path issues and analytics rendering/wording issues. These exports predate later revisions; latest edited PNGs have not been supplied. |
+| E10-036 | P2.04 (correction verification and representative acceptance) | 2026-12-13 | Read-only Canva review verified context arrows in both directions, I1/I2/I3 process identifiers, I2/D1 configured-metadata read and preview-token write, new D1-to-I1 Saved Configuration read, I3 reads of metadata/preview and write of accepted records, and corrected A1 institution-scope wording. Page 7 arrow geometry is based on supplied image review, not native line objects. Page 2 typos, recheck arrow and commit decision fixed; Page 3 server Jinja2 and browser Plotly rendering separated, remaining `Ploty.js` typo noted. Representative explicitly accepted Pages 1 and 5 without requiring all remaining proposed corrections. Record those as accepted working figures, not as fully corrected technical proof. P2.04 complete for preparation; final collective accuracy, updated export and archive review P2.07. No new application/test changes or Git writes. |
 
 For subsequent entries record action ID, actual date, evidence location or non-sensitive reference, outcome, reviewer and any follow-up. Keep confidential evidence in the private workspace.
 
@@ -623,7 +628,7 @@ This register includes open evidence dependencies and accepted source/contract m
 
 **Working export convention:** Retain the editable Canva design privately and export separate figures as `01_System_Architecture.png`, `02_Dataset_Import_Pipeline.png`, `03_Academic_Analytics_Pipeline.png` under the existing private `EduAnalytics_Academic/diagrams/` directory. SVG equivalents are preferred when available and compatible; retain original Draw.io source and optional PPTX backup if useful. Do not publish private Canva links, unreviewed assets or academic files in Git. These are proposed file names/locations, not independently confirmed local files. Include the chosen architecture figure in Chapter 4 and reuse the selected figures for the presentation; suggested caption: *System Architecture of EduAnalytics*.
 
-**Closure boundary:** P2.02 is complete for architecture preparation (E10-028), not final approval of the redesigned Canva version. The supporting import and analytics pipelines are useful inputs to P2.04/P2.06; they do not replace context/detailed DFDs or the complete application workflow. At P2.02 closure, P2.03 was next; it has since been completed (Section 8.6). P2.04–P2.07 remain unchecked. No application changes, fresh regression or formal academic approval are claimed.
+**Closure boundary:** P2.02 is complete for architecture preparation (E10-028), not final approval of the redesigned Canva version. The supporting import and analytics pipelines are useful inputs to P2.04/P2.06; they do not replace context/detailed DFDs or the complete application workflow. At P2.02 closure, P2.03 was next; it has since been completed (Section 8.6). P2.04 has since been completed for preparation (Section 8.7); P2.05–P2.07 remain unchecked. No application changes, fresh regression or formal academic approval are claimed.
 
 ### 8.6 Administrator and Educator use-case diagram (P2.03)
 
@@ -647,7 +652,49 @@ Both core roles use institution-scoped dataset access through the uploader's ins
 
 **Private deliverable:** Retain the editable Canva source privately. Export Page 4 only as `EduAnalytics_Academic/diagrams/04_Use_Case_Diagram.png`, preferably 2× (3840 × 2160) where available, with background retained and compression disabled; SVG is optional. Suggested report caption: *Use-Case Diagram of EduAnalytics*. The user requested the export filename; actual downloaded bytes, local storage and final print readability have not been independently confirmed. No design link or academic image is included in the public repository update. Review all figures together under P2.07.
 
-**Closure:** P2.03 complete; Phase 2 3/7, overall 14/54. Next P2.04 — formal context and detailed data-flow diagrams; the existing supporting pipeline figures do not replace them. No application code or test files changed and no fresh regression performed. The historical 181-test result remains E10-024.
+**Closure (historical):** P2.03 complete; Phase 2 3/7, overall 14/54 at closure. P2.04 was next and is now completed in Section 8.7. The existing supporting pipeline figures do not replace formal context and detailed DFDs. No application code or test files changed and no fresh regression performed. The historical 181-test result remains E10-024.
+
+### 8.7 Context and detailed data-flow diagrams (P2.04)
+
+**Date:** 13 December 2026. **Source revision:** [`a480c2a4be2e867fe97bbe657dc1d68a631f32dc`](https://github.com/Sadeeya-Fathima/EduAnalytics/tree/a480c2a4be2e867fe97bbe657dc1d68a631f32dc), a documentation-only update over `57fcd65`. **Status:** Complete for DFD preparation and representative acceptance (E10-034–036). The team created the selected editable Canva figures after receiving individual prompts. The prior assistant drafts are superseded; no additional Canva edits or remote Git writes are claimed by this tracker update.
+
+**Scope and notation:** The context figure represents the core system as a single process with Administrator and Educator as external entities. Both roles share dataset import, selection, analytics, filters and export; only Administrator manages educator accounts. First-run setup and optional Developer Administration are outside this core DFD scope. The two detailed figures are focused decompositions of the import and analytics/export data paths requested by P2.04, not a complete formally balanced Level 1 DFD of every context flow. Authentication and educator administration are represented at context level only. Directional arrows represent movement of data, not UML actor associations or a decision-based workflow.
+
+| Figure / process | Verified source behaviour |
+| --- | --- |
+| Context — EduAnalytics System | Both actors send credentials, academic data and requests; receive session/account outcomes as applicable, templates, previews, dataset information, analytics and filtered CSV. Account management is Administrator-only. The accepted figure groups inputs/outputs at a high level. |
+| I1 — Configure Dataset Metadata | `app/datasets/routes.py`: validates metadata and assessment labels, stores metadata and derived column configuration in session, reads saved configuration for the generated CSV template. |
+| I2 — Validate CSV and Prepare Preview | Reads session metadata, validates CSV and prepares preview rows/errors/token; token-keyed `_PREVIEW_STORE` contains the temporary preview; session holds preview token. Preview/error feedback returned to actor. |
+| I3 — Confirm and Import Records | Reads metadata and preview; verifies submitted token, excludes selected rows, rejects empty or invalid remaining rows, persists Dataset and StudentRecord in one transaction, returns record count or error; rollback on failure. Normal confirmation does not persist UploadError entries. |
+| A1 — Authorize Dataset Access and Prepare Records | `app/datasets/routes.py`, `app/analytics/routes.py` and `services.py`: scope by uploader's institution matching current user's institution, not by uploader identity; retrieve authorized dataset and records; active dataset selection uses session; pandas preprocessing and full-dataset quality metrics. |
+| A2 — Apply Analytics Filters | Applies server-side filters for grades, study time and absences; invalid filters return error feedback. |
+| A3 — Calculate and Present Analytics | Calculates descriptive statistics, grade distributions, assessment summaries, study-time/absence groups, exploratory relationships and findings from filtered records with full-dataset quality context. Server Jinja2 output, browser Plotly.js rendering. |
+| A4 — Generate Filtered CSV | Independent branch from filtered records; canonical six columns, missing values blank, formula-like student names protected. No dependency on calculated statistics or charts; no explicit filter-context metadata (R10-05). |
+
+| Logical store | Actual implementation |
+| --- | --- |
+| D0 — Users and Institutions | Persistent SQLite `users` and `institution` tables; institution membership and uploader relationship support scope checks. |
+| D1 — Session State | Temporary Flask session state, including metadata/preview token and active dataset ID; not a separate database table. |
+| D2 — In-Memory Preview Store | Temporary process-local `_PREVIEW_STORE`; preview rows, validation errors and confirmation token. Not a persistent staging database. |
+| D3 — SQLite Academic Data | Persistent `datasets` and `student_records` tables; no separate persistent analytics or filtered-report table. |
+
+Repeated store identifiers represent the same logical store. The team retained the existing shapes rather than require a cosmetic notation redesign. Use the source description above to explain temporary and persistent storage in the report.
+
+**Selected figures and current review disposition (E10-035–036):**
+
+| Page / private export filename | Review and decision |
+| --- | --- |
+| 1 — `01_System_Architecture.png` | Representative explicitly accepted the existing figure. Known representation issues remain: CDN connection shown from server components rather than browser, missing explicit ORM-to-SQLite connector, displayed filename `EduAnalytics.db` rather than actual `instance/eduanalytics.db`. Do not describe these as corrected; use accurate source description in report and retain for P2.07/P6.01 accuracy review. |
+| 2 — `02_Dataset_Import_Pipeline.png` | Metadata and Recheck typos corrected, loop arrow points back to preview, commit decision renamed `Commit successful?`; saved connector and text review passed. |
+| 3 — `03_Academic_Analytics_Pipeline.png` | Separate server Jinja2 template rendering and client Plotly chart rendering verified in latest Canva elements; remaining spelling `Ploty.js` should read `Plotly.js` at final proof. CSV branch remains independent. |
+| 4 — `04_Use_Case_Diagram.png` | Previously finalized two-role use case; supplied PNG reviewed; no new correction required. |
+| 5 — `05_Context_DFD.png` | Representative explicitly accepted high-level context figure. All four data-flow arrow directions verified. Process 0 numbering and more explicit metadata, import-confirmation/result and dataset-detail labels were suggested but not implemented in the reviewed version; accepted as simplified context labels, not proof of exhaustive balance. |
+| 6 — `06_Detailed_DFD_Dataset_Import.png` | I1/I2/I3 labels, corrected I2/D1 arrows and added Saved Configuration read from D1 to I1 verified from saved elements. Preview and accepted-row directions verified. Existing store shapes retained; optional footer not required for closure. |
+| 7 — `07_Detailed_DFD_Analytics_Export.png` | Corrected wording `Enforce dataset access based on the uploader's institution.` verified. Independent dashboard and CSV branches reviewed in supplied PNG; connector objects not individually available from Canva for this figure. |
+
+**Private evidence and export plan:** The seven supplied PNGs were verified as valid 1920 × 1080 images; they are the earlier exported versions, not proof of final revised exports. Retain the editable Canva master privately; re-export modified figures with the existing filenames under `EduAnalytics_Academic/diagrams/`. Actual local archive placement and latest PNG bytes remain unconfirmed. Inspect final rendered figures together under P2.07, and retain unresolved source/diagram discrepancies for P6.01 rather than treating representative acceptance as technical correction or academic approval. No private Canva URLs or academic images are included in this public tracker.
+
+**Closure:** P2.04 complete for preparation and representative acceptance. Phase 2 is 4/7; overall 15/54. Next P2.05 — ER diagram and database dictionary. P2.06 and P2.07 remain pending. No new regression executed; historical local result of 181 passed remains E10-024. This Markdown revision has not yet been committed or pushed.
 
 ## 9. Definition of Done
 
@@ -666,7 +713,7 @@ Both core roles use institution-scoped dataset access through the uploader's ins
 | Phase | Status | Completed actions | Completion date |
 | --- | --- | ---: | --- |
 | 1 — Documentation planning and evidence collection | Complete | 11/11 | 2026-12-13 |
-| 2 — System architecture and technical diagrams | In Progress | 3/7 | Pending |
+| 2 — System architecture and technical diagrams | In Progress | 4/7 | Pending |
 | 3 — Application screenshots and dataset evidence | Pending | 0/8 | Pending |
 | 4 — Project report preparation | Pending | 0/10 | Pending |
 | 5 — Presentation preparation | Pending | 0/5 | Pending |
@@ -674,10 +721,10 @@ Both core roles use institution-scoped dataset access through the uploader's ins
 | 7 — Final approval and Sprint 11 handover | Pending | 0/5 | Pending |
 
 **Phase completion:** 1/7 (14.3%).  
-**Action completion:** 14/54 (25.9%). Phase 1 action completion: 11/11 (100%). Phase 2 action completion: 3/7 (42.9%). This is an unweighted count of checklist actions, not an effort estimate.  
-**Current action:** P2.04 — prepare context and appropriate detailed data-flow diagrams for upload, validation, import, analytics and export. P2.01–P2.03 complete; final diagram review/export remains P2.07.  
+**Action completion:** 15/54 (27.8%). Phase 1 action completion: 11/11 (100%). Phase 2 action completion: 4/7 (57.1%). This is an unweighted count of checklist actions, not an effort estimate.  
+**Current action:** P2.05 — prepare ER diagram and database dictionary from actual models, keys, relationships and constraints. P2.01–P2.04 complete; final diagram accuracy review/export remains P2.07.  
 **Sprint approval:** Pending.  
-**Sprint 10 commit/push reference:** `57fcd65c8c7b1996fdf4d13e616c10bb458b5a9e` — Complete Sprint 10 Phase 1 and strengthen study-time validation (13 December 2026; E10-026). Previous dataset delivery `e352e8f` (E10-015). P2.01–P2.03 tracker revision authorized for Git delivery; new commit SHA and delivery verification must be recorded after the commit exists.  
+**Sprint 10 commit/push reference:** `a480c2a4be2e867fe97bbe657dc1d68a631f32dc` — Complete Sprint 10 system architecture and use-case diagrams (13 December 2026; E10-033). Phase 1 delivery `57fcd65` (E10-026); previous dataset delivery `e352e8f` (E10-015). Local/remote synchronization and clean working tree confirmed at prior delivery. P2.04 tracker update prepared; commit/push pending.  
 **Sprint 11 handover:** Pending.
 
 ### 10.1 Change log
@@ -711,6 +758,9 @@ Both core roles use institution-scoped dataset access through the uploader's ins
 
 | 2026-12-13 | Completed P2.03 after final team-edited Canva Page 4 verification: two core actors, nine use cases, 17 undirected associations and corrected labels. Private export naming recorded; rendered proof/archive remain P2.07. Phase 2 3/7; overall 14/54; next P2.04 | E10-031–032 |
 
+| 2026-12-13 | Verified delivery and local synchronization at `a480c2a`; tracker only, redundant stash safely removed | E10-033 |
+| 2026-12-13 | Completed P2.04: source-verified context and focused import/analytics DFDs; seven initial PNGs verified, representative accepted Pages 1 and 5, latest Page 3/6 corrections reviewed. Retained known representation issues and final export/accuracy review under P2.07. Phase 2 4/7; overall 15/54; next P2.05 | E10-034–036 |
+
 ---
 
-**Current status: IN PROGRESS — PHASE 1 DELIVERED (11/11); PHASE 2 IN PROGRESS (3/7); 181 HISTORICAL LOCAL TESTS PASSED; NEXT P2.04.**
+**Current status: IN PROGRESS — PHASE 1 DELIVERED (11/11); PHASE 2 IN PROGRESS (4/7); 181 HISTORICAL LOCAL TESTS PASSED; NEXT P2.05.**
