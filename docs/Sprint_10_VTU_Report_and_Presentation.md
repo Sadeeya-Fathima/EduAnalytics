@@ -12,7 +12,7 @@
 | MVP baseline | Version 1.0 — Frozen |
 | Previous sprint | Sprint 9 — Testing and Quality Assurance |
 | Previous sprint status | Complete and pushed to GitHub; delivered baseline verified at `b932da7122416bb62a8d4ef0094ef34874ac4f12` (E10-007) |
-| Sprint 10 status | In Progress — Phase 1 complete and delivered; Phase 2 complete (7/7, team-confirmed PNG exports; tracker delivery pending); Phase 3 next |
+| Sprint 10 status | In Progress — Phases 1 and 2 complete and delivered; Phase 3 complete (8/8; private archive verified); Phase 3 tracker delivery pending; Phase 4 next |
 | Tracking document initialized | 9 December 2026 |
 | Completion date | Pending |
 | Next sprint | Sprint 11 — Final Demo and Viva Preparation |
@@ -32,7 +32,7 @@ Prepare an accurate, college-format mini-project report and a coherent presentat
 | [README](../README.md) | Implemented features, setup, tests and limitations | Reviewed against repository baseline (E10-010) |
 | [Sprint 9 QA record](Sprint_9_Testing_and_Quality_Assurance.md) | End-to-end, security, LAN, regression, retest and closure evidence | Delivered baseline verified; closure status corrected and committed at `57fcd65` (E10-026) |
 | Sprint 3–8 records and Developer Administration documentation | Supporting implementation and verification evidence | Repository versions reviewed for evidence collection (E10-010) |
-| Current source code, models, sample data and running application | Implementation-level verification, diagrams and results | Source reviewed; both UCI datasets, unfiltered dashboard evidence and committed CSV mappings verified (E10-010–015); acceptance reconciliation recorded (E10-016) |
+| Current source code, models, sample data and running application | Implementation-level verification, diagrams and results | Source reviewed; both UCI datasets and committed CSV mappings verified (E10-010–015); acceptance reconciliation recorded (E10-016); Phase 3 representative workflows, statistics, filters, exact CSV export, optional missing-data and empty-result evidence reviewed (E10-046–064) |
 
 The supplied VTU scheme identifies BCD586 as a two-credit mini-project course with 100 CIE marks and no SEE component. The CIE allocation is report 50, presentation skill 25 and question-and-answer session 25. Sprint 10 addresses the report and presentation; Sprint 11 addresses final rehearsal and viva readiness. These are evaluation categories, not guaranteed marks.
 
@@ -191,7 +191,7 @@ Work on one pending action at a time. Inspect evidence, carry out the action, ve
 
 ### Phase 2 — System Architecture and Technical Diagrams
 
-**Status:** Complete — 13 December 2026; 7/7 actions. Eleven editable technical diagrams and one database dictionary prepared and reviewed; PNG exports confirmed by the team representative (E10-045). Final exported-file inspection, archive placement and retained proofreading/technical limitations will be checked in P6.01/P6.06–07 and P7.02. Phase 2 tracker delivery pending.
+**Status:** Complete — 13 December 2026; 7/7 actions. Eleven editable technical diagrams and one database dictionary prepared and reviewed; PNG exports confirmed by the team representative (E10-045). Final exported-file inspection, archive placement and retained proofreading/technical limitations will be checked in P6.01/P6.06–07 and P7.02. Phase 2 tracker delivery verified at `6d7d80a` on 14 December 2026 (E10-046).
 
 - [x] **P2.01** Inspect the actual Flask entry point, configuration, routes, templates, static assets, services and database models. Source baseline `57fcd65`; module, data, deployment and diagram-boundary inventory recorded in Section 8.4 (E10-027).
 - [x] **P2.02** Prepare the system architecture diagram, including browser clients, host PC/Waitress, Flask application, processing and database boundaries. Editable architecture source and SVG/PNG exports prepared; Canva working alternatives created and content reviewed (E10-028–030; Section 8.5). Final selection, visual proof and private archival confirmation remain P2.07.
@@ -203,22 +203,24 @@ Work on one pending action at a time. Inspect evidence, carry out the action, ve
 
 **Exit criteria:** Diagrams match implementation, use consistent labels and readable notation, and have captions/source references suitable for the report.
 
-**Exit decision (13 December 2026):** Phase 2 complete for working academic deliverables under the representative's request to complete Phase 2 and subsequent confirmation that PNGs are already exported. Accept the saved-source review and team-reported export for closure; do not claim independent final PNG/print proof, exact local archive inventory, correction of the Page 3 typo or formal academic approval. Retained limitations and final checks are recorded in Section 8.10 (E10-045). Next P3.01 after tracker commit/push review.
+**Exit decision (13 December 2026):** Phase 2 complete for working academic deliverables under the representative's request to complete Phase 2 and subsequent confirmation that PNGs are already exported. Accept the saved-source review and team-reported export for closure; do not claim independent final PNG/print proof, exact local archive inventory, correction of the Page 3 typo or formal academic approval. Retained limitations and final checks are recorded in Section 8.10 (E10-045). Subsequent Phase 2 delivery verified at `6d7d80a` (E10-046); Phase 3 has since closed (Section 8.11).
 
 ### Phase 3 — Application Screenshots and Dataset Evidence
 
-**Status:** Pending
+**Status:** Complete — 14 December 2026; 8/8 actions. Representative workflows, results and accepted limitations reviewed; 46 PNG screenshots and one verified CSV export inventoried in restricted-access Drive (E10-046–064; Section 8.11). Phase 3 tracker commit/push pending.
 
-- [ ] **P3.01** Prepare an isolated demonstration environment and approved dataset without exposing real institutional records or credentials.
-- [ ] **P3.02** Record dataset provenance, canonical CSV, conversion decisions and metadata; verify missing-data handling and valid record counts.
-- [ ] **P3.03** Capture setup/login, Administrator and Educator views and account management as applicable.
-- [ ] **P3.04** Capture dataset upload, preview, validation feedback, import success, dataset management and record details.
-- [ ] **P3.05** Capture analytics overview, grade distribution, assessment comparison, supported study-time/absence analysis and interactive filtering.
-- [ ] **P3.06** Capture filtered CSV export and independently reconcile matching records, headers and filter/dataset context.
-- [ ] **P3.07** Independently verify representative summary statistics, chart interpretations and empty/missing-data behavior; preserve evidence of the selected dataset and filters.
-- [ ] **P3.08** Review screenshot privacy, consistency, resolution and captions; organize approved files in the private workspace.
+- [x] **P3.01** Prepare an isolated demonstration environment and approved dataset without exposing real institutional records or credentials. Existing demo-only installation reused; clean local `main` at `6d7d80a`, activated virtual environment, Python 3.15.0, database and both processed files verified by terminal output. Administrator, active Educator, imported counts and absence of real institutional records team-confirmed (E10-046–048). No new database isolation/security test claimed.
+- [x] **P3.02** Record dataset provenance, canonical CSV, conversion decisions and metadata; verify missing-data handling and valid record counts. Reused P1.09 provenance, conversion and 5,220-value mapping evidence; two import details reviewed, both local CSVs contain 1,044 rows and zero blank/whitespace values across 6,264 fields (E10-049–051). Optional missing-data behaviour further examined under P3.07.
+- [x] **P3.03** Capture setup/login, Administrator and Educator views and account management as applicable. Seven authentication and four account-management PNGs reviewed (E10-052–053). Separate creation/validation alert captures omitted; reactivation not captured. Generic rejected-login image does not independently identify the inactive account. Private identifiers retained only in restricted evidence.
+- [x] **P3.04** Capture dataset upload, preview, validation feedback, import success, dataset management and record details. Nine dataset PNGs reviewed (E10-054–055): listing, configuration, upload, valid preview, header/grade validation, exclusion selection, import details and imported values. Successful invalid-row exclusion transaction not independently established by screenshot; existing QA evidence retained.
+- [x] **P3.05** Capture analytics overview, grade distribution, assessment comparison, supported study-time/absence analysis and interactive filtering. Eight subject dashboard PNGs and nine Portuguese filter configuration/result PNGs reviewed. Independently checked four filter counts and averages against the committed Portuguese CSV at `6d7d80a` (E10-056–057).
+- [x] **P3.06** Capture filtered CSV export and independently reconcile matching records, headers and filter/dataset context. Three export PNGs and actual `04_Filtered_Export.csv` reviewed. Six canonical headers, exactly two records and all 12 field values match independently calculated Portuguese combined-filter reference; filter context supplied by screenshots, not embedded in file (E10-058).
+- [x] **P3.07** Independently verify representative summary statistics, chart interpretations and empty/missing-data behavior; preserve evidence of the selected dataset and filters. Unfiltered and filtered reference results reconciled; six validation PNGs reviewed, including zero-match filter and five-row synthetic optional-data import. Existing empty-filter qualitative messages retained by explicit team direction; no mandatory code correction or fresh regression implied. Optional-value averages not independently observed (E10-059–061).
+- [x] **P3.08** Review screenshot privacy, consistency, resolution and captions; organize approved files in the private workspace. Complete private Drive inventory and sharing metadata verified: 46 expected PNGs and one export CSV, all reported not shared; root owner-only. No matching private academic/screenshot paths in current GitHub tree. Final figure captions and print sizing deferred to report preparation/review (E10-062–064).
 
 **Exit criteria:** Authentic screenshots and reproducible results are available, traceable to a known dataset and application revision; no unsupported numerical results or exposed personal data.
+
+**Exit decision (14 December 2026):** Phase 3 complete for representative evidence collection, results reconciliation and restricted-access archival (E10-064). Local baseline and demonstration-only data were team-confirmed; archive inventory and current repository separation were independently checked. Screenshots with account identifiers remain private; no consent to public release is inferred. The empty-filter interpretation is an explicitly accepted display limitation, not a resolved software defect. Omitted alert/reactivation captures, successful exclusion transaction, optional-value averages, original synthetic CSV and final figure/print proof remain qualified as in Section 8.11. No fresh regression, full acceptance audit, final academic approval or Phase 3 Git delivery is claimed. Next P4.01 after tracker commit/push review.
 
 ### Phase 4 — Project Report Preparation
 
@@ -284,7 +286,7 @@ The frozen canonical CSV header is:
 student_name,g1,g2,g3,studytime,absences
 ```
 
-`student_name` and `g3` are required; other values may be blank. UCI source `G1`, `G2`, `G3` map to lowercase fields; the source grade scale is 0–20. Use pseudonymous display labels, not fabricated real identities. UCI `studytime` codes are categories, not measured weekly hours. Under frozen Section 3.3, leave canonical `studytime` blank for UCI-derived records unless an explicitly approved schema change exists. Investigate any different implementation or documentation behavior rather than silently reconciling it. The actual UCI demonstration CSVs retain codes 1–4 and original absence counts; current analytics recognizes categorical study time using the source filename and valid observed codes. This is a recorded deviation from frozen Section 3.3, not an approved amendment. See Section 8.2.2 and O10-06. Use a separate dataset with verified measured hours if needed to illustrate numerical study-hour charts; no such additional dataset is claimed prepared. Do not confuse absence counts with attendance percentages or infer causality from correlation.
+`student_name` and `g3` are required; other values may be blank. UCI source `G1`, `G2`, `G3` map to lowercase fields; the source grade scale is 0–20. Use pseudonymous display labels, not fabricated real identities. UCI `studytime` codes are categories, not measured weekly hours. Under frozen Section 3.3, leave canonical `studytime` blank for UCI-derived records unless an explicitly approved schema change exists. Investigate any different implementation or documentation behavior rather than silently reconciling it. The actual UCI demonstration CSVs retain codes 1–4 and original absence counts; current analytics recognizes categorical study time using the source filename and valid observed codes. This is a recorded deviation from frozen Section 3.3, not an approved amendment. See Section 8.2.2 and O10-06. Use a separate dataset with measured-hour semantics to illustrate numerical study-hour charts. P3.07 introduced a five-record synthetic demonstration dataset with numeric study hours and optional blanks (Section 8.11.7); it is not institutional or independently measured research data. The original synthetic CSV was not present in the reviewed archive. Do not confuse absence counts with attendance percentages or infer causality from correlation.
 
 Record each results claim with dataset identifier/source, conversion method, scale, row count, selected filters, calculation method, revision and evidence reference. Do not substitute generated mockups for actual application screenshots. No fresh test pass is claimed until a run has been performed and recorded.
 
@@ -292,14 +294,14 @@ Record each results claim with dataset identifier/source, conversion method, sca
 
 | ID | Deliverable | Location / format | Status |
 | --- | --- | --- | --- |
-| D10-01 | Sprint 10 tracking document | Repository / Markdown | P2.01–P2.05 delivered; latest verified commit `89bb7bc` (E10-041). P2.06 and P2.07 complete; Phase 2 closure recorded in this revision, commit/push pending |
+| D10-01 | Sprint 10 tracking document | Repository / Markdown | Phases 1–2 delivered; latest verified commit `6d7d80a` (E10-046). Phase 3 closure recorded in this revision; commit/push pending |
 | D10-02 | Architecture diagram | Private / editable Draw.io or Canva source + SVG or PNG | Team-selected and accepted Canva Page 1; PNG export team-confirmed (E10-045). Known representation limitations retained for P6.01; final print/archive checks P6.06–07/P7.02 |
 | D10-03 | Use-case diagram | Private / editable Canva Page 4 + PNG or SVG | Editable Canva Page 4 verified (E10-031–032); PNG export team-confirmed (E10-045); final print/archive checks remain |
 | D10-04 | Data-flow diagrams | Private / editable Canva Pages 5–7 + PNG or SVG | Three editable DFDs prepared and reviewed (E10-034–036); PNG exports team-confirmed (E10-045); known context simplifications and final print/archive checks retained |
 | D10-05 | ER diagram and database dictionary | Private / editable Canva Page 8 + PNG or SVG; Markdown dictionary | Editable ER and complete Markdown dictionary prepared and reviewed (E10-038–040); PNG export team-confirmed (E10-045); final file/print and private dictionary placement checks remain |
 | D10-06 | Application workflow diagrams | Private / editable Canva Pages 9–11 + PNG or SVG | Three focused editable workflows prepared and reviewed (E10-042–043); PNG exports team-confirmed (E10-045); final print/archive checks remain |
-| D10-07 | Application screenshots | Private / PNG | Two import and eight analytics screenshots supplied; private storage confirmation and remaining workflow/role/filter captures pending |
-| D10-08 | Dataset, results and testing evidence | Reviewed public UCI CSV/README in `data/`; private QA evidence and screenshots | Both UCI conversions, unfiltered results and committed raw/processed CSV mappings verified; README published at `e352e8f`; remaining QA pending |
+| D10-07 | Application screenshots | Private / PNG | 46 screenshots reviewed across authentication, account management, datasets, analytics, exports and validation; all expected files present in restricted-access Drive (E10-052–064). Final selected figures, captions, privacy sanitization and print checks P4.07/P4.09/P6.06–07 |
+| D10-08 | Dataset, results and testing evidence | Reviewed public UCI CSV/README in `data/`; private QA evidence and screenshots/CSV | Both UCI mappings, 1,044 records, zero blank fields, representative statistics, four filter scenarios and exact two-row CSV export verified; missing/empty-data evidence reviewed with accepted limitations (E10-049–061). Historical 181-test run retained; no new Phase 3 regression. Synthetic input CSV not independently archived |
 | D10-09 | Mini-project report | Private / DOCX and PDF | Pending |
 | D10-10 | Project presentation | Private / PPTX; PDF if useful/required | Pending |
 | D10-11 | Closure and Sprint 11 handover | Repository / tracker record; private materials separately | Pending |
@@ -369,6 +371,26 @@ Technical assets D10-02–08 may be selectively published only after verificatio
 | E10-044 | P2.07 (collection review and export gate) | 2026-12-13 | Saved Canva design has 12 pages: 11 intended editable diagrams (Pages 1–11, 1920 × 1080), extra Page 12 has one element and no text; exclude it. Reopened seven earlier supplied PNG files, all valid 1920 × 1080, and database dictionary. These are not proof of the latest revised exports. Page 3 still displays `Ploty.js`; Pages 1 and 5 retain representative-accepted limitations from E10-036. Review of saved element structure is not final rendered print proof. Connected Canva tools lack a full-resolution export action; team must export Pages 1–11 and confirm archive. No new export, publication, local archive confirmation or final academic approval claimed. P2.07 remains unchecked. |
 
 | E10-045 | P2.07 (team export confirmation and Phase 2 closure) | 2026-12-13 | Following the representative's request to complete P2.07 and Phase 2, the representative explicitly confirmed that PNGs are already exported. Accepted this confirmation for export closure alongside the saved 11-diagram Canva review (E10-044) and dictionary evidence (E10-039). Clarified the remaining Page 3 typo: `Ploty.js Chart Rendering` should read `Plotly.js Chart Rendering`; no correction or re-export is independently established. Exact final PNG bytes, dimensions, filenames, print legibility and local archive placement were not independently inspected. Carry retained Pages 1/5 limitations, workflow simplifications, spelling and final file checks into P6.01/P6.06–07/P7.02; no redesign required for current closure. P2.07 and Phase 2 complete (7/7); overall 18/54. No Canva edit, new regression, repository publication, remote write or formal academic sign-off. |
+
+| E10-046 | Phase 2 Git delivery | 2026-12-14 | Independently verified GitHub `main` at `6d7d80a6305e2d6226af03fa29e1c71ce3b1916f`, commit Complete Sprint 10 Phase 2 technical diagrams, only tracker changed. Uploaded base of this revision normalized to LF hashes to committed blob `77dc83d398cc8aaec42dd5ffec4ecf95682114c1`. Team terminal subsequently confirmed clean `main`, matching HEAD/origin/main at `6d7d80a`. Supersedes pending-delivery wording in E10-045. |
+| E10-047 | P3.01 (environment) | 2026-12-14 | Team-provided activated Windows PowerShell `.venv`: clean `main` at `6d7d80a`, Python 3.15.0; `instance/eduanalytics.db` 53,248 bytes; processed Mathematics CSV 11,606 bytes and Portuguese CSV 19,229 bytes. File presence/size is not database-content or runtime process inspection. |
+| E10-048 | P3.01 (readiness and closure) | 2026-12-14 | Representative explicitly confirmed demo-only database, available Administrator and active Educator, both imported UCI datasets (395/649 records) and no real institutional student records. Existing installation reused without reset. No independently queried database, new firewall/ACL proof, or secret material. P3.01 complete, overall 19/54. |
+| E10-049 | P3.02 (provenance reconciliation) | 2026-12-14 | Reused E10-011–015 and `data/README.md`: UCI attribution/license, manual Google Sheets conversion, exact generated upload headers, pseudonyms, row order and all 5,220 retained values verified previously. Retained R10-01/02/03/04/05 limitations; no reimport or conversion script required. |
+| E10-050 | P3.02 (metadata) | 2026-12-14 | Reviewed both dataset details screenshots: complete imports, Mathematics 395 and Portuguese Language 649, scale 20, first/second period and final-grade labels, demo year 2026–27, department not recorded and class section not displayed. Later evidence shows year not recorded in Home/newer imports; distinguish snapshots and do not claim source year. Uploader details private. |
+| E10-051 | P3.02 (missing-value check and closure) | 2026-12-14 | Team supplied PowerShell Import-Csv counts for both local processed files. All six columns (Student Name *, First Period Grade *, Second Period Grade *, Final Grade *, Study Time, Absences) have zero blank/whitespace cells; 395 + 649 = 1,044 subject records, 6,264 populated cells. Does not independently prove database contents or optional missing-data runtime handling. P3.02 complete, overall 20/54. |
+| E10-052 | P3.03 (authentication screenshots) | 2026-12-14 | Seven supplied PNGs reviewed: first-run setup, login, invalid login, Administrator and Educator Home, 403 restricted-access feedback and logout. Home shows 2 datasets, 1,044 subject records and 1 active educator; Manage Faculty visible only to Administrator. First-run screenshot does not independently prove fresh-instance isolation; no reset requested. Personal details remain private. |
+| E10-053 | P3.03 (account management and closure) | 2026-12-14 | Four supplied PNGs reviewed: educator list, create form, inactive status and rejected login. Representative omitted separate success/error alerts and could not capture reactivation; accepted reduced collection with those scenarios explicitly not independently evidenced. Generic error does not establish which account attempted login. Existing QA/source evidence separate. P3.03 complete, 11 PNGs; overall 21/54. |
+| E10-054 | P3.04 (dataset workflow) | 2026-12-14 | Reviewed eight private Drive PNGs: two dataset details, listing, configuration/template/upload, valid preview, header mismatch, grade-range error/exclusion selection and later import details. Screenshot 07 shows selection, not proof of successful exclusion transaction; preserve historical QA-001 evidence separately. Screenshot 08 shows newer import metadata and stops above values table. |
+| E10-055 | P3.04 (imported values and closure) | 2026-12-14 | Reviewed `09_Imported_Student_Records.png`, Portuguese complete import, 649 records; pseudonymous names and assessment/study-time/absence columns visible. Nine PNGs accepted; separate active selection and transient success alert not required. P3.04 complete, overall 22/54. |
+| E10-056 | P3.05 (unfiltered analytics) | 2026-12-14 | Read eight private Drive PNGs (four per subject), retained existing names and checked displayed representative statistics against Section 8.2.2. Mathematics 395, G3 average 10.42, median 11, SD 4.58; Portuguese 649, G3 average 11.91, median 12, SD 3.23. Distribution and assessment/study/absence/relationship views reviewed; no claim of every plotted point or causality. |
+| E10-057 | P3.05 (filters and closure) | 2026-12-14 | Nine filter/configuration/result PNGs reviewed, actual dataset Portuguese. Independently retrieved committed `data/processed/uci_portuguese.csv` at `6d7d80a` (blob `176fdd975048249082555b668e22f31cb78fac8a`) and recomputed four selected subsets: G3 10–20: 549, avg 12.82; study code 2: 305, avg 12.09; absences >10: 49, avg 10.65; G3 9–20 AND study code 3 AND absences >10: 2, avg 11.50. Grade-group counts reconciled; total imported card distinct from filtered count. P3.05 complete, 17 analytics PNGs; overall 23/54. |
+| E10-058 | P3.06 (CSV export and closure) | 2026-12-14 | Reviewed three export PNGs and directly read actual `04_Filtered_Export.csv` from Drive (listed 117 bytes). Six canonical headers, exactly two expected Portuguese records and all 12 field values match E10-057, no extra/missing rows. Decimal numeric formatting equivalent. Screenshot truncates name column visually; actual names intact. Filter metadata not in CSV, context from screenshots; R10-05 retained. P3.06 complete, overall 24/54. |
+| E10-059 | P3.07 (empty filtered result) | 2026-12-14 | Reviewed configuration and result screenshots: Portuguese G3 20–20, zero matches, warning, unavailable average, zero counts and no observed crash. Existing Very low performance and Most students are in the Very low category messages remain with no matches; full-dataset grade count text also remains visible. These are display/interpretation limitations; no false numeric zero average inferred. |
+| E10-060 | P3.07 (optional missing data) | 2026-12-14 | Reviewed four synthetic-data PNGs: preview, import details, analytics and quality. Five valid/imported records, G3 average 14.80, four good/high, zero lower group, zero missing G1/G2/G3, two missing study-time and two missing absence values. Blank optional values preserved. Expected study/absence averages computed from proposed input but not visible in evidence; original `missing_data_validation.csv` not in reviewed Drive archive. No per-row missing configured grades tested. |
+| E10-061 | P3.07 (team disposition and closure) | 2026-12-14 | Assistant proposed QA-003 for empty-result labels; representative clarified that this is how the system works and elected to retain existing behaviour. Record accepted display limitation, not fixed or mandatory Phase 6 code change. Keep six existing validation PNGs; extra uploaded illustration not required as a seventh archive image. P3.07 complete for review, overall 25/54; no fresh regression or retest. |
+| E10-062 | P3.08 (private archive inventory) | 2026-12-14 | Read entire restricted Drive screenshots hierarchy and all eight leaf folders. Exact expected 46 PNGs and one export CSV present: authentication 7, account_management 4, datasets 9, analytics/mathematics 4, analytics/portuguese 4, analytics/filters 9, exports 3 PNGs + 1 CSV, validation 6. All files reported not shared; root owner-only permission metadata, all subfolders not shared. Original synthetic CSV absent. No private links in public tracker; no local filesystem or fresh all-image byte-level check claimed. |
+| E10-063 | P3.08 (repository separation) | 2026-12-14 | Independently read GitHub main recursive tree at `6d7d80a6305e2d6226af03fa29e1c71ce3b1916f`, non-truncated; no paths matching screenshots, EduAnalytics_Academic or selected export/validation filenames. This is a scoped path check of current committed tree, not a comprehensive content or Git-history privacy audit. |
+| E10-064 | P3.08 (Phase 3 closure) | 2026-12-14 | Combined previous individual screenshot reviews, independently reconciled results/export and current Drive inventory/privacy checks. Phase 3 complete for evidence and archival, 8/8; overall 26/54, 48.1%; 3/7 phases complete. Original synthetic CSV, omitted screenshots, final captions/print proof and accepted limitations retained as explicit boundaries. Next P4.01; this tracker revision awaits review/commit/push. No code, Drive or remote changes; no new regression or formal academic approval. |
 
 For subsequent entries record action ID, actual date, evidence location or non-sensitive reference, outcome, reviewer and any follow-up. Keep confidential evidence in the private workspace.
 
@@ -580,12 +602,15 @@ The team representative's instruction on 13 December 2026 to complete Phase 1 is
 | --- | --- | --- |
 | O10-01 | HOD template adopted for drafting and synopsis establishes project wording and academic baseline; final certificate text, programme labels, signatories, styling refinements, deadlines and submission rules may still require changes | Working draft to be reviewed in P4.01/P4.09 and P6.06–08; record deadline as unannounced under P1.06; obtain formal submission details via P5.01/P7.02; formal approval in P7.01. Keep identifiers private |
 | O10-02 | Sprint 9 closure narrative conflicts with stale header/checklists/progress fields | Historical closure supported; corrected document committed at `57fcd65` (E10-026) |
-| O10-03 | Both UCI conversions, imports, unfiltered dashboard metrics, committed CSV mapping and README publication verified | Dataset evidence closed (P1.09); verify filtered export, missing-data behavior and screenshot archive in Phase 3 |
+| O10-03 | Both UCI conversions, imports, committed mapping, representative statistics, filters, CSV export and private screenshot archive verified | Phase 3 complete (E10-049–064); optional missing-data observed checks and empty-result limitation documented; source synthetic CSV archive and final proof remain qualified |
 | O10-04 | Independent Windows-user setup unverified; frozen acceptance requires a new team member to follow setup independently | R10-07: installation team-confirmed (E10-020); no independent logs |
 | O10-05 | Effective backup-folder access permissions and host firewall boundary need evidence review | R10-08: configuration inspected and accepted for development; no real institutional data until reviewed (E10-021) |
 | O10-06 | UCI study-time contract, absence units, configured G1/G2 blanks and export filter context are observed discrepancies | R10-01/02/04/05: team dispositions recorded; report discrepancies accurately, formal acceptance later. R10-09 finite guard and expanded local suite passed (E10-024); delivered at `57fcd65` (E10-026) |
 | O10-07 | Private report/presentation not yet produced or reviewed | Phases 4–7 |
-| O10-08 | Demo imports use academic year 2026–27; actual UCI collection year is not verified; source covers two schools | Document demonstration context, not historical source year; avoid single-class claims. Review metadata before final screenshots (P3.02/P6.02) |
+| O10-08 | Earlier demonstration imports display 2026–27; later Home/import screenshots show unrecorded year or updated metadata; actual UCI collection year not verified; source covers two schools | Use consistent snapshot captions, distinguish demonstration context from source year and avoid single-class/unique-student claims (E10-050, E10-052, E10-054; P4.07/P6.02) |
+
+| O10-09 | Empty filtered results show qualitative Very low labels and full-dataset context even when zero records match | Proposed QA-003 explicitly retained as accepted display limitation by representative (E10-059–061); no mandatory fix or resolved-defect claim; describe accurately in report/P6.02 |
+| O10-10 | Some workflow alerts/reactivation and actual exclusion success not independently captured; original synthetic input CSV not in private Drive archive; optional-value averages not directly observed | Preserve boundaries in Section 8.11; retain original synthetic input if available, distinguish source/QA support from screenshot proof. No duplicate capture required for Phase 3 closure; final captions/privacy/print proof P4.07/P4.09/P6.06–07 |
 
 This register includes open evidence dependencies and accepted source/contract mismatches. Current dispositions in Section 8.2.3 supersede earlier proposals; formal acceptance remains separate. Phase 1 complete for planning and delivered (E10-026).
 
@@ -792,6 +817,189 @@ The figures summarize core user navigation, not all HTTP routes or automatic red
 
 **Exit decision:** Under the representative's earlier instruction to complete P2.07 and Phase 2, accept the team-confirmed export and saved-source review as sufficient for working-diagram closure. Independent final rendered-file and archival proof are explicitly deferred, not marked as verified. P2.07 and Phase 2 complete on 13 December 2026 (E10-045); Phase 2 7/7 (100%), overall 18/54 (33.3%), phases completed 2/7 (28.6%). Next P3.01 — prepare an isolated demonstration environment and approved dataset without exposing real institutional records or credentials. No new application changes, regression, remote write or Guide/HOD approval claimed; this Phase 2 tracker update awaits commit/push.
 
+### 8.11 Application screenshots and dataset evidence (Phase 3)
+
+**Date:** 14 December 2026. **Verified repository revision:** [`6d7d80a6305e2d6226af03fa29e1c71ce3b1916f`](https://github.com/Sadeeya-Fathima/EduAnalytics/tree/6d7d80a6305e2d6226af03fa29e1c71ce3b1916f); Phase 2 delivery was a tracker-only commit. Team terminal evidence shows clean local `main` and matching remote tracking revision at P3.01. The actual screenshot-serving process was not independently identified or inspected at every capture. **Status:** Phase 3 complete for the representative evidence and private archive (E10-046–064). This section supersedes older pending Phase 3 wording in historical evidence packets, without changing historical outcomes or frozen MVP requirements.
+
+#### 8.11.1 Demonstration environment (P3.01)
+
+| Verification | Observed evidence | Boundary |
+| --- | --- | --- |
+| Git revision | Clean local `main`, `6d7d80a`, matching `origin/main`; independent remote delivery verified | Current local output at P3.01, not every later capture |
+| Runtime environment | Activated Windows PowerShell `.venv`, reported Python 3.15.0 | No new dependency audit or regression |
+| Local database | `instance/eduanalytics.db`, 53,248 bytes | Existence/size only, no direct database query |
+| Processed CSV files | `uci_mathematics.csv` 11,606 bytes; `uci_portuguese.csv` 19,229 bytes | Team terminal file listing |
+| Accounts and data | Administrator and active Educator available; 395/649 UCI rows imported; demo-only data and no real institutional records | Explicit team confirmation, not independent data inspection |
+
+Reuse the existing installation, without resetting or modifying the original UCI data. Restrict demonstration to authorized users and retain the R10-08 development-only security limitation. No public-hosting or comprehensive isolation claim. First-run setup screenshot is interface evidence, not proof of separate fresh-instance isolation.
+
+#### 8.11.2 Dataset provenance and metadata (P3.02)
+
+The prior UCI attribution (Cortez 2008, DOI `10.24432/C5TG7T`, CC BY 4.0), source-to-upload mapping, pseudonyms, manual conversion and 5,220 retained source values remain as recorded in Section 8.2.2 and `data/README.md`. The six actual upload headers include the literal required-field asterisks; the canonical export uses lowercase names without asterisks. The source `studytime` codes are ranges, not measured hours; absence values are counts, not independently verified days. The team dispositions for R10-01–05 remain in effect.
+
+| Parameter | Mathematics | Portuguese |
+| --- | --- | --- |
+| Processed file | `uci_mathematics.csv` | `uci_portuguese.csv` |
+| Imported records | 395 | 649 |
+| Import status | Complete | Complete |
+| Subject | Mathematics | Portuguese Language |
+| Grade scale | 20 | 20 |
+| Assessment labels | First Period Grade; Second Period Grade; Final Grade | Same |
+| Academic year (earlier details) | 2026–27 (demonstration) | 2026–27 (demonstration) |
+| Department / class section | Department not recorded; section not displayed | Same |
+| Missing/whitespace cells in all six CSV columns | 0 | 0 |
+| Populated fields | 2,370 | 3,894 |
+
+Team-provided `Import-Csv` inspection confirmed all six columns have zero blank or whitespace-only cells in both local files (E10-051). Combined count = 1,044 subject records, not necessarily unique students, and 6,264 populated fields. Earlier metadata screenshot evidence and newer Home/import evidence are different snapshots; the latter includes year-not-recorded wording. Do not infer a source collection year, single class or unchanged live database from screenshots. Optional missing-value behaviour is separately examined in Section 8.11.7.
+
+#### 8.11.3 Authentication and account management (P3.03)
+
+Seven authentication PNGs and four account-management PNGs reviewed. Authentication includes first-run setup, empty login, invalid-login feedback, role-specific Home/navigation, 403 and logout. Administrator Home exposes Manage Faculty; Educator Home does not. The Home snapshots show two datasets, 1,044 subject records and one active educator at capture. Account management includes list, creation form, inactive status and generic login rejection. Separate creation/validation alert PNGs omitted at team direction; reactivation could not be captured. Generic invalid-login evidence alone cannot identify the attempted account. Do not claim all status changes or every validation path were demonstrated by these images; historical QA/source evidence is separate. Screenshots showing personal account details must remain private or be sanitized with appropriate permission for the report/publication.
+
+#### 8.11.4 Dataset management (P3.04)
+
+Nine dataset PNGs cover both original dataset details, dataset listing, configuration/template/upload, valid 395-record preview, header-mismatch feedback, grade-range error and row-exclusion selection, import details and Portuguese imported-values table. Screenshot 07 demonstrates invalid-row exclusion selection, not independently verified successful commit after exclusion. Prior Sprint 9 QA-001 retest is historical support, not evidence of this exact transaction. Screenshot 08 represents a later Portuguese import metadata snapshot; screenshot 09 includes pseudonymous record values and all three grades, study time and absences. Separate transient import-success and active-selection captures were not required; dashboard evidence illustrates the selected dataset. No unnecessary UCI reimport was required by this action.
+
+#### 8.11.5 Analytics and filtering (P3.05)
+
+Eight unfiltered subject dashboard PNGs (four each) and nine filter PNGs reviewed. Use Section 8.2.2 for unfiltered reference statistics, grade bands and group counts. UCI categorical study-time handling is visible. These are descriptive statistics and exploratory relationships, not causal or predictive findings. Individual chart points and all possible filter combinations were not exhaustively audited.
+
+Independent filter check: read committed Portuguese CSV at `6d7d80a` (blob `176fdd975048249082555b668e22f31cb78fac8a`); apply inclusive G3 range, study category code equality and absence count >10; combine using AND. Actual team screenshots use Portuguese rather than the originally proposed Mathematics filters. Retain actual criteria.
+
+| Filter scenario | Applied criteria | Records | Mean G3 | Good/high | Very low/low | Grade bands (very low, low, moderate, good, high) |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| Unfiltered | None | 649 | 11.91 | 276 | 65 | 16, 49, 308, 230, 46 |
+| Final grade | 10–20 | 549 | 12.82 | 276 | 0 | 0, 0, 273, 230, 46 |
+| Study time | Code 2 (2–5 hours/week) | 305 | 12.09 | 139 | 29 | 8, 21, 137, 118, 21 |
+| Absence | >10 counts | 49 | 10.65 | 9 | 10 | 0, 10, 30, 8, 1 |
+| Combined | G3 9–20 AND code 3 (5–10 hours/week) AND absences >10 | 2 | 11.50 | 0 | 0 | 0, 0, 2, 0, 0 |
+
+Reference computation uses source rows, not an independent live database query. The selected filter counts and rounded averages match displayed results. Total Students denotes all 649 imported records; matching count is shown in the filter panel. Do not equate those populations. Existing UCI absence-unit caveat remains.
+
+#### 8.11.6 Filtered CSV export (P3.06)
+
+The three export screenshots establish combined-filter context, displayed result and visible CSV preview. The actual private export file `04_Filtered_Export.csv` was read directly from Drive (117 bytes listed) and matched the independently calculated E10-057 reference. The canonical six headers and two records are reproduced below using the public UCI-derived pseudonyms only; no private account information.
+
+```csv
+student_name,g1,g2,g3,studytime,absences
+POR Student 236,12.0,12.0,12.0,3.0,12
+POR Student 370,10.0,10.0,11.0,3.0,12
+```
+
+| Verification | Result |
+| --- | --- |
+| Header names/order | 6/6 match |
+| Matching rows | 2/2; no unexpected/missing records |
+| Field values | 12/12 match, equivalent decimal representation |
+| Mean G1 / G2 / G3 | 11.00 / 11.00 / 11.50 |
+| Study-time interpretation | UCI category 3, not three measured hours |
+| Export context | Dataset/filter screenshots retained; no explicit filter metadata in CSV (accepted R10-05) |
+
+CSV screenshot column width truncates the displayed names but raw file retains complete pseudonyms. Widening the screenshot column is optional; use the actual values for result tables. Exact match is for this one tested scenario, not a universal export accuracy or security claim.
+
+#### 8.11.7 Results verification and accepted limitations (P3.07)
+
+Unfiltered reference metrics (Section 8.2.2), individual/combined filters (Section 8.11.5) and actual filtered export (Section 8.11.6) were already reconciled. Six additional validation PNGs cover empty filtered results and optional missing values.
+
+**Empty results:** Portuguese G3 filter 20–20; source maximum 19, therefore zero expected rows. Observed zero matches, no-matching-record warning, unavailable average, zero grade-group counts and no observed crash. Current dashboard still displays Very low performance under the unavailable average, Most students are in the Very low category beneath the empty distribution, and a full-dataset valid-grade context message. These labels do not establish any performance classification for an empty subset. The total imported count of 649 is distinct from matching rows. Assistant proposed QA-003 as a display/interpretation defect; representative clarified the behaviour is intentional/current and elected to retain it. **Accepted display limitation, not a corrected or mandatory Phase 6 defect.** No retest, code change or additional mandatory screenshot. Describe the numerical empty result accurately; do not cite the qualitative labels as findings.
+
+**Synthetic optional missing-data scenario:** dataset name Missing Data Validation, Mathematics, grade scale 20; three configured assessment columns, optional Study Time and Absences. The proposed reproducible input is recorded below, not a claim of independently retrieved original CSV bytes. Synthetic measured-hour values are demonstration inputs, not UCI codes or measured real student activity.
+
+```csv
+Student Name *,First Period Grade *,Second Period Grade *,Final Grade *,Study Time,Absences
+Demo Student 001,12,14,15,3,2
+Demo Student 002,10,12,13,,4
+Demo Student 003,15,16,17,5,
+Demo Student 004,8,10,11,,
+Demo Student 005,16,17,18,6,0
+```
+
+| Metric | Reference | Evidence status |
+| --- | ---: | --- |
+| Valid/imported rows | 5 | Observed 5 |
+| Valid final grades | 5 | Observed 5 |
+| Mean G3 | 14.80 | Observed 14.80 |
+| Good/high; lower groups | 4; 0 | Observed 4; 0 |
+| Missing G1/G2/G3 | 0/0/0 | Observed zero |
+| Missing study time | 2 | Observed 2 |
+| Missing absences | 2 | Observed 2 |
+| Mean G1 / G2 | 12.20 / 13.80 | Reference arithmetic; not separately verified in submitted screenshots |
+| G3 median / min / max | 15 / 11 / 18 | Reference arithmetic; not separately verified in submitted screenshots |
+| Mean study time excluding blanks | 4.67 hours | Reference only; not observed |
+| Mean absence value excluding blanks | 2 | Reference only; not observed |
+
+Preview/import table and data-quality evidence support acceptance and preservation of missing optional study-time/absence values. Configured G1/G2 are populated, so this does not demonstrate per-record blank configured grades or resolve R10-04. The original `missing_data_validation.csv` is not present in the reviewed Drive folder; retain it if available. No new tests executed in Phase 3; last recorded local regression remains 181 passed in 47.71s (E10-024).
+
+#### 8.11.8 Private screenshot register, captions and archival (P3.08)
+
+The complete Drive hierarchy was enumerated on 14 December 2026; root `screenshots` is reported not shared and owner-only according to returned permission metadata. All folders and 47 files reported not shared. Exact current archive file names follow; `exports/` is the actual directory name, not the earlier proposed `export/`. Captions below are working suggestions, not final report figure numbering. Select only relevant figures for the report and presentation; use other images as private supporting evidence. Personal names/account IDs/email addresses are not reproduced here. Do not infer consent for public release or publish private Drive URLs.
+
+| Private relative path | Working caption / evidence use |
+| --- | --- |
+| `authentication/01_Initial_Setup.png` | First-run setup form |
+| `authentication/02_Login_Page.png` | Sign-in interface |
+| `authentication/03_Invalid_Login.png` | Invalid-credential feedback |
+| `authentication/04_Administrator_Home.png` | Administrator Home and navigation |
+| `authentication/05_Educator_Home.png` | Educator Home and navigation |
+| `authentication/06_Unauthorized_Access.png` | Restricted-access feedback (403) |
+| `authentication/07_Logout.png` | Sign-out feedback |
+| `account_management/01_Educator_List.png` | Educator account listing |
+| `account_management/02_Create_Educator_Form.png` | Educator creation form |
+| `account_management/03_Educator_Deactivated.png` | Inactive educator status |
+| `account_management/04_Inactive_Account_Login.png` | Generic rejected sign-in; reported inactive-account scenario |
+| `datasets/01_Mathematics_Dataset_Details.png` | Mathematics complete import (395 records) |
+| `datasets/02_Portuguese_Dataset_Details.png` | Portuguese complete import (649 records) |
+| `datasets/03_Dataset_List.png` | Dataset management listing |
+| `datasets/04_CSV_Template_and_Upload.png` | Metadata and CSV configuration/upload |
+| `datasets/05_Valid_CSV_Preview.png` | Validated Mathematics CSV preview |
+| `datasets/06_Invalid_CSV_Preview.png` | CSV header mismatch feedback |
+| `datasets/07_Invalid_Row_Exclusion.png` | Grade-range error and exclusion selection |
+| `datasets/08_Dataset_Record_Details.png` | Later Portuguese import details |
+| `datasets/09_Imported_Student_Records.png` | Imported pseudonymous academic values |
+| `analytics/mathematics/01_performance_overview.png` | Mathematics unfiltered overview |
+| `analytics/mathematics/02_grade_distribution_assessments.png` | Mathematics distribution and assessments |
+| `analytics/mathematics/03_studytime_attendance.png` | Mathematics study-time and absence groups |
+| `analytics/mathematics/04_detailed_statistics_relationships.png` | Mathematics statistics and exploratory relationships |
+| `analytics/portuguese/01_performance_overview.png` | Portuguese unfiltered overview |
+| `analytics/portuguese/02_grade_distribution_assessments.png` | Portuguese distribution and assessments |
+| `analytics/portuguese/03_studytime_attendance.png` | Portuguese study-time and absence groups |
+| `analytics/portuguese/04_detailed_statistics_relationships.png` | Portuguese statistics and exploratory relationships |
+| `analytics/filters/01_Analytics_Filter_Panel.png` | Available filters |
+| `analytics/filters/02_Final_Grade_Filter.png` | G3 range selection (10–20) |
+| `analytics/filters/02_Final_Grade_Filter_Result.png` | G3 range result (549) |
+| `analytics/filters/03_Study_Time_Filter.png` | Study category 2 selection |
+| `analytics/filters/03_Study_Time_Filter_Result.png` | Study category result (305) |
+| `analytics/filters/04_Absence_Filter.png` | Absence count >10 selection |
+| `analytics/filters/04_Absence_Filter_Result.png` | Absence filter result (49) |
+| `analytics/filters/05_Combined_Filters.png` | Combined criteria selection |
+| `analytics/filters/05_Combined_Filters_Result.png` | Combined filter result (2) |
+| `exports/01_Export_Filter_Configuration.png` | Applied export criteria |
+| `exports/02_Filtered_Analytics_Result.png` | Matching filtered analytics |
+| `exports/03_Exported_CSV_Contents.png` | Downloaded CSV preview |
+| `exports/04_Filtered_Export.csv` | Actual verified export (supporting data, not a figure) |
+| `validation/01_Empty_Filter_Configuration.png` | G3 20–20 selection |
+| `validation/02_Empty_Filter_Result.png` | Empty results and accepted display limitation |
+| `validation/03_Missing_Data_CSV_Preview.png` | Five-row synthetic preview with optional blanks |
+| `validation/04_Missing_Data_Import_Complete.png` | Synthetic import completion and values |
+| `validation/05_Missing_Data_Analytics.png` | Synthetic grade analytics |
+| `validation/06_Missing_Data_Quality.png` | Missing optional-value summary |
+
+| Leaf folder | PNG count | Other files |
+| --- | ---: | --- |
+| `authentication/` | 7 | — |
+| `account_management/` | 4 | — |
+| `datasets/` | 9 | — |
+| `analytics/mathematics/` | 4 | — |
+| `analytics/portuguese/` | 4 | — |
+| `analytics/filters/` | 9 | — |
+| `exports/` | 3 | 1 CSV |
+| `validation/` | 6 | — |
+| **Total** | **46** | **1 CSV (47 files total)** |
+
+Earlier reviews inspected individual screenshot content and readability. Final archive enumeration confirms expected paths, MIME types, nonzero file sizes and reported sharing status, not a fresh byte-level inspection of all archived images or local filesystem. Current GitHub `main` tree at `6d7d80a` was non-truncated and had no paths matching the academic/screenshot folders or selected export/validation filenames (E10-063). This is not exhaustive history/content inspection. Keep evidence private, review any account identifiers and use sanitized report copies as appropriate. Confirm final captions, actual figure sizing, print readability, correct snapshots and report/presentation consistency at P4.07/P4.09/P6.02/P6.06–07. Do not conflate the screenshot archive with the separate eleven-diagram/dictionary collection whose final PNG proof remains deferred.
+
+**Phase 3 exit decision:** All eight actions complete under the recorded evidence and representative decisions; 26/54 actions, 48.1%; three of seven phases complete. Closure is for screenshot/result evidence and private archive only, not full MVP compliance, formal academic sign-off, final report publication or production deployment. No fresh regression, code changes, Drive modifications or remote write. Historical Phase 2 delivery verified; this Phase 3 tracker update awaits commit/push. Next P4.01 — create the private editable report from the HOD-provided Word template; populate approved title/certificate/declaration details, unsigned until authorized.
+
 ## 9. Definition of Done
 
 - [ ] All seven phases meet their exit criteria, with evidence and approved decisions recorded.
@@ -810,17 +1018,17 @@ The figures summarize core user navigation, not all HTTP routes or automatic red
 | --- | --- | ---: | --- |
 | 1 — Documentation planning and evidence collection | Complete | 11/11 | 2026-12-13 |
 | 2 — System architecture and technical diagrams | Complete | 7/7 | 2026-12-13 |
-| 3 — Application screenshots and dataset evidence | Pending | 0/8 | Pending |
+| 3 — Application screenshots and dataset evidence | Complete | 8/8 | 2026-12-14 |
 | 4 — Project report preparation | Pending | 0/10 | Pending |
 | 5 — Presentation preparation | Pending | 0/5 | Pending |
 | 6 — Technical review and quality assurance | Pending | 0/8 | Pending |
 | 7 — Final approval and Sprint 11 handover | Pending | 0/5 | Pending |
 
-**Phase completion:** 2/7 (28.6%).  
-**Action completion:** 18/54 (33.3%). Phase 1 action completion: 11/11 (100%). Phase 2 action completion: 7/7 (100%). This is an unweighted count of checklist actions, not an effort estimate.  
-**Current action:** P3.01 — prepare an isolated demonstration environment and approved dataset. Phases 1 and 2 complete; Phase 2 tracker commit/push pending. Phase 3 actions remain unchecked.  
+**Phase completion:** 3/7 (42.9%).  
+**Action completion:** 26/54 (48.1%). Phase 1 action completion: 11/11 (100%). Phase 2 action completion: 7/7 (100%). Phase 3 action completion: 8/8 (100%). This is an unweighted count of checklist actions, not an effort estimate.  
+**Current action:** P4.01 — create the private editable report from the HOD-provided college Word template and populate approved front matter, unsigned until authorized. Phases 1–3 complete; Phase 3 tracker commit/push pending. Phase 4 actions remain unchecked.  
 **Sprint approval:** Pending.  
-**Sprint 10 commit/push reference:** `89bb7bc71c63019076060805f1ea1da43105386f` — Complete Sprint 10 ER diagram and database dictionary (13 December 2026; E10-041). Prior P2.04 delivery `14de961` (E10-037), P2.01–P2.03 delivery `a480c2a` (E10-033), Phase 1 delivery `57fcd65` (E10-026), dataset delivery `e352e8f` (E10-015). Remote P2.05 delivery verified; latest local status not supplied. P2.06, P2.07 and Phase 2 closure update prepared, not yet committed/pushed.  
+**Sprint 10 commit/push reference:** `6d7d80a6305e2d6226af03fa29e1c71ce3b1916f` — Complete Sprint 10 Phase 2 technical diagrams (delivery verified 14 December 2026; E10-046). Prior P2.05 `89bb7bc` (E10-041), P2.04 `14de961` (E10-037), P2.01–P2.03 `a480c2a` (E10-033), Phase 1 `57fcd65` (E10-026), dataset delivery `e352e8f` (E10-015). Team local P3.01 clean-tree synchronization confirmed; latest remote tree verified during P3.08 (E10-063). Phase 3 update prepared, not committed/pushed.  
 **Sprint 11 handover:** Pending.
 
 ### 10.1 Change log
@@ -865,6 +1073,15 @@ The figures summarize core user navigation, not all HTTP routes or automatic red
 | 2026-12-13 | P2.07 collection review: 11 intended diagram pages and existing dictionary, seven earlier valid PNGs; latest export/visual proof/private archive pending | E10-044 |
 | 2026-12-13 | Representative confirmed PNGs already exported; P2.07 and Phase 2 closed for working deliverables. Retain Page 3 spelling and accepted diagram limitations, defer independent final file/print/archive checks. Phase 2 7/7; overall 18/54; next P3.01; tracker delivery pending | E10-045 |
 
+| 2026-12-14 | Verified Phase 2 tracker delivery at `6d7d80a` and team local clean/synchronized environment; P3.01 closed on demo-only readiness confirmation; overall 19/54 | E10-046–048 |
+| 2026-12-14 | Reconciled UCI provenance, metadata and local zero-blank CSV counts (1,044 records, 6,264 populated values); P3.02 complete, overall 20/54 | E10-049–051 |
+| 2026-12-14 | Reviewed seven authentication and four account-management PNGs; reduced capture set accepted, omitted scenarios qualified; P3.03 complete, overall 21/54 | E10-052–053 |
+| 2026-12-14 | Reviewed nine dataset-management PNGs including invalid-preview/exclusion selection and imported values; P3.04 complete, overall 22/54 | E10-054–055 |
+| 2026-12-14 | Reviewed eight subject dashboard and nine Portuguese filter PNGs; independently checked four filter subsets against committed CSV; P3.05 complete, overall 23/54 | E10-056–057 |
+| 2026-12-14 | Read actual two-row filtered export and matched six headers/all 12 values; three screenshots reviewed; P3.06 complete, overall 24/54 | E10-058 |
+| 2026-12-14 | Verified representative results, zero-match filter and five-row synthetic optional-data scenario; representative retained existing empty-result labels; six validation PNGs reviewed, limitations recorded; P3.07 complete, overall 25/54 | E10-059–061 |
+| 2026-12-14 | Verified complete restricted Drive archive (46 PNGs, 1 CSV), current repository separation and working caption register; P3.08 and Phase 3 complete, overall 26/54; next P4.01; tracker delivery pending | E10-062–064 |
+
 ---
 
-**Current status: IN PROGRESS — PHASE 1 DELIVERED (11/11); PHASE 2 COMPLETE (7/7, TRACKER DELIVERY PENDING); 18/54 ACTIONS; 181 HISTORICAL LOCAL TESTS PASSED; NEXT P3.01.**
+**Current status: IN PROGRESS — PHASES 1 AND 2 DELIVERED (11/11, 7/7); PHASE 3 COMPLETE (8/8, TRACKER DELIVERY PENDING); 26/54 ACTIONS (48.1%); 181 HISTORICAL LOCAL TESTS PASSED; NEXT P4.01.**
