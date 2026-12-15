@@ -12,7 +12,7 @@
 | MVP baseline | Version 1.0 — Frozen |
 | Previous sprint | Sprint 9 — Testing and Quality Assurance |
 | Previous sprint status | Complete and pushed to GitHub; delivered baseline verified at `b932da7122416bb62a8d4ef0094ef34874ac4f12` (E10-007) |
-| Sprint 10 status | In Progress — Phases 1 and 2 complete and delivered; Phase 3 complete (8/8; private archive verified); Phase 3 tracker delivery pending; Phase 4 next |
+| Sprint 10 status | In Progress — Phases 1–3 complete and delivered; Phase 4 complete (10/10; formatted Word report and review PDF verified); Phase 4 tracker delivery pending; Phase 5 next |
 | Tracking document initialized | 9 December 2026 |
 | Completion date | Pending |
 | Next sprint | Sprint 11 — Final Demo and Viva Preparation |
@@ -207,7 +207,7 @@ Work on one pending action at a time. Inspect evidence, carry out the action, ve
 
 ### Phase 3 — Application Screenshots and Dataset Evidence
 
-**Status:** Complete — 14 December 2026; 8/8 actions. Representative workflows, results and accepted limitations reviewed; 46 PNG screenshots and one verified CSV export inventoried in restricted-access Drive (E10-046–064; Section 8.11). Phase 3 tracker commit/push pending.
+**Status:** Complete — 14 December 2026; 8/8 actions. Representative workflows, results and accepted limitations reviewed; 46 PNG screenshots and one verified CSV export inventoried in restricted-access Drive (E10-046–064; Section 8.11). Phase 3 tracker delivery verified at `73524fe` on 15 December 2026 (E10-065).
 
 - [x] **P3.01** Prepare an isolated demonstration environment and approved dataset without exposing real institutional records or credentials. Existing demo-only installation reused; clean local `main` at `6d7d80a`, activated virtual environment, Python 3.15.0, database and both processed files verified by terminal output. Administrator, active Educator, imported counts and absence of real institutional records team-confirmed (E10-046–048). No new database isolation/security test claimed.
 - [x] **P3.02** Record dataset provenance, canonical CSV, conversion decisions and metadata; verify missing-data handling and valid record counts. Reused P1.09 provenance, conversion and 5,220-value mapping evidence; two import details reviewed, both local CSVs contain 1,044 rows and zero blank/whitespace values across 6,264 fields (E10-049–051). Optional missing-data behaviour further examined under P3.07.
@@ -220,24 +220,26 @@ Work on one pending action at a time. Inspect evidence, carry out the action, ve
 
 **Exit criteria:** Authentic screenshots and reproducible results are available, traceable to a known dataset and application revision; no unsupported numerical results or exposed personal data.
 
-**Exit decision (14 December 2026):** Phase 3 complete for representative evidence collection, results reconciliation and restricted-access archival (E10-064). Local baseline and demonstration-only data were team-confirmed; archive inventory and current repository separation were independently checked. Screenshots with account identifiers remain private; no consent to public release is inferred. The empty-filter interpretation is an explicitly accepted display limitation, not a resolved software defect. Omitted alert/reactivation captures, successful exclusion transaction, optional-value averages, original synthetic CSV and final figure/print proof remain qualified as in Section 8.11. No fresh regression, full acceptance audit, final academic approval or Phase 3 Git delivery is claimed. Next P4.01 after tracker commit/push review.
+**Exit decision (14 December 2026):** Phase 3 complete for representative evidence collection, results reconciliation and restricted-access archival (E10-064). Local baseline and demonstration-only data were team-confirmed; archive inventory and current repository separation were independently checked. Screenshots with account identifiers remain private; no consent to public release is inferred. The empty-filter interpretation is an explicitly accepted display limitation, not a resolved software defect. Omitted alert/reactivation captures, successful exclusion transaction, optional-value averages, original synthetic CSV and final figure/print proof remain qualified as in Section 8.11. No fresh regression, full acceptance audit or final academic approval is claimed. At this closure, Git delivery was pending; subsequently verified at `73524fe` (E10-065). Phase 4 is now complete.
 
 ### Phase 4 — Project Report Preparation
 
-**Status:** Pending
+**Status:** Complete — 15 December 2026; 10/10 actions. All report sections drafted, 59-page formatted DOCX and matching review PDF prepared and verified (E10-066–080; Section 8.12). Formal academic approval, local archive confirmation and physical print proof remain pending. Tracker delivery pending.
 
-- [ ] **P4.01** Create the private editable report from the approved college Word template; populate the title page, certificate and declaration with approved details (unsigned until authorized).
-- [ ] **P4.02** Draft Chapter 1 with problem, objectives and frozen scope.
-- [ ] **P4.03** Research and write Chapter 2 with genuine, relevant and verified citations; avoid fabricated literature and unsupported research claims.
-- [ ] **P4.04** Draft Chapters 3 and 4 with verified requirements, design, diagrams and database schema.
-- [ ] **P4.05** Draft Chapter 5 with dataset preparation and actual implementation workflow.
-- [ ] **P4.06** Draft Chapter 6 with test evidence, known limitations and defect disposition.
-- [ ] **P4.07** Draft Chapter 7 with verified results, screenshots and interpretation.
-- [ ] **P4.08** Draft Conclusion and Future Enhancement, Abstract and Acknowledgement; complete references and abbreviations.
-- [ ] **P4.09** Apply approved formatting, figure/table captions and cross-references; generate contents and lists with actual page numbers.
-- [ ] **P4.10** Export a review PDF and check that editable and PDF copies agree; retain privately.
+- [x] **P4.01** Create the private editable report from the approved college Word template; populate the title page, certificate and declaration with approved details (unsigned until authorized).
+- [x] **P4.02** Draft Chapter 1 with problem, objectives and frozen scope.
+- [x] **P4.03** Research and write Chapter 2 with genuine, relevant and verified citations; avoid fabricated literature and unsupported research claims.
+- [x] **P4.04** Draft Chapters 3 and 4 with verified requirements, design, diagrams and database schema.
+- [x] **P4.05** Draft Chapter 5 with dataset preparation and actual implementation workflow.
+- [x] **P4.06** Draft Chapter 6 with test evidence, known limitations and defect disposition.
+- [x] **P4.07** Draft Chapter 7 with verified results, screenshots and interpretation.
+- [x] **P4.08** Draft Conclusion and Future Enhancement, Abstract and Acknowledgement; complete references and abbreviations.
+- [x] **P4.09** Apply approved formatting, figure/table captions and cross-references; generate contents and lists with actual page numbers.
+- [x] **P4.10** Export a review PDF and check that editable and PDF copies agree; retain privately.
 
 **Exit criteria:** All approved sections are drafted, evidence-backed, cited and formatted; draft DOCX and PDF are ready for technical and guide review. No approval/signature is represented as obtained prematurely.
+
+**Exit decision (15 December 2026):** Complete for preparation of the private review candidate, not formal approval or submission. The representative accepted the working drafts and P4.09 formatting, then requested P4.10 and Phase 4 closure. Both report formats were created and checked; the exact final files were reopened for this update and the PDF compared with the P4.09 render. Preserve unsigned front matter, accepted implementation limitations and remaining P6/P7 review gates. Overall 36/54 actions, 66.7%; next P5.01. No application changes, fresh regression or remote write.
 
 ### Phase 5 — Presentation Preparation
 
@@ -294,15 +296,15 @@ Record each results claim with dataset identifier/source, conversion method, sca
 
 | ID | Deliverable | Location / format | Status |
 | --- | --- | --- | --- |
-| D10-01 | Sprint 10 tracking document | Repository / Markdown | Phases 1–2 delivered; latest verified commit `6d7d80a` (E10-046). Phase 3 closure recorded in this revision; commit/push pending |
-| D10-02 | Architecture diagram | Private / editable Draw.io or Canva source + SVG or PNG | Team-selected and accepted Canva Page 1; PNG export team-confirmed (E10-045). Known representation limitations retained for P6.01; final print/archive checks P6.06–07/P7.02 |
-| D10-03 | Use-case diagram | Private / editable Canva Page 4 + PNG or SVG | Editable Canva Page 4 verified (E10-031–032); PNG export team-confirmed (E10-045); final print/archive checks remain |
-| D10-04 | Data-flow diagrams | Private / editable Canva Pages 5–7 + PNG or SVG | Three editable DFDs prepared and reviewed (E10-034–036); PNG exports team-confirmed (E10-045); known context simplifications and final print/archive checks retained |
-| D10-05 | ER diagram and database dictionary | Private / editable Canva Page 8 + PNG or SVG; Markdown dictionary | Editable ER and complete Markdown dictionary prepared and reviewed (E10-038–040); PNG export team-confirmed (E10-045); final file/print and private dictionary placement checks remain |
-| D10-06 | Application workflow diagrams | Private / editable Canva Pages 9–11 + PNG or SVG | Three focused editable workflows prepared and reviewed (E10-042–043); PNG exports team-confirmed (E10-045); final print/archive checks remain |
-| D10-07 | Application screenshots | Private / PNG | 46 screenshots reviewed across authentication, account management, datasets, analytics, exports and validation; all expected files present in restricted-access Drive (E10-052–064). Final selected figures, captions, privacy sanitization and print checks P4.07/P4.09/P6.06–07 |
+| D10-01 | Sprint 10 tracking document | Repository / Markdown | Phases 1–3 delivered; latest verified commit `73524fe` (E10-065). Phase 4 closure recorded in this revision; commit/push pending |
+| D10-02 | Architecture diagram | Private / editable source + PNG | Team-selected Page 1; final PNG retrieved and embedded as Figure 4.1 (E10-070). Accepted representation limitations retained; physical print and final technical proof P6.01/P6.06–07 |
+| D10-03 | Use-case diagram | Private / editable Canva Page 4 + PNG | Final PNG embedded as Figure 4.2 (E10-070); physical print and final technical review pending |
+| D10-04 | Data-flow diagrams | Private / editable Canva Pages 5–7 + PNG | Three final PNGs embedded as Figures 4.3–4.5 (E10-070); known context simplification retained |
+| D10-05 | ER diagram and database dictionary | Private / editable Canva Page 8 + PNG; Markdown dictionary | ER figure 4.6 and all 51 database field entries included in Chapter 4 (E10-070); final technical/print and local archive review pending |
+| D10-06 | Application workflow diagrams | Private / editable Canva Pages 9–11 + PNG | Final PNGs embedded as Figures 4.9–4.11 (E10-070); final technical/print review pending |
+| D10-07 | Application screenshots | Private / PNG | 46 screenshots inventoried in restricted Drive (E10-052–064); 14 selected authentic screenshots embedded as Figures 7.1–7.14; final captions and page references checked (E10-073, E10-076–079). Final privacy/print proof P6.06–07 |
 | D10-08 | Dataset, results and testing evidence | Reviewed public UCI CSV/README in `data/`; private QA evidence and screenshots/CSV | Both UCI mappings, 1,044 records, zero blank fields, representative statistics, four filter scenarios and exact two-row CSV export verified; missing/empty-data evidence reviewed with accepted limitations (E10-049–061). Historical 181-test run retained; no new Phase 3 regression. Synthetic input CSV not independently archived |
-| D10-09 | Mini-project report | Private / DOCX and PDF | Pending |
+| D10-09 | Mini-project report | Private / DOCX and PDF | Prepared and verified review candidate, 59 pages in each format; seven chapters, 25 figures, 21 numbered tables, 16 references and 32 abbreviations (E10-066–080). Formal academic review, signatures, local archive and physical print proof pending |
 | D10-10 | Project presentation | Private / PPTX; PDF if useful/required | Pending |
 | D10-11 | Closure and Sprint 11 handover | Repository / tracker record; private materials separately | Pending |
 
@@ -391,6 +393,23 @@ Technical assets D10-02–08 may be selectively published only after verificatio
 | E10-062 | P3.08 (private archive inventory) | 2026-12-14 | Read entire restricted Drive screenshots hierarchy and all eight leaf folders. Exact expected 46 PNGs and one export CSV present: authentication 7, account_management 4, datasets 9, analytics/mathematics 4, analytics/portuguese 4, analytics/filters 9, exports 3 PNGs + 1 CSV, validation 6. All files reported not shared; root owner-only permission metadata, all subfolders not shared. Original synthetic CSV absent. No private links in public tracker; no local filesystem or fresh all-image byte-level check claimed. |
 | E10-063 | P3.08 (repository separation) | 2026-12-14 | Independently read GitHub main recursive tree at `6d7d80a6305e2d6226af03fa29e1c71ce3b1916f`, non-truncated; no paths matching screenshots, EduAnalytics_Academic or selected export/validation filenames. This is a scoped path check of current committed tree, not a comprehensive content or Git-history privacy audit. |
 | E10-064 | P3.08 (Phase 3 closure) | 2026-12-14 | Combined previous individual screenshot reviews, independently reconciled results/export and current Drive inventory/privacy checks. Phase 3 complete for evidence and archival, 8/8; overall 26/54, 48.1%; 3/7 phases complete. Original synthetic CSV, omitted screenshots, final captions/print proof and accepted limitations retained as explicit boundaries. Next P4.01; this tracker revision awaits review/commit/push. No code, Drive or remote changes; no new regression or formal academic approval. |
+
+| E10-065 | Phase 3 Git delivery | 2026-12-15 | Verified GitHub main at `73524fe5a2215408db1b3e14c7611edd063380ac`, parent `6d7d80a`; commit Complete Sprint 10 Phase 3 application screenshots and dataset evidence, 14 December 2026 22:36 IST. Only tracker changed. Local Phase 3-complete file normalized to LF matches committed blob `e78cfcefa17cdb238c621fb88904c68a39760738`. Remote head rechecked during this update; current team local working tree not independently inspected. |
+| E10-066 | P4.01 (front matter) | 2026-12-15 | Prepared private `EduAnalytics_Mini_Project_Report_Draft.docx` from HOD template and submitted synopsis. Nine pages; title page, unsigned certificate/declaration, three-member layout, fifth semester and 2026–27 academic year. Preliminary placeholders and working outline retained. Prior render reviewed; representative explicitly accepted P4.01 and P4.02 before P4.03. Official designations, guide qualifications and signatures await confirmation. |
+| E10-067 | P4.02 (Introduction) | 2026-12-15 | Prepared Chapter 1 in `EduAnalytics_Mini_Project_Report_Chapter_1.docx`, 12 pages total, seven sections and approximately 877 words. Problem, objectives, users and frozen scope, with no predictive or educational-outcome claim. Original nine preliminary pages preserved in recorded render comparison. Representative accepted. |
+| E10-068 | P4.03 (literature) | 2026-12-15 | Prepared Chapter 2 with seven sections, approximately 950 words, three synopsis literature sources and three added dashboard research papers plus UCI dataset citation. Seven references in the 16-page draft. Bibliographic/source links checked during drafting; some publications reviewed through abstracts or records, not full texts. Author–year style provisional; full citation/academic-integrity review P6.05. Representative accepted. |
+| E10-069 | P4.04 (requirements and design) | 2026-12-15 | Chapters 3–4 prepared: 15 Must requirements, five non-functional categories, environment and feasibility, architecture, use case, DFD, schema, processing and user workflows. 35-page editable draft with nine new numbered tables; complete six-table/51-field dictionary documented. Existing 15 preceding pages preserved in recorded comparison. Representative accepted. |
+| E10-070 | P4.04 (diagram exports) | 2026-12-15 | Retrieved all 11 private PNG exports, reported valid 1920 × 1080 each, embedded as Figures 4.1–4.11. Latest analytics pipeline export displays `Plotly.js` correctly, superseding the earlier Page 3 spelling observation for the embedded figure. Existing architecture/context simplifications retained and explained; no Canva edits. Independent final print and technical review still required. |
+| E10-071 | P4.05 (methodology) | 2026-12-15 | Chapter 5 prepared at source revision `73524fe` (documentation-only over implementation baseline `57fcd65`): CSV preparation/mapping, authentication, validation, transactional import, pandas preparation, population standard deviation (`ddof=0`), linear quartiles, performance bands, assessment/group comparisons, correlation safeguards, filters, independent export and LAN/backup workflow. 42-page draft, two new tables; recorded comparison preserved 34 preceding pages. Representative accepted. |
+| E10-072 | P4.06 (testing and validation) | 2026-12-15 | Chapter 6 prepared from Sprint 9 QA and Phase 3 evidence, eight sections and five tables; 47-page draft. Historical two High defects QA-001/002 closed; R10-09 finite guard fixed and tested. Recorded 181 passed in 47.71s on 13 December 2026, not a new run. Empty-filter display limitation retained; security boundaries, absent synthetic CSV and acceptance gaps documented. Representative accepted. |
+| E10-073 | P4.07 (results) | 2026-12-15 | Chapter 7 prepared with 14 selected authentic screenshots from 46-image archive and five new tables; 57-page draft. Verified Mathematics 395, Portuguese 649 records; means 10.42 and 11.91 out of 20; grade distributions, grouped counts, filter/export reconciliation and missing/empty-data observations. No causal claim or claim of 1,044 unique students. Representative accepted. |
+| E10-074 | P4.08 (remaining content) | 2026-12-15 | Prepared abstract/keywords, acknowledgement, conclusion/future enhancement, 32-entry abbreviation list and consolidated references. `EduAnalytics_Mini_Project_Report_Complete_Content.docx`, 59 pages. Retained 12 prior references and added official Flask, pandas, Plotly.js and SQLite documentation, cited in Chapter 5. Future work distinct from implemented MVP; acknowledgement wording subject to review. Representative accepted. |
+| E10-075 | P4.08 (reference inventory) | 2026-12-15 | Consolidated 16 entries: five research papers, UCI dataset and MoodleDocs, five project records and four technical documentation sources. Official technical links checked during prior drafting. Final 16 entries directly counted in formatted DOCX at closure; final academic integrity, applicable AI-use disclosure, author details, attribution and citation style remain P6.05. |
+| E10-076 | P4.09 (formatting) | 2026-12-15 | Prepared `EduAnalytics_Mini_Project_Report_Formatted.docx`: 59 pages, 15 contents entries, 25 figure entries, 21 table entries, 16 linked in-text references. Roman I–VI and Arabic 1–50; first three pages unnumbered. Editable linked lists, main PAGEREF fields and fixed Roman references. Template styling preserved, A4/TNR; user accepted P4.09. Full list reconciliation recorded in prior review, physical print proof pending. |
+| E10-077 | P4.10 (PDF export) | 2026-12-15 | Exported formatted DOCX using LibreOffice to `EduAnalytics_Mini_Project_Report_Review.pdf`. Prior review recorded 59/59 pages identical to formatting render, 61 list entries verified, 193 valid internal links and 83 bookmarks. No blank pages reported. PDF is a review candidate, not signed or formally approved. |
+| E10-078 | P4.10 (closure file verification) | 2026-12-15 | Reopened exact final DOCX and PDF for tracker update. Counted 25 figure captions, 21 numbered table captions, 15/25/21 list rows excluding headers, 32 abbreviation rows and 16 references directly in DOCX. PDF: 59 A4 pages (595.3 × 841.9 pt), 193 internal links targeting valid pages, 83 bookmarks. All 59 page texts and 72-dpi pixel samples equal the saved P4.09 PDF render. Comparison is against saved render, not new MS Word or physical-print proof. |
+| E10-079 | P4.10 (private deliverable versions) | 2026-12-15 | Exact final DOCX size 3,708,185 bytes and PDF size 3,643,964 bytes; SHA-256 fingerprints recorded in Section 8.12. Recommended private report folder remains outside repository. Local team archive placement, current permissions on final report files and official signatures not independently confirmed. No private report contents, identifiers or Drive URLs included in tracker. |
+| E10-080 | Phase 4 closure | 2026-12-15 | Representative accepted prior drafts and formatting, requested PDF export then tracker update/closure. Phase 4 complete for review candidate preparation, 10/10; 36/54 (66.7%) actions and 4/7 phases complete. Next P5.01 (presentation duration, slide requirements and team speaking allocation). No new regression, source change, formal sign-off, Drive mutation or remote write; this tracker revision awaits commit/push. |
 
 For subsequent entries record action ID, actual date, evidence location or non-sensitive reference, outcome, reviewer and any follow-up. Keep confidential evidence in the private workspace.
 
@@ -606,11 +625,13 @@ The team representative's instruction on 13 December 2026 to complete Phase 1 is
 | O10-04 | Independent Windows-user setup unverified; frozen acceptance requires a new team member to follow setup independently | R10-07: installation team-confirmed (E10-020); no independent logs |
 | O10-05 | Effective backup-folder access permissions and host firewall boundary need evidence review | R10-08: configuration inspected and accepted for development; no real institutional data until reviewed (E10-021) |
 | O10-06 | UCI study-time contract, absence units, configured G1/G2 blanks and export filter context are observed discrepancies | R10-01/02/04/05: team dispositions recorded; report discrepancies accurately, formal acceptance later. R10-09 finite guard and expanded local suite passed (E10-024); delivered at `57fcd65` (E10-026) |
-| O10-07 | Private report/presentation not yet produced or reviewed | Phases 4–7 |
+| O10-07 | Private report review candidate prepared; presentation pending; neither formally approved | Report DOCX/PDF verified in Phase 4; presentation Phase 5; technical, academic and handover review Phases 6–7 |
 | O10-08 | Earlier demonstration imports display 2026–27; later Home/import screenshots show unrecorded year or updated metadata; actual UCI collection year not verified; source covers two schools | Use consistent snapshot captions, distinguish demonstration context from source year and avoid single-class/unique-student claims (E10-050, E10-052, E10-054; P4.07/P6.02) |
 
 | O10-09 | Empty filtered results show qualitative Very low labels and full-dataset context even when zero records match | Proposed QA-003 explicitly retained as accepted display limitation by representative (E10-059–061); no mandatory fix or resolved-defect claim; describe accurately in report/P6.02 |
 | O10-10 | Some workflow alerts/reactivation and actual exclusion success not independently captured; original synthetic input CSV not in private Drive archive; optional-value averages not directly observed | Preserve boundaries in Section 8.11; retain original synthetic input if available, distinguish source/QA support from screenshot proof. No duplicate capture required for Phase 3 closure; final captions/privacy/print proof P4.07/P4.09/P6.06–07 |
+| O10-11 | Report review candidate prepared; official front-matter details, signatures, final academic review, physical print proof and team-local archive remain unverified | P6.05–08/P7.01–02; keep unsigned and private; recheck both formats after any revision. |
+| O10-12 | Presentation duration, slide requirements and individual speaking allocation not yet confirmed | P5.01; record actual guidance and team decisions rather than inventing limits or assignments. |
 
 This register includes open evidence dependencies and accepted source/contract mismatches. Current dispositions in Section 8.2.3 supersede earlier proposals; formal acceptance remains separate. Phase 1 complete for planning and delivered (E10-026).
 
@@ -812,7 +833,7 @@ The figures summarize core user navigation, not all HTTP routes or automatic red
 **Deferred final-review checks:**
 
 - P6.01: Preserve the accepted Page 1 architecture representation issues (CDN origin, missing explicit ORM-to-SQLite connector, database filename) and Page 5 context simplification; use the actual implementation descriptions in the report. Workflow return/retry choices are sometimes conveyed by labels rather than explicit connectors; dashboard/filter/export choices are not a compulsory sequence (Section 8.9).
-- P6.06: Correct Page 3 `Ploty.js Chart Rendering` to `Plotly.js Chart Rendering` during final proofreading and refresh that PNG if corrected. Check legibility, clipping, figure captions and consistency at actual report size. The typo has not been confirmed corrected.
+- P6.06: Correct Page 3 `Ploty.js Chart Rendering` to `Plotly.js Chart Rendering` during final proofreading and refresh that PNG if corrected. Check legibility, clipping, figure captions and consistency at actual report size. At Phase 2 closure the typo was not confirmed corrected; the latest exported figure used in Chapter 4 was reviewed during P4.04 and displays `Plotly.js` correctly (E10-070). The current Canva master itself was not re-edited or independently rechecked.
 - P6.07/P7.02: Check the intended 11 current PNGs and dictionary against the editable source, confirm exact filenames and private archive placement, and review privacy before any optional publication. No repository diagram publication is required.
 
 **Exit decision:** Under the representative's earlier instruction to complete P2.07 and Phase 2, accept the team-confirmed export and saved-source review as sufficient for working-diagram closure. Independent final rendered-file and archival proof are explicitly deferred, not marked as verified. P2.07 and Phase 2 complete on 13 December 2026 (E10-045); Phase 2 7/7 (100%), overall 18/54 (33.3%), phases completed 2/7 (28.6%). Next P3.01 — prepare an isolated demonstration environment and approved dataset without exposing real institutional records or credentials. No new application changes, regression, remote write or Guide/HOD approval claimed; this Phase 2 tracker update awaits commit/push.
@@ -998,7 +1019,78 @@ The complete Drive hierarchy was enumerated on 14 December 2026; root `screensho
 
 Earlier reviews inspected individual screenshot content and readability. Final archive enumeration confirms expected paths, MIME types, nonzero file sizes and reported sharing status, not a fresh byte-level inspection of all archived images or local filesystem. Current GitHub `main` tree at `6d7d80a` was non-truncated and had no paths matching the academic/screenshot folders or selected export/validation filenames (E10-063). This is not exhaustive history/content inspection. Keep evidence private, review any account identifiers and use sanitized report copies as appropriate. Confirm final captions, actual figure sizing, print readability, correct snapshots and report/presentation consistency at P4.07/P4.09/P6.02/P6.06–07. Do not conflate the screenshot archive with the separate eleven-diagram/dictionary collection whose final PNG proof remains deferred.
 
-**Phase 3 exit decision:** All eight actions complete under the recorded evidence and representative decisions; 26/54 actions, 48.1%; three of seven phases complete. Closure is for screenshot/result evidence and private archive only, not full MVP compliance, formal academic sign-off, final report publication or production deployment. No fresh regression, code changes, Drive modifications or remote write. Historical Phase 2 delivery verified; this Phase 3 tracker update awaits commit/push. Next P4.01 — create the private editable report from the HOD-provided Word template; populate approved title/certificate/declaration details, unsigned until authorized.
+**Phase 3 exit decision:** All eight actions complete under the recorded evidence and representative decisions; 26/54 actions, 48.1%; three of seven phases complete. Closure is for screenshot/result evidence and private archive only, not full MVP compliance, formal academic sign-off, final report publication or production deployment. No fresh regression, code changes, Drive modifications or remote write. Historical Phase 2 delivery verified; at closure Phase 3 tracker delivery was pending. Phase 3 delivery subsequently verified at `73524fe` (E10-065); Phase 4 completed as recorded in Section 8.12.
+
+### 8.12 Project report preparation and review candidate (Phase 4)
+
+**Date:** 15 December 2026 (IST). **Status:** Complete for drafting, formatting and review PDF preparation (E10-066–080). Application implementation remains the corrected `57fcd65` baseline; report source review used the documentation-only descendant `73524fe`. No new application tests, source changes or requirement amendments were performed in Phase 4. Formal report review and approval remain Phase 6/7 gates.
+
+#### 8.12.1 Report development and acceptance record
+
+| Action | Working document (private, editable Word) | Outcome | Total pages at action |
+| --- | --- | --- | ---: |
+| P4.01 | `EduAnalytics_Mini_Project_Report_Draft.docx` | HOD-template front matter, three student entries and unsigned certificate/declaration; working chapter outline | 9 |
+| P4.02 | `EduAnalytics_Mini_Project_Report_Chapter_1.docx` | Introduction, problem, objectives, scope, users, significance and organization | 12 |
+| P4.03 | `EduAnalytics_Mini_Project_Report_Chapter_2.docx` | Literature and project gap, seven initial references | 16 |
+| P4.04 | `EduAnalytics_Mini_Project_Report_Chapters_3_and_4.docx` | Requirements, architecture, all 11 diagrams, complete 51-field dictionary | 35 |
+| P4.05 | `EduAnalytics_Mini_Project_Report_Chapter_5.docx` | Actual implementation methodology, descriptive statistics and deployment | 42 |
+| P4.06 | `EduAnalytics_Mini_Project_Report_Chapter_6.docx` | QA methodology, representative tests, defects and limitations | 47 |
+| P4.07 | `EduAnalytics_Mini_Project_Report_Chapter_7.docx` | Verified outputs, 14 selected authentic screenshots, comparisons and filter/export results | 57 |
+| P4.08 | `EduAnalytics_Mini_Project_Report_Complete_Content.docx` | Abstract, acknowledgement, conclusion/future work, abbreviations and consolidated references | 59 |
+| P4.09 | `EduAnalytics_Mini_Project_Report_Formatted.docx` | Linked contents/figure/table lists, captions, cross-references and verified pagination | 59 |
+| P4.10 | Same formatted DOCX and corresponding review PDF | Export and review, final file verification | 59 each |
+
+Intermediate page counts and layout comparisons are recorded drafting evidence, not fresh reproduction of each historical render during this update. The representative explicitly accepted P4.01–P4.09 through successive instructions and requested the P4.10 export and closure update. This establishes working-draft acceptance, not formal approval by all team members, Guide, HOD or other signatories. Preserve the original template and intermediate versions privately as needed; no academic file publication requested.
+
+#### 8.12.2 Content, figures and results traceability
+
+- Chapter 1: frozen MVP scope and descriptive analytics, not predictive accuracy or proven improvements in student outcomes. Chapter 2: the original synopsis literature plus Schwendimann et al., Matcha et al. and Paulsen/Lindsay dashboard research; UCI dataset attribution and MoodleDocs retained. Some sources were reviewed using abstracts/bibliographic records; final citation verification remains P6.05.
+- Chapter 3: all 15 Must functional requirements and five non-functional requirement categories, hardware/software and feasibility discussion; no invented measured minimum hardware specification. Chapter 4: all six implemented tables, 51 columns, six primary keys, four declared foreign keys, dictionary details and 11 authentic diagram exports. Figure 4.1 architecture, 4.2 use case, 4.3 context DFD, 4.4 import DFD, 4.5 analytics/export DFD, 4.6 ER, 4.7 import pipeline, 4.8 analytics pipeline, 4.9 authentication, 4.10 account management, 4.11 academic workflow. All 11 PNGs retrieved during P4.04; Page 3 export spelling observed corrected; retained architecture/context representation limitations remain for P6.01.
+- Chapter 5: data provenance and field mapping, authentication/roles, import and temporary preview, transaction commit/rollback, analysis preparation, inclusive numeric grade filtering and independent CSV export. The source uses population standard deviation (`ddof=0`), linear-interpolated quartiles and paired correlation safeguards. Dataset quality is calculated before filtering; do not confuse full-dataset counts with filtered results. Preserve UCI category-code, absence-unit and configured G1/G2 limitations. The older source-statistics entries and actual population convention must be reconciled to the displayed precision at P6.02; do not label the population statistic as sample standard deviation.
+- Chapter 6: historical Sprint 9 QA and December 181-test regression, representative functional checks and accepted development-only security limitations. No new run. Proposed QA-003 is a representative-accepted display limitation, not a fixed defect or mandated code change. Original synthetic CSV remains unavailable in reviewed archive; optional-value averages were not directly observed.
+- Chapter 7: 14 selected screenshots (Figures 7.1–7.14) from the private 46-PNG archive: sign-in, educator Home, valid preview, invalid/excluded-row preview, Mathematics and Portuguese overviews, grade/assessment comparison, study-time/absence groups, detailed statistics, combined filters, two-record dashboard and actual CSV view, zero-match dashboard and synthetic quality counts. Figures are illustrative evidence of the recorded scenarios, not exhaustive validation. Mathematics 395 and Portuguese 649 records (1,044 subject records, not unique people), G3 means 10.42 and 11.91 out of 20; good/high counts 131 and 276. Combined Portuguese filter yielded two rows, mean 11.50, exact six CSV headers and 12 matching field values (Section 8.11). Do not claim causality, verified historical absence days, zero-defect operation or measured educational benefit.
+- Remaining sections: abstract, acknowledgement, conclusion and future enhancement, 32 abbreviations and 16 references. The final four added technical sources are official Flask, pandas, Plotly.js and SQLite documentation. Future report formats, integrations, automated backups and predictive analytics are proposals only. Conventional acknowledgement wording and provisional author–year citation style await team/college review.
+
+#### 8.12.3 Final format and navigation
+
+| Section | Printed page(s) |
+| --- | --- |
+| Title page, certificate, declaration | Unnumbered (3 physical pages) |
+| Abstract / Acknowledgement | I / II |
+| Table of Contents / List of Figures / List of Tables | III / IV / V |
+| List of Abbreviations | VI |
+| Chapter 1 — Introduction | 1–3 |
+| Chapter 2 — Literature Review | 4–6 |
+| Chapter 3 — System Requirements and Analysis | 7–10 |
+| Chapter 4 — System Design | 11–25 |
+| Chapter 5 — Methodology and Implementation | 26–32 |
+| Chapter 6 — Testing and Validation | 33–37 |
+| Chapter 7 — Result | 38–47 |
+| Conclusion and Future Enhancement | 48 |
+| References | 49–50 |
+
+**Format:** A4, Times New Roman, body 12 pt justified with 1.5 spacing; chapter headings 16 pt bold centered, section headings 14 pt bold, numbered captions 11 pt bold centered. These are working template-based decisions, not an independently issued institutional specification. Lists retain editable linked tables, 15 contents entries, 25 figure entries and 21 table entries. Main report page references use updateable Word fields; preliminary Roman references are fixed. If pagination changes, update fields (`Ctrl+A`, `F9` in Word), verify links and re-export/recheck the PDF. The previous layout review recorded all 61 list references reconciled, including 16 in-text references linked. Physical print legibility and any different word-processor rendering remain separate checks.
+
+#### 8.12.4 Review candidate files and verification
+
+Recommended location: `EduAnalytics_Academic/report/` outside the Git repository. Final files were directly reopened for this tracker update; no local team archive or sharing status inferred.
+
+| Private filename | Format | Pages | Size (bytes) | SHA-256 |
+| --- | --- | ---: | ---: | --- |
+| `EduAnalytics_Mini_Project_Report_Formatted.docx` | Editable master | 59 (recorded render) | 3,708,185 | `f9c1f5d9bd051b5eff0a4c8b010924af29d1f3b5183696ec6e8a42c6567072e2` |
+| `EduAnalytics_Mini_Project_Report_Review.pdf` | Review candidate | 59 | 3,643,964 | `693d83158ad65b592bae98df48fa355d71dbdf221a476e0c300e9db527242a9e` |
+
+| Check | Outcome / evidence boundary |
+| --- | --- |
+| DOCX caption and list inventory | Directly counted 25 figure and 21 table captions, 15/25/21 contents/figure/table data rows and 32 abbreviation entries; 16 reference paragraphs |
+| PDF structure | Directly opened 59 A4 pages (595.3 × 841.9 pt), 193 internal links with valid page targets, 83 bookmarks |
+| PDF agreement | All 59 extracted page texts and 72-dpi rendered pixel samples exactly equal the saved P4.09 formatting PDF; not a fresh export with Microsoft Word |
+| Layout review | Prior P4.09–10 render previews reviewed, no new export defects reported; physical print proof pending |
+| Academic/privacy | Unsigned private working candidate; no report or private screenshot publication, college approval, or submission claimed |
+
+**Remaining gates:** P5.01 confirm presentation duration, slide format and team allocation; P6.01–04 verify source/diagrams/statistical claims and acceptance boundaries (retest if required); P6.05 check references, attribution, citation style and applicable AI-use disclosure; P6.06–07 verify official front-matter details, visual/print readability, privacy and report/presentation agreement; P6.08/P7.01 obtain actual team and guide decisions; P7.02 verify final private archive and readiness, including both report versions after any edits. Submission deadline and institutional specifications remain unconfirmed. This report is not an authorized final submission.
+
+**Phase 4 exit decision:** Complete (10/10) for private review-candidate preparation and export, 36/54 actions (66.7%), 4/7 phases (57.1%). Phase 3 delivery verified at `73524fe`; this Phase 4 tracker revision is prepared for local review and commit/push. Next P5.01. No fresh regression, code changes, remote writes or formal academic approval.
 
 ## 9. Definition of Done
 
@@ -1019,16 +1111,16 @@ Earlier reviews inspected individual screenshot content and readability. Final a
 | 1 — Documentation planning and evidence collection | Complete | 11/11 | 2026-12-13 |
 | 2 — System architecture and technical diagrams | Complete | 7/7 | 2026-12-13 |
 | 3 — Application screenshots and dataset evidence | Complete | 8/8 | 2026-12-14 |
-| 4 — Project report preparation | Pending | 0/10 | Pending |
+| 4 — Project report preparation | Complete | 10/10 | 2026-12-15 |
 | 5 — Presentation preparation | Pending | 0/5 | Pending |
 | 6 — Technical review and quality assurance | Pending | 0/8 | Pending |
 | 7 — Final approval and Sprint 11 handover | Pending | 0/5 | Pending |
 
-**Phase completion:** 3/7 (42.9%).  
-**Action completion:** 26/54 (48.1%). Phase 1 action completion: 11/11 (100%). Phase 2 action completion: 7/7 (100%). Phase 3 action completion: 8/8 (100%). This is an unweighted count of checklist actions, not an effort estimate.  
-**Current action:** P4.01 — create the private editable report from the HOD-provided college Word template and populate approved front matter, unsigned until authorized. Phases 1–3 complete; Phase 3 tracker commit/push pending. Phase 4 actions remain unchecked.  
+**Phase completion:** 4/7 (57.1%).  
+**Action completion:** 36/54 (66.7%). Phase 1: 11/11 (100%). Phase 2: 7/7 (100%). Phase 3: 8/8 (100%). Phase 4: 10/10 (100%). Remaining: 18 actions. This is an unweighted count of checklist actions, not an effort estimate.  
+**Current action:** P5.01 — confirm presentation duration, slide requirements and team speaking allocation. Phases 1–4 complete; Phase 4 tracker commit/push pending. Phase 5 actions remain unchecked.  
 **Sprint approval:** Pending.  
-**Sprint 10 commit/push reference:** `6d7d80a6305e2d6226af03fa29e1c71ce3b1916f` — Complete Sprint 10 Phase 2 technical diagrams (delivery verified 14 December 2026; E10-046). Prior P2.05 `89bb7bc` (E10-041), P2.04 `14de961` (E10-037), P2.01–P2.03 `a480c2a` (E10-033), Phase 1 `57fcd65` (E10-026), dataset delivery `e352e8f` (E10-015). Team local P3.01 clean-tree synchronization confirmed; latest remote tree verified during P3.08 (E10-063). Phase 3 update prepared, not committed/pushed.  
+**Sprint 10 commit/push reference:** `73524fe5a2215408db1b3e14c7611edd063380ac` — Complete Sprint 10 Phase 3 application screenshots and dataset evidence (14 December 2026; delivery verified 15 December 2026, E10-065). Earlier Phase 2 `6d7d80a` (E10-046), P2.05 `89bb7bc` (E10-041), P2.04 `14de961` (E10-037), P2.01–P2.03 `a480c2a` (E10-033), Phase 1 `57fcd65` (E10-026), dataset delivery `e352e8f` (E10-015). Latest local working-tree state not verified. Phase 4 tracker update prepared, not committed/pushed.  
 **Sprint 11 handover:** Pending.
 
 ### 10.1 Change log
@@ -1082,6 +1174,17 @@ Earlier reviews inspected individual screenshot content and readability. Final a
 | 2026-12-14 | Verified representative results, zero-match filter and five-row synthetic optional-data scenario; representative retained existing empty-result labels; six validation PNGs reviewed, limitations recorded; P3.07 complete, overall 25/54 | E10-059–061 |
 | 2026-12-14 | Verified complete restricted Drive archive (46 PNGs, 1 CSV), current repository separation and working caption register; P3.08 and Phase 3 complete, overall 26/54; next P4.01; tracker delivery pending | E10-062–064 |
 
+| 2026-12-15 | Verified Phase 3 delivery at `73524fe`; exact LF-normalized base blob matched | E10-065 |
+| 2026-12-15 | Created and reviewed unsigned private front matter; drafted Chapter 1; accepted by representative; Phase 4 2/10, overall 28/54 | E10-066–067 |
+| 2026-12-15 | Drafted literature review and verified source metadata; representative accepted; overall 29/54 | E10-068 |
+| 2026-12-15 | Drafted requirements/design, all 11 PNG diagrams and 51-field dictionary; representative accepted; overall 30/54 | E10-069–070 |
+| 2026-12-15 | Drafted methodology and implementation against committed source; representative accepted; overall 31/54 | E10-071 |
+| 2026-12-15 | Drafted testing/validation chapter from historical and representative evidence; representative accepted; overall 32/54 | E10-072 |
+| 2026-12-15 | Drafted results with 14 selected screenshots, verified subject/filter/export results; representative accepted; overall 33/54 | E10-073 |
+| 2026-12-15 | Completed remaining written sections and 16-reference bibliography; representative accepted; overall 34/54 | E10-074–075 |
+| 2026-12-15 | Finalized formatting, 61 list entries and pagination; representative accepted; overall 35/54 | E10-076 |
+| 2026-12-15 | Exported review PDF; reopened final files, verified exact saved-render agreement and inventory; closed Phase 4 (10/10); overall 36/54, 66.7%; next P5.01; tracker delivery pending | E10-077–080 |
+
 ---
 
-**Current status: IN PROGRESS — PHASES 1 AND 2 DELIVERED (11/11, 7/7); PHASE 3 COMPLETE (8/8, TRACKER DELIVERY PENDING); 26/54 ACTIONS (48.1%); 181 HISTORICAL LOCAL TESTS PASSED; NEXT P4.01.**
+**Current status: IN PROGRESS — PHASES 1–3 DELIVERED (11/11, 7/7, 8/8); PHASE 4 COMPLETE (10/10, TRACKER DELIVERY PENDING); 36/54 ACTIONS (66.7%); 181 HISTORICAL LOCAL TESTS PASSED; NEXT P5.01.**
